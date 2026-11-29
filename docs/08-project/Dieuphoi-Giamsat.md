@@ -35,7 +35,7 @@ Họp nhanh hàng ngày nhằm trao đổi ngắn gọn tiến độ và giải 
 - **Nội dung trọng tâm (3 câu hỏi):**
   1. Đã làm gì hôm qua?
   2. Sẽ làm gì hôm nay?
-  3. Có khó khăn/tắc nghẽn (blocker) nào cần hỗ trợ không?
+  3. Có khó khăn/tắc nghẽn (blocker) nfào cần hỗ trợ không?
 
 ### 2.2. Báo cáo tuần (Weekly Report)
 Báo cáo tuần dùng để đối soát tiến độ thực tế với kế hoạch cơ sở, đánh giá khối lượng công việc hoàn thành và lập kế hoạch cho tuần kế tiếp.
@@ -102,7 +102,7 @@ Việc sử dụng công cụ chung giúp các thành viên và PM có thể the
 Để đảm bảo tính minh bạch và trách nhiệm trong quá trình phối hợp, dự án áp dụng các quy định sau:
 - Các yêu cầu công việc, thay đổi phạm vi và quyết định quan trọng phải được ghi nhận trên công cụ quản lý chung.
 - Thành viên cần cập nhật trạng thái công việc sau khi hoàn thành hoặc khi có thay đổi đáng kể.
-- Các thành viên có thể trao đổi trực tiếp qua Zalo hoặc Discord để giải quyết vấn đề nhanh chóng. Tuy nhiên, những nội dung ảnh hưởng đến công việc, quyết định hoặc yêu cầu chính thức phải được cập nhật lại trên công cụ quản lý dự án.
+- Các thành viên có thể trao đổi trực tiếp qua Slack hoặc Discord để giải quyết vấn đề nhanh chóng. Tuy nhiên, những nội dung ảnh hưởng đến công việc, quyết định hoặc yêu cầu chính thức phải được cập nhật lại trên công cụ quản lý dự án.
 - Không sử dụng tin nhắn riêng làm nơi lưu trữ duy nhất đối với các quyết định quan trọng của dự án.
 
 Quy định này giúp duy trì tính linh hoạt trong giao tiếp nhưng vẫn đảm bảo các thông tin quan trọng được lưu trữ và có thể kiểm tra khi cần thiết.
