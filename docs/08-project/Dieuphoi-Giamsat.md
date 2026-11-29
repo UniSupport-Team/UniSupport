@@ -275,3 +275,15 @@ Kế hoạch Điều phối và Giám sát Dự án UniSupport thiết lập ph�
 Thông qua quy trình báo cáo định kỳ, công cụ quản lý tập trung và các chỉ số giám sát, PM có thể nắm bắt tiến độ, phát hiện vấn đề và đề xuất biện pháp xử lý kịp thời. Đồng thời, việc theo dõi khối lượng công việc và duy trì hoạt động gắn kết giúp nhóm phối hợp hiệu quả hơn trong quá trình triển khai.
 
 Kế hoạch là cơ sở để đảm bảo thông tin dự án được cập nhật minh bạch, các nguồn lực được điều phối phù hợp và tình hình thực hiện được kiểm soát xuyên suốt vòng đời dự án.
+
+
+## Theo dõi các đợt QA/QC theo WBS
+
+| Mã WBS | Milestone | Thời gian | Giờ công | Owner điều phối |
+| --- | --- | --- | ---: | --- |
+| TEST-01 | MS-01 | 08–14/10/2026 | 64h | PM |
+| TEST-02 | MS-02 | 02–06/11/2026 | 56h | PM |
+| TEST-03 | MS-02 | 09–13/11/2026 | 56h | PM |
+| TEST-04 | MS-03 | 30/11–04/12/2026 | 68h | PM |
+
+PM theo dõi từng đợt theo mã WBS trong [Master Schedule](Master-schedule.md); QA 1, QA 2 và BA thực hiện theo phân bổ đã chốt. Mỗi đợt cần lưu kết quả test theo mã TC, liên kết issue lỗi, phản hồi khách hàng và xác nhận kết thúc đợt. Không suy diễn hoàn thành từ ngày kế hoạch hoặc trạng thái milestone. Tổng 244h đã nằm trong baseline 886h, không cộng thêm effort. Đây là quy tắc theo dõi; không phải bằng chứng đã thực hiện kiểm thử.
