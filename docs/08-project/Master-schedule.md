@@ -185,10 +185,13 @@ Dự án được tổ chức theo 5 cột mốc tuần tự (`MS-00` → `MS-04
 
 ### 4. Lịch sử thay đổi kế hoạch tiến độ (Sheet `Change Log`)
 
-Bảng theo dõi các phiên bản điều chỉnh đường cơ sở (Baseline) của Master Schedule phục vụ đối soát quản trị (đối chiếu sheet `Change Log` của `Master Schedule.xlsx`):
+Ngày cập nhật tài liệu không phải ngày thực hiện công việc. Các trạng thái phê duyệt thuộc kịch bản mô phỏng.
 
-| Phiên bản | Ngày cập nhật | Phân loại | Nội dung thay đổi chi tiết | Tài liệu / Module ảnh hưởng | Người duyệt | Trạng thái phê duyệt (giả định) |
-| :---: | :---: | :---: | :--- | :--- | :---: | :---: |
-| **`v1.0.0`** | 17/08/2026 | Added | Hoàn thiện và chốt **Proposal** ban đầu của dự án UniSupport.<br>Xác lập phạm vi triển khai, ngân sách hợp đồng 300.000.000 VNĐ và kế hoạch dự kiến 16 tuần. | `Proposal.md`, `Proposal.pdf` | Khách hàng | Đã duyệt |
-| **`v1.1.0`** | 24/08/2026 | Changed | • **Tái cơ cấu lộ trình:** Chuyển đổi thành 5 cột mốc tích hợp (`MS-00` → `MS-04`), bổ sung các đợt kiểm thử QA/QC sớm và thiết lập khoảng gối đầu (overlap) 3 ngày (`12/10 – 14/10/2026`) cho module `M04`.<br>• **Cập nhật phạm vi & Thương mại:** Ghi nhận điều chuyển `8h` từ `M13` sang bổ sung module `M14` (gộp chung báo giá tại hạng mục `Q-13`) và chuẩn hóa trọng số phân bổ thương mại (`314h` WBS / `122h` BA công việc chung).<br>• **Chuẩn hóa điều khoản vận hành:** Làm rõ quy định SLA xử lý lỗi `P0`–`P3` và cơ chế khóa phạm vi tại cuối `MS-00` (đã hoàn thiện đối chiếu đồng bộ nội bộ trước kickoff và rà soát tài liệu). | `Dieu-chinh-proposal.md`, `Dieu-chinh-proposal.pdf`, `Bao-gia-cho-khach.md`, `sent/README.md` | Khách hàng | Đã duyệt |
-| **`v2.0.0`** | 01/09/2026 | Added | Bắt đầu thiết lập và vận hành **Master Schedule** chính thức từ ngày `01/09/2026` đến `18/12/2026` (16 tuần, `886h` effort).<br>Khởi động giai đoạn Khảo sát & Đặc tả (`MS-00`) và áp dụng mốc thời gian triển khai theo kế hoạch. | `Master Schedule.xlsx`, `Master-schedule.md` | PM | Đã duyệt |
+| Phiên bản | Ngày cập nhật | Nội dung chính | Phụ trách / trạng thái |
+| :--- | :--- | :--- | :--- |
+| v2.1.0 | 29/11/2026 | Bổ sung M14 (8h điều chuyển từ M13); cập nhật Q-13, SLA bảo hành P0–P3, khóa phạm vi, điều kiện nghiệm thu và cơ chế khách hàng dùng thử. Giữ nguyên 886h, 300 triệu đồng và hạn bàn giao. | Khách hàng / phê duyệt giả định đối với M14 và SLA; không có bằng chứng phê duyệt thực tế |
+| v2.0.0 | 01/09/2026 | Thiết lập Master Schedule 16 tuần, MS-00–MS-04. | PM / baseline mô phỏng |
+| v1.1.0 | 24/08/2026 | Tái cấu trúc 5 milestone, kiểm thử theo mốc và gối đầu M04. | Khách hàng / baseline mô phỏng |
+| v1.0.0 | 17/08/2026 | Khởi tạo Proposal, phạm vi và ngân sách 300 triệu đồng. | Khách hàng / baseline mô phỏng |
+
+Nguồn đối chiếu: [Điều chỉnh Proposal](Dieu-chinh-proposal.md), [hồ sơ phát hành](sent/README.md) và [bản cập nhật 29/11](updates/Proposal_dieu_chinh_29-11-2026.pdf).
