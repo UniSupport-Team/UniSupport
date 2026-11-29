@@ -36,9 +36,12 @@
 
 * **Lịch sử đối chiếu phiên bản:**
 
-  * **Bản cập nhật ngày 27/11/2026:** Đã đối chiếu nội dung bản PDF cập nhật ngày 27/11/2026 do nhóm cung cấp với phiên bản Markdown tại thời điểm 27/11; khớp toàn bộ nội dung nghiệp vụ, số liệu và điều khoản tại thời điểm đó. Tệp PDF lưu trên GitHub chính là bản PDF này; hiệu lực các điều khoản bổ sung phụ thuộc phê duyệt của khách hàng.
+  * **Bản cập nhật ngày 24/08/2026:** Đã đối chiếu nội dung bản PDF cập nhật ngày 24/08/2026 do nhóm cung cấp với phiên bản Markdown tại thời điểm 27/11; khớp toàn bộ nội dung nghiệp vụ, số liệu và điều khoản tại thời điểm đó. Tệp PDF lưu trên GitHub chính là bản PDF này; hiệu lực các điều khoản bổ sung phụ thuộc phê duyệt của khách hàng.
 
-  * **Bản cập nhật dự thảo (28/11 – 29/11/2026):** Hoàn thiện phân cấp chi tiết cơ chế dùng thử `MS-01`–`MS-03`, cơ chế xử lý vắng mặt/CR và đồng bộ lại toàn bộ liên kết giữa [Proposal.md](../Proposal.md) và [Dieu-chinh-proposal.md](../Dieu-chinh-proposal.md). Các bản PDF dự thảo mới chỉ dùng để rà soát nội bộ; chưa xác nhận phát hành chính thức hay thay thế bản lưu ngày 27/11/2026 trong thư mục `sent/` cho tới khi có phê duyệt.
+  * **Bản rà soát đồng bộ trước khởi động (`25/08 – 28/08/2026`)**
+
+    * **Nội dung thực hiện:** Hoàn thiện phân cấp chi tiết cơ chế dùng thử giai đoạn **MS-01 – MS-03**, cơ chế xử lý vắng mặt / Yêu cầu thay đổi (**CR**) và đồng bộ lại toàn bộ liên kết giữa `Proposal.md` và `Dieu-chinh-proposal.md` trước ngày khởi động dự án (**01/09/2026**).
+    * **Quy định lưu hành tài liệu:** Các bản PDF dự thảo rà soát chỉ sử dụng nội bộ; **không** thay thế bản PDF gốc đã phát hành trong thư mục `sent/` cho tới khi có biên bản phê duyệt chính thức.
 
 * **Nguyên tắc lưu trữ:**
 
