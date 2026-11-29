@@ -31,7 +31,8 @@ Dự án gồm **14 module**, được báo giá theo **13 hạng mục** (`Q-01
 | 10 | Q-10 | M10 | Theo dõi & Bổ sung | 34 | 9 | 43 | 14.559.819 |
 | 11 | Q-11 | M11 | Kết quả & Đánh giá | 46 | 11 | 57 | 19.300.226 |
 | 12 | Q-12 | M12 | Giám sát tiến độ | 58 | 15 | 73 | 24.717.833 |
-| 13 | Q-13 | M13<br>M14 | Dashboard & Báo cáo<br>Quản lý đa ngôn ngữ | 65 | 19 | 84 | 28.442.437 |
+| 13 | Q-13 | M13 | Dashboard & Báo cáo | 52,45 | 16,27 | 68,73 | 23.271.085 |
+| | | M14 | Quản lý đa ngôn ngữ | 12,55 | 2,73 | 15,27 | 5.171.352 |
 | | | | **TỔNG CỘNG (13 HẠNG MỤC / 14 MODULE)** | **712** | **174** | **886** | **300.000.000** |
 
 > **Ghi chú công thức:** Thành tiền = Giờ công × Đơn giá  
@@ -61,7 +62,11 @@ Dự án gồm **14 module**, được báo giá theo **13 hạng mục** (`Q-01
 1. **Cơ sở phân bổ giờ công (`Master Schedule.xlsx`, sheet `BÁO GIÁ MODULES`):** Toàn bộ **886 giờ công** của dự án (bao gồm `450h` giờ phát triển trực tiếp 14 module `M01`–`M14` và `436h` giờ công việc chung cho khảo sát, thiết kế, hạ tầng, 4 đợt kiểm thử QA/QC, nghiệm thu và bàn giao) đã được phân bổ trực tiếp vào 13 hạng mục báo giá `Q-01` đến `Q-13` theo đúng 2 nhóm cấu phần của Master Schedule: **`712h` Giờ WBS** (`398h` kỹ thuật trực tiếp module + `314h` WBS công việc chung phân bổ) và **`174h` Giờ BA** (`52h` BA trực tiếp module + `122h` BA công việc chung phân bổ), tổng cộng = **`886h`**.
 2. **Quy tắc gộp hạng mục `Q-13` (`M13` + `M14`):** Trong tiến độ triển khai (`Master-schedule.md`), `M13: Dashboard & Báo cáo` (`36h` trực tiếp) và `M14: Quản lý đa ngôn ngữ` (`8h` trực tiếp) có yêu cầu chức năng và lịch thực hiện riêng nhưng được gộp chung trong hạng mục thương mại **`Q-13`** với tổng effort đã phân bổ công việc chung là **`84h`** (`65h WBS + 19h BA`), tương đương **`28.442.437 VNĐ`**.
 3. **Không phát sinh chi phí ngoài bảng giá:** Toàn bộ giờ công việc chung (quản lý dự án, phân tích nghiệp vụ, thiết kế, hạ tầng, kiểm thử QA/QC, nghiệm thu và bàn giao) **đã nằm trọn trong đơn giá và thành tiền từng hạng mục trên**, khách hàng không phải thanh toán thêm bất kỳ khoản thu riêng nào nếu không thay đổi phạm vi.
-4. **Quy tắc làm tròn hiển thị:** Q-01 đến Q-12 được tính bằng `ROUND(Tổng Effort (h) × (300.000.000 / 886), 0)`. Q-13 bằng giá trị hợp đồng trừ tổng Q-01 đến Q-12, hấp thụ chênh lệch làm tròn (-1 VNĐ), để tổng 13 hạng mục đúng **`300.000.000 VNĐ`**.
+4. **Quy tắc làm tròn hiển thị:** Q-01 đến Q-12 tính bằng ROUND(Effort × đơn giá, 0). Q-13 là tổng giá M13 và M14 sau điều chỉnh sai số làm tròn toàn hợp đồng.
+
+Quy tắc phân bổ nội bộ Q-13: tỷ trọng module = giờ trực tiếp module / 44h (M13: 36/44; M14: 8/44). Phân bổ riêng 25h WBS chung và 15h BA chung theo tỷ trọng này; effort thương mại = WBS trực tiếp + BA trực tiếp + hai phần chung. Giá từng module = ROUND(effort thương mại × (300.000.000/886), 0); điều chỉnh sai số làm tròn toàn hợp đồng -1 VNĐ vào M13. M13: 68,73h, 23.271.085 VNĐ; M14: 15,27h, 5.171.352 VNĐ; Q-13: 84h, 28.442.437 VNĐ. Giờ hiển thị làm tròn hai chữ số, công thức dùng giá trị đầy đủ.
+
+Giá phân bổ không phải khoản hoàn trả mặc định khi cắt phạm vi; áp dụng quy trình CR tại [Dieuphoi-Giamsat.md](Dieuphoi-Giamsat.md).
 
 ---
 
