@@ -14,13 +14,13 @@
 | **`NFR-SEC-03`** | **Bảo mật** | Cơ chế hệ thống đóng (Closed-Loop) | Không có nút Đăng ký; mật khẩu mặc định là ngày sinh (`DDMMYYYY`); không dùng OTP | Rà soát giao diện và kiểm thử API không cho phép tự đăng ký |
 | **`NFR-SEC-04`** | **Bảo mật** | Bắt buộc đổi mật khẩu sau khi reset | Cờ `must_change_password = true` sau khi Admin đặt lại (reset) mật khẩu ở M03 | Chặn điều hướng tới các trang khác khi chưa đổi mật khẩu |
 | **`NFR-SEC-05`** | **Bảo mật** | Kiểm soát phân quyền dữ liệu (RBAC) | Kiểm tra quyền và phạm vi phòng ban tại Backend theo từng request | Gửi token Role khác để gọi API không thuộc quyền (kỳ vọng `403 Forbidden`) |
-| **`NFR-PERF-01`** | **Hiệu năng** | Thời gian phản hồi API thông thường | Độ trễ API $\le$ 500ms (đăng nhập, tìm kiếm, gửi ticket) ở tải bình thường | Postman / k6 đo lường độ trễ mạng nội bộ |
-| **`NFR-PERF-02`** | **Hiệu năng** | Thời gian phản hồi báo cáo tổng hợp | Độ trễ xử lý $\le$ 2.000ms (2 giây) đối với Dashboard và xuất báo cáo | Đo thời gian phản hồi API thống kê dưới tải 50 người dùng đồng thời |
+| **`NFR-PERF-01`** | **Hiệu năng** | Thời gian phản hồi API thông thường | Độ trễ API $\le$ 500ms (đăng nhập, tìm kiếm, gửi ticket) ở tải bình thường (giả định kế hoạch: 20 người dùng đồng thời; trung bình theo từng nhóm API) | Postman / k6 đo lường độ trễ mạng nội bộ; TC-NFR-PERF-01 |
+| **`NFR-PERF-02`** | **Hiệu năng** | Thời gian phản hồi báo cáo tổng hợp | Độ trễ xử lý $\le$ 2.000ms (2 giây) đối với Dashboard và xuất báo cáo | Đo thời gian phản hồi API Dashboard và xuất báo cáo dưới tải 50 người dùng đồng thời; TC-NFR-PERF-02 |
 | **`NFR-PERF-03`** | **Hiệu năng** | Giới hạn tệp tin đính kèm | Tối đa 5 file/ticket, dung lượng $\le$ 5MB/file; chỉ nhận `.pdf`, `.docx`, `.png`, `.jpg` | Thử tải lên file 5.2MB hoặc file script thực thi (`.exe`, `.bat`) |
 | **`NFR-INT-01`** | **Toàn vẹn dữ liệu** | Bất biến trạng thái đơn đã đóng | Ticket ở trạng thái `CLOSED` không được phép chỉnh sửa (`No Reopen`) | Gọi API `PUT/PATCH` cập nhật ticket đã đóng (kỳ vọng `400 Bad Request`) |
 | **`NFR-INT-02`** | **Toàn vẹn dữ liệu** | Ràng buộc hoàn tất đơn | Bắt buộc có `resolution_notes` (Min 10 ký tự) khi chuyển sang `RESOLVED` | Gửi request hoàn tất không có ghi chú (kỳ vọng `422 Unprocessable Entity`) |
 | **`NFR-INT-03`** | **Toàn vẹn dữ liệu** | Kiểm soát xung đột tương tranh | Chặn 2 nhân viên cùng nhận 1 đơn tại cùng thời điểm (Race Condition) | Gửi 2 request claim đồng thời (1 thành công `200`, 1 bị chặn `409 Conflict`) |
-| **`NFR-AVAIL-01`** | **Tính sẵn sàng** | Thời gian hoạt động hệ thống | Uptime $\ge$ 99% trong khung giờ hành chính (08:00 – 17:00 các ngày làm việc) | Nhật ký giám sát Server / Uptime Monitoring |
+| **`NFR-AVAIL-01`** | **Tính sẵn sàng** | Thời gian hoạt động hệ thống | Uptime $\ge$ 99% trong khung giờ hành chính (08:00 – 17:00 các ngày làm việc) | Nhật ký giám sát Server / Uptime Monitoring; TC-NFR-AVAIL-01 |
 
 ---
 
@@ -58,8 +58,10 @@
 ## 3. TẢI VÀ HIỆU NĂNG (PERFORMANCE & SLA)
 
 ### 3.1. Thời gian phản hồi (`NFR-PERF-01`, `NFR-PERF-02`)
-- **Tác vụ tương tác thường nhật:** Đăng nhập, tra cứu ticket, tạo form yêu cầu, tiếp nhận đơn có thời gian phản hồi trung bình **không quá 500ms** trong điều kiện mạng tiêu chuẩn.
+- **Tác vụ tương tác thường nhật:** Đăng nhập, tra cứu ticket, tạo form yêu cầu, tiếp nhận đơn có thời gian phản hồi trung bình **không quá 500ms** trong điều kiện mạng nội bộ tiêu chuẩn, với tải bình thường giả định 20 người dùng đồng thời. Đo trung bình theo từng nhóm API, không gộp các API để che khuất nhóm chậm.
 - **Tác vụ báo cáo tổng hợp:** Các truy vấn Dashboard trực quan, thống kê lưu lượng theo tháng toàn trường có thời gian phản hồi **không quá 2.000ms (2 giây)**, đồng nhất với cam kết kiểm thử hiệu năng trong Kế hoạch chất lượng ([QL-chat-luong.md](../08-project/QL-chat-luong.md)).
+
+**Điều kiện đo hiệu năng (kế hoạch mô phỏng):** Môi trường staging tương đương cấu hình dự kiến, dữ liệu mẫu đại diện được ghi trong biên bản; khởi động tải 2 phút, đo ổn định 10 phút. NFR-PERF-01: 20 người đồng thời (giả định tải bình thường cần BA/PM xác nhận), trung bình từng nhóm API ≤ 500ms. NFR-PERF-02: 50 người đồng thời, đo từng phản hồi Dashboard và xuất Excel/PDF, mỗi phản hồi hoàn chỉnh ≤ 2.000ms. Ghi tải, số mẫu, cấu hình, kích thước dữ liệu và lỗi HTTP; yêu cầu thất bại không được tính là đạt. Đây là tiêu chí kế hoạch, không phải kết quả chạy test.
 
 ### 3.2. Giới hạn lưu trữ tệp đính kèm (`NFR-PERF-03`)
 - Dung lượng tối đa: **5MB** cho mỗi tệp đính kèm; tối đa 5 file cho mỗi Ticket.
@@ -73,3 +75,6 @@
 - **Bất biến trạng thái Ticket đã đóng (`NFR-INT-01`):** Khi Ticket chuyển sang `CLOSED`, CSDL áp dụng ràng buộc ngăn chặn mọi thao tác sửa đổi nội dung và kết quả xử lý.
 - **Ràng buộc giải trình khi hoàn tất (`NFR-INT-02`):** Không cho phép hoàn tất đơn (`RESOLVED`) nếu trường ghi chú kết quả giải quyết (`resolution_notes`) có ít hơn 10 ký tự (bao gồm trường hợp để trống).
 - **Kiểm soát tương tranh (`NFR-INT-03`):** Áp dụng Atomic Update (`UPDATE tickets SET assignee_id = ? WHERE id = ? AND assignee_id IS NULL`) tại tầng CSDL để đảm bảo chỉ có đúng 1 nhân viên tiếp nhận đơn thành công khi có nhiều người cùng bấm nhận.
+
+### Đo tính sẵn sàng (NFR-AVAIL-01)
+- Kỳ đo đề xuất: từng tháng vận hành; chỉ tính 08:00–17:00 (UTC+7) các ngày làm việc theo lịch dự án, gồm cả gián đoạn trong khung cam kết. Probe endpoint chức năng đại diện (đăng nhập/tra cứu Ticket) mỗi phút, lưu timestamp và trạng thái; phút không có dữ liệu giám sát không được tự coi là uptime. Uptime = phút sẵn sàng / tổng phút trong khung cam kết × 100%; đạt ≥ 99%. TEST-04/UAT có thể kiểm tra cơ chế giám sát và số liệu mẫu, không thay thế kết quả đo đủ kỳ vận hành.

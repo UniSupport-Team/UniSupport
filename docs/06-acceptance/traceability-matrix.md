@@ -190,3 +190,13 @@ Mã E-xx có phạm vi trong từng FR. Bảng đối chiếu các ngoại lệ 
 | `FR-M13-03` | `E-02` | `TC-M13-N02` | [#206](https://github.com/UniSupport-Team/UniSupport/issues/206) |
 | `FR-M13-04` | `E-01` | `TC-M13-M04` | [#207](https://github.com/UniSupport-Team/UniSupport/issues/207) |
 | `FR-M14-01` | `E-01` | `TC-M14-M02` | [#212](https://github.com/UniSupport-Team/UniSupport/issues/212) |
+
+## Truy vết yêu cầu phi chức năng (RV-03)
+
+| Mã NFR | Kịch bản kiểm chứng | Đợt / Issue |
+|---|---|---|
+| `NFR-PERF-01` | `TC-NFR-PERF-01`, `TC-M01-M04`, `TC-M05-M03` | TEST-01/02/03, hồi quy TEST-04 — #237–#240 |
+| `NFR-PERF-02` | `TC-NFR-PERF-02`, `TC-M13-E02`, `TC-M13-M03` | TEST-04 — #240 |
+| `NFR-AVAIL-01` | `TC-NFR-AVAIL-01` | TEST-04 — #240; UAT và theo dõi kỳ vận hành |
+
+Đây là ánh xạ kế hoạch, không phải kết quả kiểm thử.
