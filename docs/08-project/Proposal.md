@@ -12,7 +12,7 @@
 
 > **Vai trò:** Bản tổng hợp nội bộ hiện hành, không phải bản sao nguyên trạng của Proposal đã gửi.
 >
-> **Ghi nhận kịch bản mô phỏng (rà soát 29/11/2026):** Giả định khách hàng đồng ý bổ sung M14 qua CR ngày 24/08/2026 và điều chỉnh SLA bảo hành P0–P3 ngày 14/10/2026, căn cứ [PDF điều chỉnh Proposal ngày 29/11/2026](sent/B%C3%A1o%20c%C3%A1o%20%C4%91i%E1%BB%81u%20ch%E1%BB%89nh%20Proposal.pdf). Đây không phải biên bản hoặc bằng chứng phê duyệt thực tế; hồ sơ gốc đã phát hành giữ nguyên.
+> **Ghi nhận kịch bản mô phỏng (rà soát 29/11/2026):** Giả định khách hàng đồng ý bổ sung M14 qua [`CR-01`](https://github.com/UniSupport-Team/UniSupport/issues/241) ngày 24/08/2026 và điều chỉnh SLA bảo hành P0–P3 qua [`CR-02`](https://github.com/UniSupport-Team/UniSupport/issues/242) ngày 14/10/2026, căn cứ [PDF điều chỉnh Proposal ngày 29/11/2026](sent/B%C3%A1o%20c%C3%A1o%20%C4%91i%E1%BB%81u%20ch%E1%BB%89nh%20Proposal.pdf). Đây không phải biên bản hoặc bằng chứng phê duyệt thực tế; hồ sơ gốc đã phát hành giữ nguyên.
 >
 > **Hiệu lực:** Các điều khoản điều chỉnh là baseline quản lý nội bộ, chờ xác nhận của khách hàng; không thay thế điều khoản đã thỏa thuận khi chưa có phê duyệt.
 
@@ -203,9 +203,9 @@ Các sản phẩm bàn giao chính thức vào tháng cuối của dự án bao 
 
 * Mọi phát sinh, thay đổi về phạm vi hoặc tiến độ sẽ được thảo luận công khai và thống nhất bằng văn bản trước khi thực hiện.
 
-* **Phát sinh yêu cầu mới ngoài phạm vi:** Phạm vi chức năng được hai bên thống nhất tại cuối MS-00 – cuối Tuần 3 (18/09/2026). Sau thời điểm này, mọi yêu cầu bổ sung hoặc thay đổi sẽ được xem xét riêng về thời gian và kinh phí trước khi thực hiện.
+* **Phát sinh yêu cầu mới ngoài phạm vi:** Phạm vi chức năng dự kiến được chốt tại cuối MS-00 – cuối Tuần 3 (18/09/2026), chỉ có hiệu lực sau xác nhận bằng văn bản/email; xem quy tắc chuyển mốc tại [Điều chỉnh Proposal, Mục 5.1](Dieu-chinh-proposal.md). Sau khi khóa phạm vi, mọi yêu cầu bổ sung hoặc thay đổi sẽ được xem xét riêng về thời gian và kinh phí trước khi thực hiện.
 
-* **Thay đổi yêu cầu nghiệp vụ:** Thống nhất và chốt văn bản yêu cầu tại cuối MS-00 – cuối Tuần 3 (18/09/2026). Mọi yêu cầu thay đổi sau thời điểm này phải tuân theo quy trình quản lý thay đổi chính thức và đánh giá lại ngân sách/tiến độ.
+* **Thay đổi yêu cầu nghiệp vụ:** Dự kiến chốt văn bản yêu cầu tại cuối MS-00 – cuối Tuần 3 (18/09/2026), phản hồi tối đa 03 ngày làm việc; chỉ khóa khi có xác nhận bằng văn bản/email. Mọi yêu cầu thay đổi sau khi khóa phạm vi phải tuân theo quy trình quản lý thay đổi chính thức và đánh giá lại ngân sách/tiến độ.
 
 ### 9.2. Cam kết từ Đơn vị triển khai (Tổ hợp Dự án UniSupport)
 
