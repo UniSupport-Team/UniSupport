@@ -188,6 +188,22 @@ Các phương án điều phối bao gồm:
 
 Mọi đề xuất bổ sung hoặc điều chuyển nhân sự cần được trao đổi và thống nhất với Ban quản lý trước khi thực hiện.
 
+**Kịch bản điều phối nguồn lực khi phát sinh sự cố và yêu cầu thay đổi**
+
+| Tình huống giả định | Phương án điều phối | Nguồn lực và chi phí |
+|---|---|---|
+| Phát hiện lỗi P1 thuộc M12 trong UAT ngày 09/12/2026, cần 8h xử lý. | PM phân công Dev 2 sửa lỗi, QA kiểm thử lại; theo dõi SLA P1 (phản hồi 1h, khắc phục 8–12h). Không nghiệm thu khi còn P1 mở. | Sử dụng 2h dự kiến dành cho UAT thuộc M12 (trong 26h WBS của Dev 2); nếu thiếu, trình duyệt 6h bổ sung từ quỹ dự phòng, tương đương 656.100 VNĐ. Tải Dev 2 tuần UAT dự kiến tăng từ 2h lên 8h. |
+| Khách hàng gửi CR tương đương 16h kỹ thuật sau MS-02. | Dự kiến bố trí Senior 8h và Dev 1 8h trong tuần 16–20/11/2026, nếu CR được duyệt và phù hợp năng lực, lịch thực hiện. | Tải Senior tăng từ 0h lên 8h, Dev 1 từ 6h lên 14h; chi phí kỹ thuật dự kiến 3.207.600 VNĐ. Không sử dụng 80h bug-fix trong baseline. |
+
+PM kiểm tra tải tối đa 24h/tuần/người kỹ thuật, lịch thực hiện cụ thể để đáp ứng SLA, effort BA/QA bổ sung (nếu cần) và ngân sách dự phòng còn lại trước khi điều phối. Nếu không đủ nguồn lực hoặc không đáp ứng SLA, PM báo cáo và trình phương án điều chỉnh.
+
+**Căn cứ đối chiếu:**
+- [Master Schedule.xlsx](Master%20Schedule.xlsx) – sheet WBS: nguồn giờ công theo module; sheet Lịch bug-fix: phân bổ giờ kiểm thử/sửa lỗi và kịch bản phát sinh; sheet Tải nhân sự theo tuần: tải dự kiến và nguồn giờ theo module.
+- [Master-schedule.md](Master-schedule.md): kế hoạch triển khai, phân bổ 26h M12 của Dev 2 (21h phát triển + 3h TEST-04 + 2h UAT) và kịch bản năng lực CR.
+- [Ngan-sach-nhan-su.md](Ngan-sach-nhan-su.md): ngân sách và chi phí nhân sự.
+
+Các tình huống trên là kịch bản điều phối dự kiến, không phải sự cố hoặc CR thực tế; không làm thay đổi baseline 886h và giá trị hợp đồng 300.000.000 VNĐ khi chưa có phê duyệt điều chỉnh.
+
 ### 4.3. Duy trì động lực và gắn kết đội ngũ
 Bên cạnh việc điều phối công việc, PM cần quan tâm đến tinh thần làm việc và sự gắn kết giữa các thành viên.
 
