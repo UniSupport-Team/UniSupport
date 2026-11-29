@@ -75,7 +75,7 @@ Lộ trình triển khai gồm 5 giai đoạn chính bằng cách tích hợp c�
 
 ## 6. KẾT LUẬN VÀ ĐỀ XUẤT PHÊ DUYỆT
 
-**Ghi nhận kịch bản mô phỏng (rà soát 29/11/2026):** Giả định khách hàng đồng ý bổ sung M14 qua [`CR-01`](https://github.com/UniSupport-Team/UniSupport/issues/241) ngày 24/08/2026 và điều chỉnh SLA bảo hành P0–P3 qua [`CR-02`](https://github.com/UniSupport-Team/UniSupport/issues/242) ngày 14/10/2026. Ngày CR-01 đã được chuẩn hóa trong kịch bản quản lý tại Change Log v1.2.0; [PDF điều chỉnh Proposal ngày 29/11/2026](sent/B%C3%A1o%20c%C3%A1o%20%C4%91i%E1%BB%81u%20ch%E1%BB%89nh%20Proposal.pdf) đã được đối chiếu cùng workbook bản chốt 24/08 (file gốc trùng SHA Git blob với repository): lịch sử v1.2.0 ngày 24/08 và baseline M14 khớp. Bản sửa RV-02 tách điều kiện hoàn thành nội bộ/xác nhận khách hàng đã được chuẩn bị riêng, chưa thay hai file trong repository theo phạm vi rà soát hiện tại. Đây không phải biên bản hoặc bằng chứng phê duyệt thực tế; hồ sơ gốc đã phát hành giữ nguyên.
+**Hồ sơ đối chiếu ngày 29/11/2026.** Baseline mô phỏng hiện hành v2.4.0 (13/11/2026). SHA Git blob của PDF điều chỉnh là `4ff8df7a3c75d64bf96e81c4542adfd2e1735a8c`; SHA Git blob của Master Schedule.xlsx sau khi dọn dữ liệu là `a69618a648a64b365d07535dd4f90f8dd1974715`. CR-01 thuộc v1.2.0 (24/08/2026), CR-02 thuộc v2.3.0 (14/10/2026). Hai mốc CR là dữ liệu mô phỏng.
 
 Bản cập nhật Proposal này được xây dựng nhằm tối ưu hóa chất lượng hệ thống **UniSupport** khi đưa vào vận hành thực tế, đồng thời minh bạch hóa quy trình phối hợp để giảm thiểu rủi ro cho cả hai bên. Việc cấu trúc lại lộ trình theo các cột mốc trọng tâm không chỉ giúp kiểm soát chất lượng chặt chẽ từng phân hệ mà còn đảm bảo dự án về đích đúng tiến độ cam kết.
 
