@@ -169,3 +169,8 @@ SLA, đo lường sản phẩm, tiêu chuẩn nghiệm thu và lộ trình.
 
 ### 🔒 [Quản Trị Dự Án](08-project/Dieuphoi-Giamsat.md)
 Điều phối, giám sát, kiểm soát thay đổi và báo cáo.
+
+
+### Bản cập nhật Proposal hiện hành
+
+- [PDF điều chỉnh ngày 29/11/2026](08-project/updates/Proposal_dieu_chinh_29-11-2026.pdf): bản cập nhật mô phỏng, gồm cơ chế lấy phản hồi từ xa; chưa có bằng chứng gửi hoặc phê duyệt thực tế. Hồ sơ đã gửi trước đây giữ nguyên tại `sent/`.
