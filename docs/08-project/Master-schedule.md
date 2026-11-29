@@ -185,11 +185,14 @@ Dự án được tổ chức theo 5 cột mốc tuần tự (`MS-00` → `MS-04
 
 ### 4. Lịch sử thay đổi kế hoạch tiến độ (Sheet `Change Log`)
 
-Ngày cập nhật tài liệu không phải ngày thực hiện công việc. Các trạng thái phê duyệt thuộc kịch bản mô phỏng.
+Các ngày trong bảng là mốc quản lý mô phỏng, không phải ngày commit hoặc bằng chứng phê duyệt thực tế. Ngày 29/11/2026 là ngày rà soát tài liệu.
 
 | Phiên bản | Ngày cập nhật | Nội dung chính | Phụ trách / trạng thái |
 | :--- | :--- | :--- | :--- |
-| v2.1.0 | 29/11/2026 | Bổ sung M14 (8h điều chuyển từ M13); cập nhật Q-13, SLA bảo hành P0–P3, khóa phạm vi, điều kiện nghiệm thu và cơ chế khách hàng dùng thử. Giữ nguyên 886h, 300 triệu đồng và hạn bàn giao. | Khách hàng / phê duyệt giả định đối với M14 và SLA; không có bằng chứng phê duyệt thực tế |
+| v2.4.0 | 13/11/2026 | Hoàn thiện cơ chế dùng thử, phản hồi và quản lý CR. | PM / mô phỏng |
+| v2.3.0 | 14/10/2026 | Chuẩn hóa kiểm thử, SLA P0–P3 và xử lý lỗi. | PM, khách hàng / mô phỏng |
+| v2.2.0 | 21/09/2026 | Bổ sung M14 qua CR; điều chuyển 8h từ M13, cập nhật Q-13. Giữ nguyên 886h, 300 triệu đồng và hạn bàn giao. | Khách hàng / phê duyệt giả định |
+| v2.1.0 | 18/09/2026 | Hoàn thiện phạm vi, prototype và điều kiện nghiệm thu. | PM, khách hàng / mô phỏng |
 | v2.0.0 | 01/09/2026 | Thiết lập Master Schedule 16 tuần, MS-00–MS-04. | PM / baseline mô phỏng |
 | v1.1.0 | 24/08/2026 | Tái cấu trúc 5 milestone, kiểm thử theo mốc và gối đầu M04. | Khách hàng / baseline mô phỏng |
 | v1.0.0 | 17/08/2026 | Khởi tạo Proposal, phạm vi và ngân sách 300 triệu đồng. | Khách hàng / baseline mô phỏng |

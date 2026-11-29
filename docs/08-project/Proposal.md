@@ -12,7 +12,7 @@
 
 > **Vai trò:** Bản tổng hợp nội bộ hiện hành, không phải bản sao nguyên trạng của Proposal đã gửi.
 >
-> **Ghi nhận mô phỏng ngày 29/11/2026:** Giả định khách hàng đồng ý bổ sung M14 và điều chỉnh SLA bảo hành P0–P3, căn cứ [PDF điều chỉnh Proposal ngày 29/11/2026](sent/B%C3%A1o%20c%C3%A1o%20%C4%91i%E1%BB%81u%20ch%E1%BB%89nh%20Proposal.pdf). Đây không phải biên bản hoặc bằng chứng phê duyệt thực tế; hồ sơ gốc đã phát hành giữ nguyên.
+> **Ghi nhận kịch bản mô phỏng (rà soát 29/11/2026):** Giả định khách hàng đồng ý bổ sung M14 qua CR ngày 21/09/2026 và điều chỉnh SLA bảo hành P0–P3 ngày 14/10/2026, căn cứ [PDF điều chỉnh Proposal ngày 29/11/2026](sent/B%C3%A1o%20c%C3%A1o%20%C4%91i%E1%BB%81u%20ch%E1%BB%89nh%20Proposal.pdf). Đây không phải biên bản hoặc bằng chứng phê duyệt thực tế; hồ sơ gốc đã phát hành giữ nguyên.
 >
 > **Hiệu lực:** Các điều khoản điều chỉnh là baseline quản lý nội bộ, chờ xác nhận của khách hàng; không thay thế điều khoản đã thỏa thuận khi chưa có phê duyệt.
 
