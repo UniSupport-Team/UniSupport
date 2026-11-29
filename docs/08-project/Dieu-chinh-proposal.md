@@ -24,7 +24,7 @@ Lộ trình triển khai gồm 5 giai đoạn chính bằng cách tích hợp c�
 
 | Cột mốc | Thời gian | Nội dung hoàn thành & Bàn giao |
 | :--- | :---: | :--- |
-| **MS-00 – Khởi động** | Tuần 1 – 3<br>*(01/09 – 18/09)* | - Khảo sát quy trình nghiệp vụ & hoàn thiện tài liệu đặc tả yêu cầu.<br>- Thiết kế kiến trúc tổng thể, cơ sở dữ liệu và khởi tạo hạ tầng kỹ thuật (`INF-01`).<br>- Hoàn thiện bản mẫu giao diện tương tác (**Interactive Prototype**) cho cả 4 vai trò để khách hàng duyệt luồng màn hình và khóa phạm vi thiết kế.<br>*(Lưu ý: Module M01 bắt đầu triển khai từ MS-01)*. |
+| **MS-00 – Khởi động** | Tuần 1 – 3<br>*(01/09 – 18/09)* | - Khảo sát quy trình nghiệp vụ & hoàn thiện tài liệu đặc tả yêu cầu.<br>- Thiết kế kiến trúc tổng thể, cơ sở dữ liệu và khởi tạo hạ tầng kỹ thuật (`INF-01`).<br>- Hoàn thiện bản mẫu giao diện tương tác (**Interactive Prototype**) cho cả 4 vai trò để khách hàng duyệt luồng màn hình và khóa phạm vi thiết kế.<br>*(M01 bắt đầu theo kế hoạch MS-01; áp dụng điều kiện chuyển mốc tại Mục 5.1)*. |
 | **MS-01 – Nền tảng** | Tuần 4 – 6<br>*(21/09 – 14/10)* | - Phát triển phân hệ nền tảng: Đăng nhập & Xác thực (`M01`), Vai trò & Phân quyền (`M02`), Quản lý tài khoản (`M03`).<br>- **Kiểm thử & Khách hàng test (08/10 – 14/10):** QA/QC thực hiện kiểm thử Đợt 1 và phối hợp khách hàng trực tiếp dùng thử, nghiệm thu sơ bộ giai đoạn nền tảng. |
 | **MS-02 – Ticket và Phân hệ sinh viên** | Tuần 7 – 11<br>*(12/10 – 13/11)* | - Khởi động Module [`M04`](../03-modules/M04-quan-ly-danh-muc/prd.md) (Quản lý danh mục) từ **12/10**, gối đầu (overlap) có chủ đích 3 ngày (12/10 – 14/10) với giai đoạn kiểm thử MS-01 để tối ưu thời gian chờ.<br>- Triển khai trọn vẹn quy trình vòng đời Ticket (`M04`–`M11`) và phân hệ sinh viên.<br>- Kiểm thử QA/QC Đợt 2 và Đợt 3; khách hàng trực tiếp dùng thử và xác nhận phản hồi. |
 | **MS-03 – Giám sát Dashboard** | Tuần 12 – 14<br>*(16/11 – 04/12)* | - Giám sát tiến độ và cảnh báo chậm hạn SLA thời gian thực (`M12`).<br>- Dashboard thống kê và xuất báo cáo điều hành dành cho cấp quản lý (`M13`).<br>- Quản lý đa ngôn ngữ Việt/Anh ([`M14`](../03-modules/M14-quan-ly-da-ngon-ngu/prd.md)), dự kiến thực hiện song song M13.<br>- Kiểm thử QA/QC Đợt 4; khách hàng trực tiếp dùng thử và xác nhận phản hồi. |
@@ -62,7 +62,8 @@ Lộ trình triển khai gồm 5 giai đoạn chính bằng cách tích hợp c�
 - **4.3. Phạm vi công việc (Scope of Work):** Bổ sung Module Quản lý đa ngôn ngữ `M14` (1 FR, 2 AC) bằng cách điều chuyển 8h từ `M13`, giữ nguyên tổng số giờ dự án (886h) và không tăng giá trị hợp đồng; 2 module `M13` và `M14` được gộp chung trong hạng mục báo giá [`Q-13`](Bao-gia-cho-khach.md) (28.761.538đ). Hai module có giá trị phân bổ riêng: M13 23.532.168 VNĐ, M14 5.229.370 VNĐ, theo công thức tại [Báo giá](Bao-gia-cho-khach.md); không tách thêm hạng mục hợp đồng. Phạm vi kỹ thuật chi tiết tại [*PRD M14*](../03-modules/M14-quan-ly-da-ngon-ngu/prd.md).
 
 ## 5. ĐIỀU CHỈNH VÀ LÀM RÕ CÁC ĐIỀU KHOẢN PROPOSAL
-- **5.1. Khóa phạm vi:** Cuối `MS-00` (18/09/2026), hai bên chốt phạm vi thiết kế và yêu cầu bằng văn bản/email; Khách hàng phản hồi tối đa trong **03 ngày làm việc**; nếu chưa có xác nhận bằng văn bản/email, PM báo cáo và chưa khóa phạm vi. Mọi thay đổi sau đó xử lý theo quy trình **CR**.
+- **5.1. Khóa phạm vi:** Cuối `MS-00` (18/09/2026), hai bên chốt phạm vi thiết kế và yêu cầu bằng văn bản/email; Khách hàng phản hồi tối đa trong **03 ngày làm việc**; nếu chưa có xác nhận bằng văn bản/email, PM báo cáo và chưa khóa phạm vi. Mọi thay đổi sau khi khóa phạm vi xử lý theo quy trình **CR**.
+  - **Quy tắc chuyển MS-00 → MS-01:** Ngày 18/09 là mốc bàn giao demo và hoàn tất công việc nội bộ MS-00; thời hạn phản hồi là 23/09/2026 (03 ngày làm việc, 21–23/09). Nếu chưa có xác nhận bằng văn bản/email, trạng thái MS-00 là chờ xác nhận, chưa khóa phạm vi. Từ 21/09, PM chỉ cho phép chuẩn bị kỹ thuật không phụ thuộc phạm vi đang chờ duyệt (môi trường, khung dự án, kiểm tra hạ tầng); chỉ triển khai chức năng phụ thuộc yêu cầu sau khi xác nhận. Nếu ảnh hưởng kế hoạch M01 hoặc hết hạn phản hồi, PM báo cáo sai lệch và trình phương án xử lý; không tự đổi baseline hoặc coi im lặng là đồng ý.
 - **5.2. Bảo mật:** Cam kết bảo vệ tài khoản, dữ liệu và thông tin nội bộ **trong giới hạn kỹ thuật của các module M01–M03 và tài liệu [NFR](../05-non-functional-requirements/) hiện hành** (không bao gồm các hạng mục bảo mật nâng cao ngoài NFR).
 - **5.3. Bảo hành:** Giữ thời hạn bảo hành **06 tháng** và **khung giờ hỗ trợ hành chính** theo Proposal ban đầu. Thay quy định phản hồi 24h bằng bảng SLA (áp dụng trong giờ làm việc cho lỗi phát sinh từ mã nguồn phần mềm của đội ngũ phát triển) theo [*Tài liệu Điều phối và Giám sát dự án (Dieuphoi-Giamsat.md)*](Dieuphoi-Giamsat.md):
   - **P0:** Phản hồi trong 15 phút / Khắc phục trong 2–4 giờ.
@@ -74,7 +75,7 @@ Lộ trình triển khai gồm 5 giai đoạn chính bằng cách tích hợp c�
 
 ## 6. KẾT LUẬN VÀ ĐỀ XUẤT PHÊ DUYỆT
 
-**Ghi nhận kịch bản mô phỏng (rà soát 29/11/2026):** Giả định khách hàng đồng ý bổ sung M14 qua CR ngày 24/08/2026 và điều chỉnh SLA bảo hành P0–P3 ngày 14/10/2026, căn cứ [PDF điều chỉnh Proposal ngày 29/11/2026](sent/B%C3%A1o%20c%C3%A1o%20%C4%91i%E1%BB%81u%20ch%E1%BB%89nh%20Proposal.pdf). Đây không phải biên bản hoặc bằng chứng phê duyệt thực tế; hồ sơ gốc đã phát hành giữ nguyên.
+**Ghi nhận kịch bản mô phỏng (rà soát 29/11/2026):** Giả định khách hàng đồng ý bổ sung M14 qua [`CR-01`](https://github.com/UniSupport-Team/UniSupport/issues/241) ngày 24/08/2026 và điều chỉnh SLA bảo hành P0–P3 qua [`CR-02`](https://github.com/UniSupport-Team/UniSupport/issues/242) ngày 14/10/2026, căn cứ [PDF điều chỉnh Proposal ngày 29/11/2026](sent/B%C3%A1o%20c%C3%A1o%20%C4%91i%E1%BB%81u%20ch%E1%BB%89nh%20Proposal.pdf). Đây không phải biên bản hoặc bằng chứng phê duyệt thực tế; hồ sơ gốc đã phát hành giữ nguyên.
 
 Bản cập nhật Proposal này được xây dựng nhằm tối ưu hóa chất lượng hệ thống **UniSupport** khi đưa vào vận hành thực tế, đồng thời minh bạch hóa quy trình phối hợp để giảm thiểu rủi ro cho cả hai bên. Việc cấu trúc lại lộ trình theo các cột mốc trọng tâm không chỉ giúp kiểm soát chất lượng chặt chẽ từng phân hệ mà còn đảm bảo dự án về đích đúng tiến độ cam kết.
 
@@ -89,8 +90,8 @@ Trân trọng cảm ơn!
 | Phiên bản | Ngày cập nhật | Nội dung chính | Phụ trách / trạng thái |
 | :--- | :--- | :--- | :--- |
 | v2.4.0 | 13/11/2026 | Hoàn thiện cơ chế dùng thử, phản hồi và quản lý CR. | PM / mô phỏng |
-| v2.3.0 | 14/10/2026 | Chuẩn hóa kiểm thử, SLA P0–P3 và xử lý lỗi. | PM, khách hàng / mô phỏng |
+| v2.3.0 | 14/10/2026 | Chuẩn hóa kiểm thử, SLA P0–P3 và xử lý lỗi ([`CR-02`](https://github.com/UniSupport-Team/UniSupport/issues/242)). | PM, khách hàng / mô phỏng |
 | v2.1.0 | 18/09/2026 | Hoàn thiện phạm vi, prototype và điều kiện nghiệm thu. | PM, khách hàng / mô phỏng |
 | v2.0.0 | 01/09/2026 | Thiết lập Master Schedule 16 tuần, MS-00–MS-04. | PM / baseline mô phỏng |
-| v1.1.0 | 24/08/2026 | Tái cấu trúc 5 milestone, kiểm thử theo mốc và gối đầu M04. Bổ sung M14 qua CR; điều chuyển 8h từ M13, cập nhật Q-13. Giữ nguyên 886h, 300 triệu đồng và hạn bàn giao. | Khách hàng / phê duyệt giả định |
+| v1.1.0 | 24/08/2026 | Tái cấu trúc 5 milestone, kiểm thử theo mốc và gối đầu M04. Bổ sung M14 qua [`CR-01`](https://github.com/UniSupport-Team/UniSupport/issues/241); điều chuyển 8h từ M13, cập nhật Q-13. Giữ nguyên 886h, 300 triệu đồng và hạn bàn giao. | Khách hàng / phê duyệt giả định |
 | v1.0.0 | 17/08/2026 | Khởi tạo Proposal, phạm vi và ngân sách 300 triệu đồng. | Khách hàng / baseline mô phỏng |
