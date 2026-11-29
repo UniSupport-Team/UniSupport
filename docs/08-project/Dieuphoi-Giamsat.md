@@ -157,7 +157,7 @@ Mọi thay đổi về phạm vi, tiến độ, chi phí hoặc kỹ thuật đ�
 | **Vừa (Medium)** | Thay đổi tính năng hoặc trễ deadline < 1 tuần, trong hạn mức chi phí dự phòng. | PM & Đại diện Khách hàng |
 | **Lớn (Major)** | Thay đổi phạm vi cốt lõi, trễ milestone chính hoặc vượt ngân sách. | Ban quản lý & Khách hàng |
 
-**Hồ sơ CR mô phỏng (truy vết lịch sử):** [`CR-01`](https://github.com/UniSupport-Team/UniSupport/issues/241) — bổ sung M14 (24/08/2026, trước khóa baseline MS-00); [`CR-02`](https://github.com/UniSupport-Team/UniSupport/issues/242) — điều chỉnh SLA bảo hành (14/10/2026). Đây là ngày mô phỏng đã ghi trong Proposal, không phải ngày tạo issue hay phê duyệt thực tế. Hồ sơ ghi đánh giá tác động sáu chiều, cấp phê duyệt giả định và liên kết tài liệu/task; không làm thay đổi baseline.
+**Hồ sơ CR mô phỏng (truy vết lịch sử):** [`CR-01`](https://github.com/UniSupport-Team/UniSupport/issues/241) — bổ sung M14 (24/08/2026, trước khi khóa phạm vi MS-00 theo kịch bản mô phỏng v1.2.0); [`CR-02`](https://github.com/UniSupport-Team/UniSupport/issues/242) — điều chỉnh SLA bảo hành (14/10/2026). Đây là ngày mô phỏng đã ghi trong Proposal, không phải ngày tạo issue hay phê duyệt thực tế. Hồ sơ ghi đánh giá tác động sáu chiều, cấp phê duyệt giả định và liên kết tài liệu/task; không làm thay đổi baseline.
 
 #### C. Danh mục tài liệu bắt buộc cập nhật đồng bộ khi CR được duyệt:
 Khi một Yêu cầu Thay đổi được thông qua, nhóm chịu trách nhiệm cập nhật đồng bộ các tài liệu gốc sau:
