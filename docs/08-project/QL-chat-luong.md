@@ -113,7 +113,7 @@ Thực hiện trên bản build đủ ổn định trước UAT hoặc bàn giao
 
 ### 3.3. Trọng tâm 3 — Kiểm thử nghiệm thu người dùng (UAT)
 
-MS-01–MS-03 kiểm thử nội bộ bắt buộc, khách hàng dùng thử tự nguyện; UAT chính thức tại MS-04 theo [quy tắc kiểm thử và đóng mốc](Master-schedule.md#quy-tắc-kiểm-thử-và-đóng-mốc).
+MS-01–MS-03 kiểm thử nội bộ bắt buộc, PM tổ chức khách hàng dùng thử theo lịch; ghi nhận hoàn thành nội bộ độc lập với trạng thái Chờ xác nhận/Đã xác nhận của khách hàng. Không thay thế xác nhận khách hàng; UAT và nghiệm thu chính thức bắt buộc tại MS-04 theo [quy tắc kiểm thử và đóng mốc](Master-schedule.md#quy-tắc-kiểm-thử-và-đóng-mốc).
 
 **Kịch bản:** PM và QC chuẩn bị kịch bản dựa trên AC; người dùng/bên nghiệm thu thực hiện các thao tác theo vai trò trong PRD.
 
