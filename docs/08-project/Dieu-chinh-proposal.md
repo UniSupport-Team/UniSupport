@@ -1,6 +1,6 @@
 # BÁO CÁO ĐIỀU CHỈNH KẾ HOẠCH TRIỂN KHAI DỰ ÁN (PROPOSAL)
 
-**UniSupport • Tài liệu quản lý dự án** | *Bản chờ phê duyệt – 24/08/2026*
+**UniSupport • Tài liệu quản lý dự án** | *Bản chờ phê duyệt – cập nhật 28/11/2026 (khởi tạo 24/08/2026)*
 
 ---
 
@@ -61,7 +61,7 @@ Lộ trình triển khai gồm 5 giai đoạn chính bằng cách tích hợp c�
 - **4.3. Phạm vi công việc (Scope of Work):** Bổ sung Module Quản lý đa ngôn ngữ `M14` (1 FR, 2 AC) bằng cách điều chuyển 8h từ `M13`, giữ nguyên tổng số giờ dự án (886h) và không tăng giá trị hợp đồng; 2 module `M13` và `M14` được gộp chung trong hạng mục báo giá [`Q-13`](Bao-gia-cho-khach.md) (28.442.437đ). Phạm vi kỹ thuật chi tiết tại [*PRD M14*](../03-modules/M14-quan-ly-da-ngon-ngu/prd.md).
 
 ## 5. ĐIỀU CHỈNH VÀ LÀM RÕ CÁC ĐIỀU KHOẢN PROPOSAL
-- **5.1. Khóa phạm vi:** Cuối `MS-00` (18/09/2026), hai bên chốt phạm vi thiết kế và yêu cầu bằng văn bản/email; Khách hàng phản hồi tối đa trong **03 ngày làm việc**; quá hạn này phạm vi được xem là mặc định phê duyệt. Mọi thay đổi sau đó xử lý theo quy trình **CR**.
+- **5.1. Khóa phạm vi:** Cuối `MS-00` (18/09/2026), hai bên chốt phạm vi thiết kế và yêu cầu bằng văn bản/email; Khách hàng phản hồi tối đa trong **03 ngày làm việc**; nếu chưa có xác nhận bằng văn bản/email, PM báo cáo và chưa khóa phạm vi. Mọi thay đổi sau đó xử lý theo quy trình **CR**.
 - **5.2. Bảo mật:** Cam kết bảo vệ tài khoản, dữ liệu và thông tin nội bộ **trong giới hạn kỹ thuật của các module M01–M03 và tài liệu [NFR](../05-non-functional-requirements/) hiện hành** (không bao gồm các hạng mục bảo mật nâng cao ngoài NFR).
 - **5.3. Bảo hành:** Giữ thời hạn bảo hành **06 tháng** và **khung giờ hỗ trợ hành chính** theo Proposal ban đầu. Thay quy định phản hồi 24h bằng bảng SLA (áp dụng trong giờ làm việc cho lỗi phát sinh từ mã nguồn phần mềm của đội ngũ phát triển) theo [*Tài liệu Điều phối và Giám sát dự án (Dieuphoi-Giamsat.md)*](Dieuphoi-Giamsat.md):
   - **P0:** Phản hồi trong 15 phút / Khắc phục trong 2–4 giờ.
