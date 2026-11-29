@@ -1,6 +1,6 @@
 # BÁO CÁO ĐIỀU CHỈNH KẾ HOẠCH TRIỂN KHAI DỰ ÁN (PROPOSAL)
 
-**UniSupport • Tài liệu quản lý dự án** | *Bản chờ phê duyệt – cập nhật 28/11/2026 (khởi tạo 24/08/2026)*
+**UniSupport • Tài liệu quản lý dự án** | *Bản cập nhật mô phỏng – 29/11/2026 (khởi tạo 24/08/2026)*
 
 ---
 
@@ -73,6 +73,9 @@ Lộ trình triển khai gồm 5 giai đoạn chính bằng cách tích hợp c�
 - **5.5. Hiệu lực:** Các điều khoản trên thay thế nội dung tương ứng trong [Proposal](Proposal.md) ban đầu ngay khi được phê duyệt; các điều khoản khác giữ nguyên. Không làm thay đổi tổng **886 giờ công**, giá trị **300.000.000 VNĐ** hoặc tiến độ **MS-00 – MS-04**.
 
 ## 6. KẾT LUẬN VÀ ĐỀ XUẤT PHÊ DUYỆT
+
+**Ghi nhận mô phỏng ngày 29/11/2026:** Giả định khách hàng đồng ý bổ sung M14 và điều chỉnh SLA bảo hành P0–P3, căn cứ [PDF điều chỉnh Proposal ngày 29/11/2026](updates/Proposal_dieu_chinh_29-11-2026.pdf). Đây không phải biên bản hoặc bằng chứng phê duyệt thực tế; hồ sơ gốc đã phát hành giữ nguyên.
+
 Bản cập nhật Proposal này được xây dựng nhằm tối ưu hóa chất lượng hệ thống **UniSupport** khi đưa vào vận hành thực tế, đồng thời minh bạch hóa quy trình phối hợp để giảm thiểu rủi ro cho cả hai bên. Việc cấu trúc lại lộ trình theo các cột mốc trọng tâm không chỉ giúp kiểm soát chất lượng chặt chẽ từng phân hệ mà còn đảm bảo dự án về đích đúng tiến độ cam kết.
 
 Kính mong **Ban Giám hiệu** xem xét và phê duyệt các nội dung điều chỉnh trên trước ngày **[28/08/2026]** để đội ngũ dự án có cơ sở triển khai các bước tiếp theo một cách đồng bộ, an toàn và hiệu quả nhất.
