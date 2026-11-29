@@ -49,6 +49,7 @@ Lộ trình triển khai gồm 5 giai đoạn chính bằng cách tích hợp c�
 #### 3.2.3. Quy trình phối hợp dùng thử và xác nhận (Áp dụng cho MS-01 – MS-03)
 - **Tổ chức dùng thử và ghi nhận kết quả:** Quản lý dự án (PM) tổ chức cho khách hàng trực tiếp dùng thử theo đúng lịch và kịch bản đã thống nhất; Chuyên viên phân tích nghiệp vụ (BA) ghi nhận kết quả, tổng hợp phản hồi để hai bên thực hiện xác nhận nghiệm thu sơ bộ (tại `MS-01`) hoặc xác nhận phản hồi (tại `MS-02` – `MS-03`).
 - **Xử lý trường hợp khách hàng vắng mặt:** Nếu khách hàng vắng mặt hoặc không tham gia đúng lịch hẹn, PM sẽ lập biên bản ghi nhận trạng thái “Chờ xác nhận” và phối hợp thống nhất lịch hẹn lại.
+- **Lấy phản hồi từ xa:** Khi khách hàng vắng mặt, PM phối hợp BA gửi đường dẫn Staging, tài khoản dùng thử qua kênh an toàn, video demo/hướng dẫn, kết quả kiểm thử và biểu mẫu phản hồi. Với MS-02, ưu tiên gửi trong TEST-02/TEST-03 và thu phản hồi trước ngày 16/11/2026 (bắt đầu MS-03). Nếu chưa có phản hồi, giữ trạng thái Chờ xác nhận, báo cáo rủi ro và thống nhất với khách hàng phương án tiếp tục các công việc không bị ảnh hưởng; không mặc nhiên nghiệm thu hoặc đồng ý. Phản hồi ngoài phạm vi xử lý theo CR.
 - **Nguyên tắc xác nhận độc lập:** Kết quả kiểm thử nội bộ của đội ngũ QA/QC chỉ phục vụ đảm bảo chất lượng kỹ thuật, không thay thế cho sự xác nhận trực tiếp từ phía khách hàng.
 - **Kiểm soát tiến độ và phạm vi phát sinh:**
   - PM có trách nhiệm báo cáo chính thức nếu việc dời lịch hẹn lại làm ảnh hưởng đến các cột mốc tiến độ chung của dự án.
