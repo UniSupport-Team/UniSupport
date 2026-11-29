@@ -148,6 +148,6 @@
 
 * **AC-01:** (FR-M05-03/AC-01) Khi Ticket ở trạng thái `New`, sinh viên sửa Tiêu đề và Nội dung hợp lệ $\rightarrow$ Hệ thống lưu thành công và ghi lịch sử truy vết.
 * **AC-02:** (FR-M05-03/AC-02) Form chỉnh sửa khóa hoàn toàn trường Phòng ban và Danh mục; Backend từ chối payload thay đổi hai trường với lỗi `400 Bad Request` (`BR-02`, `E-02`).
-* **AC-03:** (FR-M05-03/AC-03) Khi Ticket đã chuyển sang `In Progress` hoặc các trạng thái khác $\rightarrow$ Nút "Chỉnh sửa đơn" bị ẩn, gọi API trực tiếp trả về lỗi `400 Bad Request`.
+* **AC-03:** (FR-M05-03/AC-03) Khi Ticket đã chuyển sang `In Progress` hoặc các trạng thái khác $\rightarrow$ Nút "Chỉnh sửa đơn" bị ẩn, gọi API trực tiếp trả về lỗi `400 Bad Request`. Nếu Ticket chuyển từ `New` sang `In Progress` trong lúc sinh viên đang sửa (`E-01`), khi lưu, hệ thống từ chối cập nhật, thông báo "Đơn đã được nhân viên tiếp nhận xử lý, không thể chỉnh sửa", giữ nguyên dữ liệu đã lưu và tải lại giao diện chi tiết Ticket mới nhất, ẩn nút chỉnh sửa.
 * **AC-04:** (FR-M05-03/AC-04) Khi Ticket còn `New`, sinh viên được thêm hoặc xóa tệp đính kèm hợp lệ; việc thay đổi được ghi lịch sử và không làm thay đổi mã Ticket, danh mục hoặc phòng ban. Từ chối quá 5 tệp, tệp vượt 5MB hoặc sai định dạng; giữ nguyên dữ liệu đã lưu (`BR-01`).
 
