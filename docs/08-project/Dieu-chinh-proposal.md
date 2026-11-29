@@ -1,58 +1,79 @@
 # BÁO CÁO ĐIỀU CHỈNH KẾ HOẠCH TRIỂN KHAI DỰ ÁN (PROPOSAL)
 
+**UniSupport • Tài liệu quản lý dự án** | *Bản chờ phê duyệt – 24/08/2026*
+
+---
+
 ## 1. THÔNG TIN CHUNG
-- **Tên dự án:** Hệ thống quản lý hỗ trợ sinh viên UniSupport.
-- **Khách hàng:** Ban Giám hiệu – Aurora University.
-- **Đơn vị triển khai:** Nhóm 4.
-- **Ngày phát hành ban đầu:** 24/08/2026.
-- **Ngày cập nhật nội dung PDF:** 27/11/2026.
-- **Trạng thái phê duyệt:** Chờ xác nhận của khách hàng; chưa có bằng chứng phê duyệt trong hồ sơ.
-- **Ngày làm rõ trạng thái tài liệu:** 28/11/2026.
+- **1. Tên dự án:** Hệ thống quản lý hỗ trợ sinh viên UniSupport.
+- **2. Khách hàng:** Ban Giám hiệu – Aurora University.
+- **3. Đơn vị triển khai:** Nhóm 4.
+- **4. Ngày cập nhật:** 24/08/2026.
 
 ## 2. LÝ DO VÀ MỤC ĐÍCH ĐIỀU CHỈNH
-Việc điều chỉnh cấu trúc Timeline và các cột mốc (Milestone) trong Proposal nhằm mục đích tối ưu hóa chất lượng dự án và giảm thiểu tối đa các rủi ro trong quá trình triển khai. Sự phân bổ lại các giai đoạn giúp cấu trúc hóa khối lượng công việc rời rạc thành các nhóm liền mạch, từ đó đảm bảo quá trình kiểm soát chất lượng được thực hiện chặt chẽ tại từng mốc, đồng thời giúp Ban Giám hiệu thuận tiện hơn trong việc theo dõi, phối hợp và đánh giá dự án.
+Việc điều chỉnh cấu trúc Timeline và các cột mốc (Milestone) trong Proposal nhằm chuẩn hóa quy trình triển khai, nâng cao tính chủ động trong phối hợp và kiểm soát chặt chẽ chất lượng đầu ra của hệ thống **UniSupport**. Việc gom nhóm các đầu việc rời rạc thành những phân kỳ chức năng liền mạch giúp đội ngũ kỹ thuật kiểm thử xuyên suốt tại từng cột mốc, đồng thời giúp **Ban Giám hiệu** dễ dàng theo dõi tiến độ, trực tiếp dùng thử và đánh giá sản phẩm một cách trực quan nhất.
 
-Đơn vị triển khai cam kết việc điều chỉnh này chỉ mang tính chất cơ cấu lại cách quản lý lộ trình, hoàn toàn không làm thay đổi tiến độ tổng thể cũng như ngân sách đã thống nhất.
+Đơn vị triển khai cam kết việc cập nhật này chỉ nhằm tối ưu cách thức quản trị lộ trình và phân bổ nguồn lực tính năng trong phạm vi đã chốt, **hoàn toàn không làm thay đổi thời hạn bàn giao tổng thể cũng như ngân sách dự kiến** đã thống nhất.
 
 ## 3. CHI TIẾT HẠNG MỤC THAY ĐỔI
 
-> Đây là baseline milestone quản lý nội bộ của dự án, không phải bằng chứng khách hàng đã phê duyệt. Proposal ban đầu được lưu tại [sent/Proposal.docx](sent/Proposal.docx); [Proposal.md](Proposal.md) là bản tổng hợp nội bộ đã cập nhật.
+> Đây là baseline milestone hiện hành. Proposal gốc lưu tại [docs/08-project/sent/Proposal.docx](sent/Proposal.docx) ([Proposal.pdf](sent/Proposal.pdf)); [docs/08-project/Proposal.md](Proposal.md) là bản nội bộ hiện hành.
 
-Lộ trình triển khai được tái cấu trúc thành 5 giai đoạn chính bằng cách tích hợp các tính năng có tính liên kết cao, thay cho việc liệt kê theo tuần đơn lẻ, giúp duy trì luồng công việc liên tục và tối ưu nguồn lực.
+### 3.1. Bảng phân bổ lại lộ trình và các cột mốc (Milestones)
+Lộ trình triển khai gồm 5 giai đoạn chính bằng cách tích hợp các tính năng có tính liên kết cao, thay cho việc liệt kê theo tuần đơn lẻ, giúp duy trì luồng công việc liên tục và tối ưu nguồn lực:
 
 | Cột mốc | Thời gian | Nội dung hoàn thành & Bàn giao |
 | :--- | :---: | :--- |
 | **MS-00 – Khởi động** | Tuần 1 – 3<br>*(01/09 – 18/09)* | - Khảo sát quy trình nghiệp vụ & hoàn thiện tài liệu đặc tả yêu cầu.<br>- Thiết kế kiến trúc tổng thể, cơ sở dữ liệu và khởi tạo hạ tầng kỹ thuật (`INF-01`).<br>- Hoàn thiện bản mẫu giao diện tương tác (**Interactive Prototype**) cho cả 4 vai trò để khách hàng duyệt luồng màn hình và khóa phạm vi thiết kế.<br>*(Lưu ý: Module M01 bắt đầu triển khai từ MS-01)*. |
 | **MS-01 – Nền tảng** | Tuần 4 – 6<br>*(21/09 – 14/10)* | - Phát triển phân hệ nền tảng: Đăng nhập & Xác thực (`M01`), Vai trò & Phân quyền (`M02`), Quản lý tài khoản (`M03`).<br>- **Kiểm thử & Khách hàng test (08/10 – 14/10):** QA/QC thực hiện kiểm thử Đợt 1 và phối hợp khách hàng trực tiếp dùng thử, nghiệm thu sơ bộ giai đoạn nền tảng. |
-| **MS-02 – Ticket và Phân hệ sinh viên** | Tuần 7 – 11<br>*(12/10 – 13/11)* | - Khởi động Module `M04` (Quản lý danh mục) từ **12/10**, gối đầu (overlap) có chủ đích 3 ngày (12/10 – 14/10) với giai đoạn kiểm thử MS-01 để tối ưu thời gian chờ.<br>- Triển khai trọn vẹn quy trình vòng đời Ticket (`M04`–`M11`) và phân hệ sinh viên.<br>- Kiểm thử QA/QC Đợt 2 & Đợt 3; tổ chức khách hàng trực tiếp dùng thử và ghi nhận phản hồi. |
-| **MS-03 – Giám sát Dashboard** | Tuần 12 – 14<br>*(16/11 – 04/12)* | - Giám sát tiến độ và cảnh báo chậm hạn SLA thời gian thực (`M12`).<br>- Dashboard thống kê và xuất báo cáo điều hành dành cho cấp quản lý (`M13`).<br>- Quản lý đa ngôn ngữ Việt/Anh (`M14`, 8h Dev 1 điều chuyển từ M13), dự kiến thực hiện song song M13 trong 23–27/11/2026. M13 còn 36h; tổng dự án giữ 886h. Hai module có PRD và tiến độ riêng nhưng gộp báo giá trong Q-13 với tổng giá 28.442.437đ.<br>- Kiểm thử QA/QC Đợt 4; tổ chức khách hàng trực tiếp dùng thử và ghi nhận phản hồi. |
+| **MS-02 – Ticket và Phân hệ sinh viên** | Tuần 7 – 11<br>*(12/10 – 13/11)* | - Khởi động Module [`M04`](../03-modules/M04-quan-ly-danh-muc/prd.md) (Quản lý danh mục) từ **12/10**, gối đầu (overlap) có chủ đích 3 ngày (12/10 – 14/10) với giai đoạn kiểm thử MS-01 để tối ưu thời gian chờ.<br>- Triển khai trọn vẹn quy trình vòng đời Ticket (`M04`–`M11`) và phân hệ sinh viên.<br>- Kiểm thử QA/QC Đợt 2 và Đợt 3; khách hàng trực tiếp dùng thử và xác nhận phản hồi. |
+| **MS-03 – Giám sát Dashboard** | Tuần 12 – 14<br>*(16/11 – 04/12)* | - Giám sát tiến độ và cảnh báo chậm hạn SLA thời gian thực (`M12`).<br>- Dashboard thống kê và xuất báo cáo điều hành dành cho cấp quản lý (`M13`).<br>- Quản lý đa ngôn ngữ Việt/Anh ([`M14`](../03-modules/M14-quan-ly-da-ngon-ngu/prd.md)), dự kiến thực hiện song song M13.<br>- Kiểm thử QA/QC Đợt 4; khách hàng trực tiếp dùng thử và xác nhận phản hồi. |
 | **MS-04 – Bàn giao dự án** | Tuần 15 – 16<br>*(07/12 – 18/12)* | - Kiểm thử nghiệm thu người dùng toàn diện (UAT toàn trình).<br>- Đóng gói sản phẩm, hoàn thiện bộ tài liệu kỹ thuật & tài liệu hướng dẫn vận hành.<br>- Chuyển giao hệ thống chính thức lên môi trường Production và ký biên bản bàn giao. |
 
-### Cơ chế nghiệm thu tại Mốc khởi động (MS-00) và Kế hoạch gối đầu (Overlap):
-- **Phạm vi và nghiệm thu MS-00:** Cột mốc `MS-00` tập trung khảo sát nghiệp vụ, hoàn thiện đặc tả, thiết kế CSDL/hạ tầng và bàn giao **demo UI chạy được trên trình duyệt**, có các nút tương tác thực sự chuyển màn hình/hiển thị phản hồi mô phỏng cho 4 vai trò (`Student`, `Staff`, `Manager`, `Admin`), cùng lựa chọn Việt/Anh. Khách hàng **tự mở và bấm thử** luồng đăng nhập giả lập, tạo yêu cầu giả lập, xem chi tiết, quay lại và chuyển vai trò để góp ý, khóa phạm vi thiết kế. **Chỉ dùng dữ liệu mẫu trong giao diện; không kết nối CSDL/API, không xử lý nghiệp vụ thật và không cần lưu dữ liệu sau reload.** Đây là nghiệm thu *luồng UI demo*, không thay cho nghiệm thu chức năng thật. `M01` bắt đầu lập trình nghiệp vụ từ `MS-01`.
-- **Lịch trình kiểm thử MS-01 và Gối đầu MS-02:**
-  - Cột mốc `MS-01` kéo dài từ **21/09 đến 14/10/2026**, trong đó giai đoạn từ **08/10 đến 14/10/2026** được bố trí riêng cho công tác kiểm thử QA/QC Đợt 1 và khách hàng trực tiếp kiểm thử (test) nghiệm thu sơ bộ.
-  - Cột mốc `MS-02` bắt đầu từ ngày **12/10/2026** với module Quản lý danh mục (`M04`), tạo nên khoảng gối đầu (overlap) có chủ đích 3 ngày (từ 12/10 đến 14/10/2026). Việc overlap này giúp đội ngũ phát triển chủ động khởi tạo trước cây danh mục tĩnh, tránh lãng phí thời gian chờ trong khi đội ngũ QA và khách hàng đang thực hiện kiểm thử trên môi trường `MS-01`.
+### 3.2. Cơ chế nghiệm thu, dùng thử và kế hoạch gối đầu (Overlap)
 
-### Quy trình phối hợp dùng thử và xác nhận từng giai đoạn (MS-01–MS-03)
-- PM tổ chức buổi dùng thử, gửi lịch và kịch bản; BA ghi nhận phản hồi, kết quả và xác nhận sơ bộ tại MS-01 hoặc xác nhận phản hồi tại MS-02–MS-03.
-- Nếu khách hàng vắng mặt, PM lập biên bản, ghi trạng thái chờ xác nhận và thống nhất lịch hẹn lại. QA/QC vẫn kiểm thử theo kế hoạch; xác nhận hoàn thành nội bộ chỉ dựa trên AC, DoD, báo cáo QA/QC và không còn P0/P1 mở, không thay thế nghiệm thu khách hàng.
-- Phản hồi ngoài phạm vi đã khóa được xử lý theo CR; PM báo cáo nếu lịch hẹn lại ảnh hưởng milestone. MS-04 vẫn yêu cầu UAT và xác nhận nghiệm thu chính thức của khách hàng.
-- Nội dung làm rõ này cần được xác nhận theo quy trình phê duyệt; không phải bằng chứng khách hàng đã tham gia hoặc nghiệm thu.
+#### 3.2.1. Phạm vi và tiêu chí chốt giai đoạn MS-00
+- **Mục tiêu giai đoạn:** Khảo sát quy trình nghiệp vụ, hoàn thiện tài liệu đặc tả yêu cầu, thiết kế kiến trúc/CSDL và bàn giao bản mẫu giao diện tương tác (Interactive Prototype) chạy trực tiếp trên trình duyệt web.
+- **Trải nghiệm của khách hàng trên bản mẫu (UI Demo):**
+  - Bản mẫu thể hiện trước bố cục giao diện của các màn hình chức năng cho cả 4 vai trò (`Student`, `Staff`, `Manager`, `Admin`), bao gồm cả giao diện minh họa chuyển đổi ngôn ngữ Việt/Anh.
+  - Khách hàng có thể tự mở đường dẫn, bấm chuyển qua lại giữa các màn hình, thao tác thử luồng đăng nhập, tạo yêu cầu, xem chi tiết và chuyển đổi giữa các vai trò để hình dung trực quan luồng vận hành.
+- **Giới hạn phạm vi (Lưu ý để tránh nhầm lẫn):**
+  - **Chỉ mô phỏng bề mặt giao diện (UI):** Toàn bộ nút bấm, luồng chuyển trang hay chuyển đổi Việt/Anh ở bước này chỉ sử dụng dữ liệu tĩnh/dữ liệu mẫu được dựng sẵn để khách hàng duyệt thiết kế, bố cục và câu chữ.
+  - **Chưa bao gồm tính năng chạy thật:** Bản mẫu chưa kết nối cơ sở dữ liệu/API, chưa xử lý logic nghiệp vụ và chưa lưu trữ dữ liệu (tải lại trang sẽ trở về trạng thái mặc định). Toàn bộ các chức năng lập trình thật sẽ được triển khai lần lượt ở các cột mốc sau (bắt đầu từ Module `M01` tại `MS-01`, và tính năng Quản lý đa ngôn ngữ [`M14`](../03-modules/M14-quan-ly-da-ngon-ngu/prd.md) sẽ được lập trình hoàn chỉnh tại `MS-03`).
+- **Mục đích chốt giai đoạn:** Việc khách hàng xác nhận đạt ở `MS-00` là duyệt luồng màn hình và khóa phạm vi thiết kế giao diện, làm cơ sở triển khai lập trình và không thay thế cho việc nghiệm thu chức năng phần mềm hoàn chỉnh ở các giai đoạn sau.
+
+#### 3.2.2. Lịch trình kiểm thử MS-01 và Kế hoạch gối đầu (Overlap) sang MS-02
+- **Kiểm thử cột mốc MS-01:** Cột mốc `MS-01` diễn ra từ **21/09 đến 14/10/2026**, trong đó giai đoạn **08/10 – 14/10/2026** được bố trí riêng cho đội ngũ QA/QC kiểm thử Đợt 1 và khách hàng trực tiếp dùng thử, nghiệm thu sơ bộ phân hệ nền tảng.
+- **Triển khai gối đầu sang MS-02:** Cột mốc `MS-02` sẽ khởi động sớm từ **12/10/2026** với module Quản lý danh mục ([`M04`](../03-modules/M04-quan-ly-danh-muc/prd.md)), tạo nên khoảng gối đầu (overlap) có chủ đích trong 3 ngày (**12/10 – 14/10/2026**). Việc triển khai song song này giúp đội ngũ phát triển chủ động tận dụng thời gian chờ khách hàng dùng thử `MS-01` để xây dựng trước cấu trúc cây danh mục tĩnh, đảm bảo tối ưu tiến độ dự án mà không gây ảnh hưởng đến môi trường kiểm thử hiện tại.
+
+#### 3.2.3. Quy trình phối hợp dùng thử và xác nhận (Áp dụng cho MS-01 – MS-03)
+- **Tổ chức dùng thử và ghi nhận kết quả:** Quản lý dự án (PM) tổ chức cho khách hàng trực tiếp dùng thử theo đúng lịch và kịch bản đã thống nhất; Chuyên viên phân tích nghiệp vụ (BA) ghi nhận kết quả, tổng hợp phản hồi để hai bên thực hiện xác nhận nghiệm thu sơ bộ (tại `MS-01`) hoặc xác nhận phản hồi (tại `MS-02` – `MS-03`).
+- **Xử lý trường hợp khách hàng vắng mặt:** Nếu khách hàng vắng mặt hoặc không tham gia đúng lịch hẹn, PM sẽ lập biên bản ghi nhận trạng thái “Chờ xác nhận” và phối hợp thống nhất lịch hẹn lại.
+- **Nguyên tắc xác nhận độc lập:** Kết quả kiểm thử nội bộ của đội ngũ QA/QC chỉ phục vụ đảm bảo chất lượng kỹ thuật, không thay thế cho sự xác nhận trực tiếp từ phía khách hàng.
+- **Kiểm soát tiến độ và phạm vi phát sinh:**
+  - PM có trách nhiệm báo cáo chính thức nếu việc dời lịch hẹn lại làm ảnh hưởng đến các cột mốc tiến độ chung của dự án.
+  - Mọi phản hồi hoặc yêu cầu phát sinh nằm ngoài phạm vi đã khóa ban đầu sẽ được tách riêng và xử lý theo quy trình Yêu cầu thay đổi (CR – Change Request).
 
 ## 4. CAM KẾT VỀ MỨC ĐỘ ẢNH HƯỞNG ĐẾN DỰ ÁN
 Đội ngũ dự án đánh giá và cam kết việc cập nhật kế hoạch trên sẽ giữ nguyên các tiêu chuẩn cốt lõi của dự án:
-- **Tiến độ và thời hạn bàn giao:** Không thay đổi. Mặc dù cấu trúc tuần được tối ưu lại để quy trình kiểm thử diễn ra sớm hơn, dự án vẫn đảm bảo hoàn thành và bàn giao đúng thời hạn cuối cùng (Deadline) đã thống nhất.
-- **Ngân sách:** Không thay đổi. Giữ nguyên mức chi phí dự kiến là 300.000.000 VNĐ.
-- **Phạm vi công việc (Scope of Work):** Bổ sung M14 (1 FR, 2 AC) bằng cách điều chuyển 8h từ M13, không tăng tổng giờ hoặc giá hợp đồng; M13/M14 được báo giá chung trong Q-13 (28.442.437đ). Chi tiết tại [PRD M14](../03-modules/M14-quan-ly-da-ngon-ngu/prd.md).
+- **4.1. Tiến độ và thời hạn bàn giao: Không thay đổi** so với hạn chót (Deadline) đã thống nhất, với điều kiện các bên tuân thủ đúng lịch trình kiểm thử, phản hồi và nghiệm thu từng giai đoạn (trường hợp khách hàng dời lịch kiểm thử làm ảnh hưởng tiến độ chung sẽ được xử lý theo quy định tại Mục 3).
+- **4.2. Ngân sách:** Không thay đổi. Giữ nguyên mức chi phí dự kiến là **300.000.000 VNĐ** cho toàn bộ phạm vi công việc đã thống nhất theo [Báo giá cho khách hàng](Bao-gia-cho-khach.md) và [Ngân sách nhân sự](Ngan-sach-nhan-su.md) (không bao gồm các Yêu cầu thay đổi – Change Request phát sinh ngoài phạm vi sau khi đã chốt).
+- **4.3. Phạm vi công việc (Scope of Work):** Bổ sung Module Quản lý đa ngôn ngữ `M14` (1 FR, 2 AC) bằng cách điều chuyển 8h từ `M13`, giữ nguyên tổng số giờ dự án (886h) và không tăng giá trị hợp đồng; 2 module `M13` và `M14` được gộp chung trong hạng mục báo giá [`Q-13`](Bao-gia-cho-khach.md) (28.442.437đ). Phạm vi kỹ thuật chi tiết tại [*PRD M14*](../03-modules/M14-quan-ly-da-ngon-ngu/prd.md).
 
 ## 5. ĐIỀU CHỈNH VÀ LÀM RÕ CÁC ĐIỀU KHOẢN PROPOSAL
+- **5.1. Khóa phạm vi:** Cuối `MS-00` (18/09/2026), hai bên chốt phạm vi thiết kế và yêu cầu bằng văn bản/email; Khách hàng phản hồi tối đa trong **03 ngày làm việc**; quá hạn này phạm vi được xem là mặc định phê duyệt. Mọi thay đổi sau đó xử lý theo quy trình **CR**.
+- **5.2. Bảo mật:** Cam kết bảo vệ tài khoản, dữ liệu và thông tin nội bộ **trong giới hạn kỹ thuật của các module M01–M03 và tài liệu [NFR](../05-non-functional-requirements/) hiện hành** (không bao gồm các hạng mục bảo mật nâng cao ngoài NFR).
+- **5.3. Bảo hành:** Giữ thời hạn bảo hành **06 tháng** và **khung giờ hỗ trợ hành chính** theo Proposal ban đầu. Thay quy định phản hồi 24h bằng bảng SLA (áp dụng trong giờ làm việc cho lỗi phát sinh từ mã nguồn phần mềm của đội ngũ phát triển) theo [*Tài liệu Điều phối và Giám sát dự án (Dieuphoi-Giamsat.md)*](Dieuphoi-Giamsat.md):
+  - **P0:** Phản hồi trong 15 phút / Khắc phục trong 2–4 giờ.
+  - **P1:** Phản hồi trong 1 giờ / Khắc phục trong 8–12 giờ.
+  - **P2:** Phản hồi trong 4 giờ / Khắc phục trong 24–48 giờ.
+  - **P3:** Phản hồi trong 1 ngày làm việc / Khắc phục ở phiên bản tiếp theo.
+- **5.4. Nghiệm thu:** Dự án không nghiệm thu nếu còn lỗi **P0/P1** mở (kể cả khi đã có workaround). Các lỗi mức độ **P2/P3** (nếu còn) sẽ được chuyển sang xử lý trong giai đoạn bảo hành, không làm cản trở việc ký nghiệm thu bàn giao (tham chiếu [QL-chat-luong.md](QL-chat-luong.md)).
+- **5.5. Hiệu lực:** Các điều khoản trên thay thế nội dung tương ứng trong [Proposal](Proposal.md) ban đầu ngay khi được phê duyệt; các điều khoản khác giữ nguyên. Không làm thay đổi tổng **886 giờ công**, giá trị **300.000.000 VNĐ** hoặc tiến độ **MS-00 – MS-04**.
 
-- **Khóa phạm vi:** Cuối MS-00 (18/09/2026), hai bên chốt phạm vi thiết kế và yêu cầu bằng văn bản; thay đổi sau mốc này tuân theo quy trình CR.
-- **Bảo mật:** Cam kết bảo vệ tài khoản, dữ liệu và thông tin nội bộ thuộc phạm vi triển khai, theo M01–M03 và các NFR bảo mật hiện hành; không phải hạng mục ngoài phạm vi.
-- **Bảo hành:** Giữ thời hạn 06 tháng và khung giờ hỗ trợ theo Proposal ban đầu. Thay quy định phản hồi lỗi nghiêm trọng trong 24 giờ bằng SLA lỗi kỹ thuật tại [Điều phối và giám sát](Dieuphoi-Giamsat.md): P0 15 phút / 2–4 giờ; P1 1 giờ / 8–12 giờ; P2 4 giờ / 24–48 giờ; P3 1 ngày làm việc / phiên bản tiếp theo (phản hồi / khắc phục).
-- **Nghiệm thu:** Không nghiệm thu nếu còn lỗi P0/P1 mở, kể cả có workaround.
-- **Hiệu lực:** Các điều khoản trên thay thế nội dung tương ứng trong Proposal ban đầu sau khi được phê duyệt. Các nội dung khác giữ nguyên. Không thay đổi tổng 886 giờ công, giá hợp đồng 300.000.000 VNĐ hoặc tiến độ MS-00–MS-04.
+## 6. KẾT LUẬN VÀ ĐỀ XUẤT PHÊ DUYỆT
+Bản cập nhật Proposal này được xây dựng nhằm tối ưu hóa chất lượng hệ thống **UniSupport** khi đưa vào vận hành thực tế, đồng thời minh bạch hóa quy trình phối hợp để giảm thiểu rủi ro cho cả hai bên. Việc cấu trúc lại lộ trình theo các cột mốc trọng tâm không chỉ giúp kiểm soát chất lượng chặt chẽ từng phân hệ mà còn đảm bảo dự án về đích đúng tiến độ cam kết.
 
-## 6. KẾT LUẬN
-Bản cập nhật Proposal này được thực hiện nhằm hướng tới mục tiêu tối ưu hóa chất lượng sản phẩm đầu ra và giảm thiểu rủi ro phát sinh trong quá trình phối hợp. Việc gom nhóm các công việc thành các giai đoạn lớn không chỉ giúp kiểm soát chất lượng chặt chẽ mà còn tối ưu hóa thời gian thực thi của đội ngũ. Kính mong Ban Giám hiệu xem xét và thông qua sự điều chỉnh này để dự án UniSupport tiếp tục được triển khai một cách an toàn, chuyên nghiệp và thuận lợi nhất.
+Kính mong **Ban Giám hiệu** xem xét và phê duyệt các nội dung điều chỉnh trên trước ngày **[28/08/2026]** để đội ngũ dự án có cơ sở triển khai các bước tiếp theo một cách đồng bộ, an toàn và hiệu quả nhất.
+
+Trân trọng cảm ơn!

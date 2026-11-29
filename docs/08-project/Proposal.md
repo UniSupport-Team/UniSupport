@@ -1,18 +1,19 @@
 # ĐỀ XUẤT GIẢI PHÁP HỆ THỐNG QUẢN LÝ HỖ TRỢ SINH VIÊN (UNISUPPORT)
 
-> **Trạng thái:** Bản tổng hợp nội bộ đã cập nhật, không phải bản phát hành ban đầu. Bản gốc ngày 17/08/2026 lưu tại [sent/Proposal.docx](sent/Proposal.docx) và [sent/Proposal.pdf](sent/Proposal.pdf). Baseline milestone hiện hành được xác định tại [Báo cáo điều chỉnh kế hoạch triển khai](Dieu-chinh-proposal.md).
+> **Trạng thái:** Bản tổng hợp nội bộ đã cập nhật, không phải bản phát hành ban đầu. Bản gốc ngày 17/08/2026 lưu tại [sent/Proposal.docx](sent/Proposal.docx) và [sent/Proposal.pdf](sent/Proposal.pdf).
 
+- **Ngày gửi:** 17/08/2026
 - **Khách hàng:** Ban Giám hiệu – Aurora University
 - **Đơn vị triển khai:** Tổ hợp Dự án UniSupport
 - **Thời gian thực hiện dự kiến:** 16 Tuần
 
 ---
 
-> **Hiệu lực:** Các điều khoản điều chỉnh là baseline quản lý nội bộ, chờ xác nhận của khách hàng; không thay thế điều khoản đã thỏa thuận khi chưa có phê duyệt. Xem [Điều chỉnh Proposal](Dieu-chinh-proposal.md).
+> **Hiệu lực:** Các điều khoản điều chỉnh là baseline quản lý nội bộ, chờ xác nhận của khách hàng; không thay thế điều khoản đã thỏa thuận khi chưa có phê duyệt.
 
 ## Bối cảnh vấn đề khách hàng (tham chiếu bản hiện hành)
 
-Aurora University đang tiếp nhận yêu cầu sinh viên qua nhiều kênh (học vụ, tài chính, IT, cơ sở vật chất, email, Zalo và trực tiếp). Sinh viên khó xác định đúng nơi liên hệ và theo dõi trạng thái; phòng ban khó phân loại, chống thất lạc và kiểm soát tiến độ; nhà trường thiếu dữ liệu tổng hợp để đánh giá chất lượng hỗ trợ. Đây là phần tóm tắt từ [Kế hoạch quản lý sản phẩm — Mục 1.2](QL-san-pham.md#12-vấn-đề-cần-giải-quyết), không phải khảo sát định lượng mới. Bản Word/PDF gốc được giữ làm lịch sử; các thay đổi baseline xem [Điều chỉnh Proposal](Dieu-chinh-proposal.md).
+Aurora University đang tiếp nhận yêu cầu sinh viên qua nhiều kênh (học vụ, tài chính, IT, cơ sở vật chất, email, Zalo và trực tiếp). Sinh viên khó xác định đúng nơi liên hệ và theo dõi trạng thái; phòng ban khó phân loại, chống thất lạc và kiểm soát tiến độ; nhà trường thiếu dữ liệu tổng hợp để đánh giá chất lượng hỗ trợ.
 
 ## 1. Mục tiêu
 Xây dựng và triển khai nền tảng UniSupport nhằm đạt được các mục tiêu cốt lõi sau:
@@ -91,7 +92,7 @@ Hệ thống cho phép sinh viên gửi yêu cầu, theo dõi trạng thái xử
 | Tuần | Công việc chính |
 |---|---|
 | **Tuần 1** | - Khảo sát quy trình, hoàn thiện tài liệu mô tả yêu cầu.<br>- Khởi động dự án. |
-| **Tuần 2 – 3** | **Hoàn thiện và bàn giao bản mẫu:**<br>- Giao diện tương tác (Prototype).<br>- Thiết kế cơ sở dữ liệu ban đầu. |
+| **Tuần 2 – 3** | - Hoàn thiện và bàn giao bản mẫu: Giao diện tương tác (Prototype).<br>- Thiết kế cơ sở dữ liệu ban đầu. |
 | **Tuần 4 – 7** | - Phát triển & kiểm thử module Admin. |
 | **Tuần 8 – 9** | - Phát triển & kiểm thử module Nhân viên. |
 | **Tuần 10 – 11** | - Phát triển & kiểm thử module Sinh viên. |
@@ -114,7 +115,7 @@ Hệ thống cho phép sinh viên gửi yêu cầu, theo dõi trạng thái xử
 ---
 
 ## 7. Kinh phí
-**Tổng kinh phí gói triển khai dự án UniSupport:** `300.000.000 VNĐ` (trọn gói theo [Báo giá](Bao-gia-cho-khach.md); thay đổi chỉ theo CR được phê duyệt)..
+**Tổng kinh phí gói triển khai dự án UniSupport:** `300.000.000 VNĐ` (trọn gói theo [Báo giá](Bao-gia-cho-khach.md); chỉ điều chỉnh khi có Yêu cầu thay đổi - CR được phê duyệt).
 
 ---
 
@@ -130,16 +131,20 @@ Các sản phẩm bàn giao chính thức vào tháng cuối của dự án bao 
 ### 8.2. Nghiệm thu
 - **Thời gian nghiệm thu:** Khách hàng tiến hành kiểm tra và ký biên bản nghiệm thu trong vòng **10 ngày làm việc** kể từ thời điểm hệ thống được bàn giao chính thức.
 - **Nguyên tắc nghiệm thu:**
-  - Hoạt động đúng với các yêu cầu đã được hai bên xác nhận.
-  - Hoạt động đúng trong các tình huống kiểm tra đã thống nhất.
-  - Không nghiệm thu nếu còn bất kỳ lỗi P0/P1 mở, kể cả có workaround.
-  - Các lỗi phát sinh do phía đơn vị phát triển (nếu có) được ghi nhận và có kế hoạch khắc phục cụ thể.
+  - Hệ thống hoạt động đúng với các yêu cầu đã được hai bên xác nhận.
+  - Hệ thống hoạt động đúng trong các tình huống kiểm tra đã thống nhất.
+  - Không nghiệm thu nếu còn bất kỳ lỗi P0/P1 đang mở, kể cả khi đã có giải pháp tạm thời (workaround).
+  - Các lỗi phát sinh do phía Đơn vị phát triển (nếu có) được ghi nhận và có kế hoạch khắc phục cụ thể.
 
 ### 8.3. Bảo hành và hỗ trợ
 - **Thời gian bảo hành:** **06 tháng miễn phí** tính từ ngày ký Biên bản nghiệm thu và bàn giao chính thức.
-- **Phạm vi bảo hành:** Sửa chữa các lỗi kỹ thuật/lỗi phần mềm phát sinh thuộc phạm vi đã chốt tại cuối MS-00 (18/09/2026). Không áp dụng cho các tính năng mới hoặc yêu cầu thay đổi ngoài scope.
-- **Khung giờ tiếp nhận hỗ trợ:** Từ 08:00 đến 17:00 (Thứ Hai đến Thứ Sáu) và 09:00 đến 15:00 (Thứ Bảy) — *Trừ các ngày lễ, Tết*.
-- **Thời gian phản hồi:** Áp dụng SLA lỗi kỹ thuật P0–P3 tại [Điều phối và giám sát](Dieuphoi-Giamsat.md): P0 phản hồi 15 phút, khắc phục 2–4 giờ; P1 phản hồi 1 giờ, khắc phục 8–12 giờ; P2 phản hồi 4 giờ, khắc phục 24–48 giờ; P3 phản hồi trong 1 ngày làm việc, khắc phục theo phiên bản tiếp theo.
+- **Phạm vi bảo hành:** Sửa chữa các lỗi kỹ thuật/lỗi phần mềm phát sinh thuộc phạm vi đã chốt tại cuối MS-00 (18/09/2026). Không áp dụng cho các tính năng mới hoặc yêu cầu thay đổi ngoài phạm vi (scope).
+- **Khung giờ tiếp nhận hỗ trợ:** Từ 08:00 đến 17:00 (từ Thứ Hai đến Thứ Sáu) — *Trừ Thứ Bảy, Chủ Nhật và các ngày Lễ, Tết*.
+- **Thời gian phản hồi:** Áp dụng SLA lỗi kỹ thuật P0–P3 tại [Điều phối và giám sát](Dieuphoi-Giamsat.md):
+  - **P0:** Phản hồi trong 15 phút / Khắc phục trong 2–4 giờ.
+  - **P1:** Phản hồi trong 1 giờ / Khắc phục trong 8–12 giờ.
+  - **P2:** Phản hồi trong 4 giờ / Khắc phục trong 24–48 giờ.
+  - **P3:** Phản hồi trong 1 ngày làm việc / Khắc phục theo phiên bản tiếp theo.
 
 ---
 
@@ -161,4 +166,3 @@ Các sản phẩm bàn giao chính thức vào tháng cuối của dự án bao 
 - Cung cấp đầy đủ, chính xác và kịp thời tài liệu nghiệp vụ, dữ liệu giả lập và hạ tầng kỹ thuật cần thiết theo tiến độ dự án.
 - Phối hợp nghiệm thu đúng thời hạn và cam kết phản hồi các yêu cầu/kết quả trong vòng 10 ngày làm việc. Trường hợp Khách hàng quá hạn phản hồi hoặc chậm bàn giao thông tin/hạ tầng, Đơn vị triển khai có quyền tự động gia hạn thời gian thực hiện tương ứng mà không bị coi là vi phạm tiến độ hoặc chịu phạt đền bù.
 - Đảm bảo thanh toán đầy đủ và đúng hạn theo các mốc đã thỏa thuận để duy trì tiến độ công việc liên tục.
-

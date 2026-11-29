@@ -4,24 +4,44 @@
 
 ## Danh mục tệp lưu trữ theo thứ tự phát hành
 
-| Thứ tự | Tệp lưu trữ | Ngày ban hành | Nội dung và trạng thái hiệu lực |
-|:---:|---|:---:|---|
-| 1 | [Proposal.pdf](Proposal.pdf) / [Proposal.docx](Proposal.docx) | 17/08/2026 | Bản Đề xuất giải pháp ban đầu — **Lưu lịch sử** (bản gốc; điều khoản điều chỉnh nội bộ chờ xác nhận đối chiếu Proposal.md và Dieu-chinh-proposal.md, bao gồm khóa phạm vi MS-00 và SLA P0–P3). |
-| 2 | [Báo giá và Điều kiện triển khai Dự án UniSupport.pdf](B%C3%A1o%20gi%C3%A1%20v%C3%A0%20%C4%90i%E1%BB%81u%20ki%E1%BB%87n%20tri%E1%BB%83n%20khai%20D%E1%BB%B1%20%C3%A1n%20UniSupport.pdf) | 18/08/2026 | Bản Báo giá thương mại dự án (`300.000.000 VNĐ` trọn gói, 886 giờ công, 13 hạng mục báo giá `Q-01`–`Q-13` cho 14 phân hệ `M01`–`M14`, thanh toán 70%–30%) — **Bản lưu hiện chứa M14; ngày cập nhật và bằng chứng phê duyệt bản này chưa được xác minh**, đối chiếu với [Bao-gia-cho-khach.md](../Bao-gia-cho-khach.md). |
-| 3 | [Báo cáo điều chỉnh Proposal.pdf](B%C3%A1o%20c%C3%A1o%20%C4%91i%E1%BB%81u%20ch%E1%BB%89nh%20Proposal.pdf) | 24/08/2026 | Bản Báo cáo điều chỉnh kế hoạch triển khai sang baseline 5 cột mốc tích hợp (`MS-00`–`MS-04`) trước khi dự án khởi động ngày 01/09/2026 — **Phát hành ban đầu 24/08/2026; bản lưu cập nhật 27/11/2026, chờ xác nhận khách hàng**; các nội dung làm rõ bổ sung xem [Dieu-chinh-proposal.md](../Dieu-chinh-proposal.md). |
+| Thứ tự | Tệp lưu trữ | Ngày ban hành | Nội dung và trạng thái hiệu lực | 
+| ----- | ----- | ----- | ----- | 
+| 1 | [Proposal.pdf](Proposal.pdf) / [Proposal.docx](Proposal.docx) | 17/08/2026 | Bản Đề xuất giải pháp ban đầu — **Lưu lịch sử** (bản gốc; các điều khoản làm rõ/điều chỉnh nội bộ đối chiếu tại [Proposal.md](../Proposal.md) và [Dieu-chinh-proposal.md](../Dieu-chinh-proposal.md), bao gồm khóa phạm vi tại cuối `MS-00`, điều kiện nghiệm thu không còn lỗi P0/P1 mở và SLA hỗ trợ kỹ thuật `P0`–`P3`). | 
+| 2 | [Báo giá và Điều kiện triển khai Dự án UniSupport.pdf](B%C3%A1o%20gi%C3%A1%20v%C3%A0%20%C4%90i%E1%BB%81u%20ki%E1%BB%87n%20tri%E1%BB%83n%20khai%20D%E1%BB%B1%20%C3%A1n%20UniSupport.pdf) | 18/08/2026 | Bản Báo giá thương mại dự án (`300.000.000 VNĐ` trọn gói, `886` giờ công, 13 hạng mục báo giá `Q-01`–`Q-13` cho 14 phân hệ `M01`–`M14`, thanh toán `70%`–`30%`) — **Bản lưu hiện đã bao gồm `M14`; ngày cập nhật và bằng chứng phê duyệt bản này chưa được xác minh**, đối chiếu với [Bao-gia-cho-khach.md](../Bao-gia-cho-khach.md). | 
+| 3 | [Báo cáo điều chỉnh Proposal.pdf](B%C3%A1o%20c%C3%A1o%20%C4%91i%E1%BB%81u%20ch%E1%BB%89nh%20Proposal.pdf) | 24/08/2026 | Bản Báo cáo điều chỉnh kế hoạch triển khai sang baseline 5 cột mốc tích hợp (`MS-00`–`MS-04`) trước khi dự án khởi động ngày 01/09/2026 — **Phát hành ban đầu 24/08/2026; bản lưu cập nhật 27/11/2026, chờ xác nhận khách hàng**; toàn bộ nội dung làm rõ bổ sung xem tại [Dieu-chinh-proposal.md](../Dieu-chinh-proposal.md). | 
 
 ## Nguồn dữ liệu đối chiếu trực tiếp trong Repository
 
-- [Master Schedule](../Master-schedule.md) và [Điều chỉnh Proposal](../Dieu-chinh-proposal.md): Kế hoạch tiến độ 16 tuần và 5 cột mốc `MS-00`–`MS-04`.
-- [Báo giá](../Bao-gia-cho-khach.md): Giá hợp đồng **300.000.000 VNĐ** (đã gồm VAT), thanh toán **70%–30%** và phân bổ 14 phân hệ (`Q-01`–`Q-13`).
-- [Ngân sách nhân sự](../Ngan-sach-nhan-su.md): Định mức **886 giờ công** và cơ cấu chi phí nội bộ.
+* [Proposal (Bản tổng hợp nội bộ)](../Proposal.md): Bản tổng hợp nội dung đề xuất giải pháp cập nhật (ngày gửi  `17/08/2026`), đồng bộ điều khoản nghiệm thu, bảo hành và SLA kỹ thuật.
 
+* [Điều chỉnh Proposal](../Dieu-chinh-proposal.md) và [Master Schedule](../Master-schedule.md): Kế hoạch tiến độ 16 tuần, cấu trúc 5 cột mốc `MS-00`–`MS-04`, cơ chế nghiệm thu UI Demo tại `MS-00`, kế hoạch gối đầu (overlap) sang `MS-02` và quy trình phối hợp dùng thử (`MS-01`–`MS-03`).
+
+* [Báo giá cho khách hàng](../Bao-gia-cho-khach.md): Giá hợp đồng **300.000.000 VNĐ** (trọn gói), thanh toán **70%–30%** và phân bổ 14 phân hệ (`Q-01`–`Q-13`).
+
+* [Ngân sách nhân sự](../Ngan-sach-nhan-su.md): Định mức **886 giờ công** (bao gồm điều chuyển `8h` từ `M13` sang `M14`) và cơ cấu chi phí nội bộ.
+
+* [Điều phối và giám sát](../Dieuphoi-Giamsat.md) và [Quản lý chất lượng](../QL-chat-luong.md): Quy định SLA lỗi kỹ thuật `P0`–`P3`, tiêu chí nghiệm thu và quy trình quản lý thay đổi (`CR`).
 
 ## Đồng bộ hồ sơ điều chỉnh Proposal
 
-- Tệp PDF lưu trữ: [Báo cáo điều chỉnh Proposal.pdf](B%C3%A1o%20c%C3%A1o%20%C4%91i%E1%BB%81u%20ch%E1%BB%89nh%20Proposal.pdf). Giữ nguyên tên tệp hiện có theo xác nhận của nhóm.
-- Nguồn nội dung hiện hành: [Dieu-chinh-proposal.md](../Dieu-chinh-proposal.md), gồm mục 5 về khóa phạm vi MS-00, bảo mật, SLA bảo hành và nghiệm thu.
-- Đã đối chiếu nội dung bản PDF cập nhật ngày 27/11/2026 do nhóm cung cấp với phiên bản Markdown tại thời điểm 27/11: khớp nội dung nghiệp vụ, số liệu và điều khoản tại thời điểm đó. Nhóm xác nhận tệp PDF lưu trên GitHub chính là bản PDF đã cung cấp; hiệu lực các điều khoản bổ sung phụ thuộc phê duyệt.
-- Nội dung dự thảo điều chỉnh ngày 28/11/2026 (V4-03) bổ sung khách hàng trực tiếp dùng thử tại MS-02–MS-03 và cơ chế hẹn lại khi khách hàng vắng mặt. Bản PDF V4-03 ngày 28/11 đã được cung cấp để đối chiếu nội bộ; chưa xác nhận phát hành, gửi khách hàng hoặc phê duyệt, chưa xác nhận lưu bản PDF mới trong thư mục này; không thay thế bản lưu ngày 27/11. Nguồn nội dung đối chiếu là [Dieu-chinh-proposal.md](../Dieu-chinh-proposal.md).
-- Giữ nguyên Proposal.docx và Proposal.pdf ban đầu làm hồ sơ lịch sử; không tạo Proposal độc lập mới.
-- Master Schedule đã được nhóm chốt; giữ nguyên 886 giờ công, 300.000.000 VNĐ và tiến độ MS-00–MS-04.
+* **Tệp PDF lưu trữ:** [Báo cáo điều chỉnh Proposal.pdf](B%C3%A1o%20c%C3%A1o%20%C4%91i%E1%BB%81u%20ch%E1%BB%89nh%20Proposal.pdf). Giữ nguyên tên tệp hiện có trong thư mục `sent/` theo xác nhận của nhóm.
+
+* **Nguồn nội dung hiện hành:** [Dieu-chinh-proposal.md](../Dieu-chinh-proposal.md) và [Proposal.md](../Proposal.md), bao gồm các nội dung:
+
+  * Phân cấp chi tiết cơ chế nghiệm thu bản mẫu giao diện (`UI Demo`) tại `MS-00` và kế hoạch triển khai gối đầu 3 ngày (`12/10 – 14/10/2026`) từ `MS-01` sang `MS-02`.
+
+  * Quy trình phối hợp dùng thử và xác nhận từng giai đoạn (`MS-01`–`MS-03`), cơ chế lập biên bản/hẹn lại khi khách hàng vắng mặt và tách riêng phát sinh theo quy trình `CR`.
+
+  * Các điều khoản làm rõ tại Mục 5: khóa phạm vi cuối `MS-00` (`18/09/2026`, phản hồi tối đa 03 ngày làm việc), bảo mật theo `M01`–`M03` và `NFR`, bảo hành 06 tháng kèm bảng SLA `P0`–`P3`, và điều kiện nghiệm thu không còn lỗi `P0`/`P1` mở.
+
+* **Lịch sử đối chiếu phiên bản:**
+
+  * **Bản cập nhật ngày 27/11/2026:** Đã đối chiếu nội dung bản PDF cập nhật ngày 27/11/2026 do nhóm cung cấp với phiên bản Markdown tại thời điểm 27/11; khớp toàn bộ nội dung nghiệp vụ, số liệu và điều khoản tại thời điểm đó. Tệp PDF lưu trên GitHub chính là bản PDF này; hiệu lực các điều khoản bổ sung phụ thuộc phê duyệt của khách hàng.
+
+  * **Bản cập nhật dự thảo (28/11 – 29/11/2026):** Hoàn thiện phân cấp chi tiết cơ chế dùng thử `MS-01`–`MS-03`, cơ chế xử lý vắng mặt/CR và đồng bộ lại toàn bộ liên kết giữa [Proposal.md](../Proposal.md) và [Dieu-chinh-proposal.md](../Dieu-chinh-proposal.md). Các bản PDF dự thảo mới chỉ dùng để rà soát nội bộ; chưa xác nhận phát hành chính thức hay thay thế bản lưu ngày 27/11/2026 trong thư mục `sent/` cho tới khi có phê duyệt.
+
+* **Nguyên tắc lưu trữ:**
+
+  * Giữ nguyên [Proposal.docx](Proposal.docx) và [Proposal.pdf](Proposal.pdf) ban đầu (ngày 17/08/2026) làm hồ sơ lịch sử; không tạo tệp Proposal độc lập mới trong thư mục này.
+
+  * [Master Schedule](../Master-schedule.md) đã được nhóm chốt; giữ nguyên định mức **886 giờ công**, ngân sách **300.000.000 VNĐ** và tiến độ tổng thể **MS-00 – MS-04**.
