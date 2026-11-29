@@ -74,7 +74,7 @@ Lộ trình triển khai gồm 5 giai đoạn chính bằng cách tích hợp c�
 
 ## 6. KẾT LUẬN VÀ ĐỀ XUẤT PHÊ DUYỆT
 
-**Ghi nhận mô phỏng ngày 29/11/2026:** Giả định khách hàng đồng ý bổ sung M14 và điều chỉnh SLA bảo hành P0–P3, căn cứ [PDF điều chỉnh Proposal ngày 29/11/2026](updates/Proposal_dieu_chinh_29-11-2026.pdf). Đây không phải biên bản hoặc bằng chứng phê duyệt thực tế; hồ sơ gốc đã phát hành giữ nguyên.
+**Ghi nhận mô phỏng ngày 29/11/2026:** Giả định khách hàng đồng ý bổ sung M14 và điều chỉnh SLA bảo hành P0–P3, căn cứ [PDF điều chỉnh Proposal ngày 29/11/2026](sent/B%C3%A1o%20c%C3%A1o%20%C4%91i%E1%BB%81u%20ch%E1%BB%89nh%20Proposal.pdf). Đây không phải biên bản hoặc bằng chứng phê duyệt thực tế; hồ sơ gốc đã phát hành giữ nguyên.
 
 Bản cập nhật Proposal này được xây dựng nhằm tối ưu hóa chất lượng hệ thống **UniSupport** khi đưa vào vận hành thực tế, đồng thời minh bạch hóa quy trình phối hợp để giảm thiểu rủi ro cho cả hai bên. Việc cấu trúc lại lộ trình theo các cột mốc trọng tâm không chỉ giúp kiểm soát chất lượng chặt chẽ từng phân hệ mà còn đảm bảo dự án về đích đúng tiến độ cam kết.
 

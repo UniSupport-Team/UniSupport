@@ -24,7 +24,7 @@
 
 ## Đồng bộ hồ sơ điều chỉnh Proposal
 
-* **Tệp PDF lưu trữ:** [Báo cáo điều chỉnh Proposal.pdf](B%C3%A1o%20c%C3%A1o%20%C4%91i%E1%BB%81u%20ch%E1%BB%89nh%20Proposal.pdf). Giữ nguyên tên tệp hiện có trong thư mục `sent/` theo xác nhận của nhóm.
+* **Tệp PDF điều chỉnh hiện hành:** [Báo cáo điều chỉnh Proposal.pdf](B%C3%A1o%20c%C3%A1o%20%C4%91i%E1%BB%81u%20ch%E1%BB%89nh%20Proposal.pdf). Giữ nguyên tên tệp hiện có trong thư mục `sent/` theo xác nhận của nhóm.
 
 * **Nguồn nội dung hiện hành:** [Dieu-chinh-proposal.md](../Dieu-chinh-proposal.md) và [Proposal.md](../Proposal.md), bao gồm các nội dung:
 
@@ -44,7 +44,7 @@
 
 ### Bản cập nhật Proposal hiện hành
 
-- [PDF điều chỉnh ngày 29/11/2026](../updates/Proposal_dieu_chinh_29-11-2026.pdf): bản cập nhật mô phỏng, gồm cơ chế lấy phản hồi từ xa; chưa có bằng chứng gửi hoặc phê duyệt thực tế. Hồ sơ đã gửi trước đây giữ nguyên tại `sent/`.
+- [PDF điều chỉnh ngày 29/11/2026](B%C3%A1o%20c%C3%A1o%20%C4%91i%E1%BB%81u%20ch%E1%BB%89nh%20Proposal.pdf): bản cập nhật mô phỏng, gồm cơ chế lấy phản hồi từ xa; chưa có bằng chứng gửi hoặc phê duyệt thực tế. Bản điều chỉnh cũ được lưu trong lịch sử Git; Proposal gốc giữ nguyên tại `sent/`.
 
 
-**Ghi nhận mô phỏng ngày 29/11/2026:** Giả định khách hàng đồng ý bổ sung M14 và điều chỉnh SLA bảo hành P0–P3, căn cứ [PDF điều chỉnh Proposal ngày 29/11/2026](../updates/Proposal_dieu_chinh_29-11-2026.pdf). Đây không phải biên bản hoặc bằng chứng phê duyệt thực tế; hồ sơ gốc đã phát hành giữ nguyên.
+**Ghi nhận mô phỏng ngày 29/11/2026:** Giả định khách hàng đồng ý bổ sung M14 và điều chỉnh SLA bảo hành P0–P3, căn cứ [PDF điều chỉnh Proposal ngày 29/11/2026](B%C3%A1o%20c%C3%A1o%20%C4%91i%E1%BB%81u%20ch%E1%BB%89nh%20Proposal.pdf). Đây không phải biên bản hoặc bằng chứng phê duyệt thực tế; hồ sơ gốc đã phát hành giữ nguyên.

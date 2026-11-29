@@ -194,4 +194,4 @@ Ngày cập nhật tài liệu không phải ngày thực hiện công việc. C
 | v1.1.0 | 24/08/2026 | Tái cấu trúc 5 milestone, kiểm thử theo mốc và gối đầu M04. | Khách hàng / baseline mô phỏng |
 | v1.0.0 | 17/08/2026 | Khởi tạo Proposal, phạm vi và ngân sách 300 triệu đồng. | Khách hàng / baseline mô phỏng |
 
-Nguồn đối chiếu: [Điều chỉnh Proposal](Dieu-chinh-proposal.md), [hồ sơ phát hành](sent/README.md) và [bản cập nhật 29/11](updates/Proposal_dieu_chinh_29-11-2026.pdf).
+Nguồn đối chiếu: [Điều chỉnh Proposal](Dieu-chinh-proposal.md), [hồ sơ phát hành](sent/README.md) và [bản cập nhật 29/11](sent/B%C3%A1o%20c%C3%A1o%20%C4%91i%E1%BB%81u%20ch%E1%BB%89nh%20Proposal.pdf).
