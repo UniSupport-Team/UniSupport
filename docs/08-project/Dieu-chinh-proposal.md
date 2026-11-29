@@ -8,7 +8,7 @@
 - **1. Tên dự án:** Hệ thống quản lý hỗ trợ sinh viên UniSupport.
 - **2. Khách hàng:** Ban Giám hiệu – Aurora University.
 - **3. Đơn vị triển khai:** Nhóm 4.
-- **4. Ngày khởi tạo:** 24/08/2026; **ngày cập nhật:** 29/11/2026 (rà soát tài liệu; baseline mô phỏng v2.4.0).
+- **4. Ngày khởi tạo:** 24/08/2026.
 
 ## 2. LÝ DO VÀ MỤC ĐÍCH ĐIỀU CHỈNH
 Việc điều chỉnh cấu trúc Timeline và các cột mốc (Milestone) trong Proposal nhằm chuẩn hóa quy trình triển khai, nâng cao tính chủ động trong phối hợp và kiểm soát chặt chẽ chất lượng đầu ra của hệ thống **UniSupport**. Việc gom nhóm các đầu việc rời rạc thành những phân kỳ chức năng liền mạch giúp đội ngũ kỹ thuật kiểm thử xuyên suốt tại từng cột mốc, đồng thời giúp **Ban Giám hiệu** dễ dàng theo dõi tiến độ, trực tiếp dùng thử và đánh giá sản phẩm một cách trực quan nhất.
