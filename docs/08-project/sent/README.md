@@ -50,3 +50,7 @@
   * Giữ nguyên [Proposal.docx](Proposal.docx) và [Proposal.pdf](Proposal.pdf) ban đầu (ngày 17/08/2026) làm hồ sơ lịch sử; không tạo tệp Proposal độc lập mới trong thư mục này.
 
   * [Master Schedule](../Master-schedule.md) đã được nhóm chốt; giữ nguyên định mức **886 giờ công**, ngân sách **300.000.000 VNĐ** và tiến độ tổng thể **MS-00 – MS-04**.
+
+### Bản cập nhật Proposal hiện hành
+
+- [PDF điều chỉnh ngày 29/11/2026](../updates/Proposal_dieu_chinh_29-11-2026.pdf): bản cập nhật mô phỏng, gồm cơ chế lấy phản hồi từ xa; chưa có bằng chứng gửi hoặc phê duyệt thực tế. Hồ sơ đã gửi trước đây giữ nguyên tại `sent/`.
