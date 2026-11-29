@@ -74,10 +74,10 @@
 **Alternative / Error Flows:**
 
 * **E-01 (Tệp đính kèm không hợp lệ hoặc vượt dung lượng):**
-  - *Điều kiện kích hoạt:* Sinh viên tải file có dung lượng > 5MB hoặc định dạng không thuộc `.png`, `.jpg`, `.pdf`, `.docx`.
+  - *Điều kiện kích hoạt:* Sinh viên tải quá 5 tệp hoặc file có dung lượng > 5MB hoặc định dạng không thuộc `.png`, `.jpg`, `.pdf`, `.docx`.
   - *Xử lý của hệ thống:* Hệ thống chặn gửi đơn, trả về mã lỗi `422 Unprocessable Entity` (hoặc thông báo lỗi validation trên giao diện), hiển thị rõ tên tệp vi phạm và yêu cầu chọn lại tệp đúng chuẩn. Form giữ nguyên nội dung tiêu đề và mô tả đã nhập.
 * **E-02 (Bỏ trống hoặc nhập quá ngắn Tiêu đề / Nội dung):**
-  - *Điều kiện kích hoạt:* Sinh viên để trống hoặc nhập Tiêu đề $< 5$ ký tự / Nội dung $< 10$ ký tự.
+  - *Điều kiện kích hoạt:* Sinh viên nhập tiêu đề vượt 150 ký tự, để trống hoặc nhập Tiêu đề $< 5$ ký tự / Nội dung $< 10$ ký tự.
   - *Xử lý của hệ thống:* Hiển thị lỗi validation tại ô nhập liệu và không cho phép gửi Ticket (`BR-01`).
 
 **Ví dụ Edge Case:**
@@ -85,14 +85,14 @@
 
 **Business Rules (Quy tắc nghiệp vụ):**
 
-* **BR-01:** Tiêu đề và Nội dung là trường bắt buộc, không được để trống.
-* **BR-02:** Tệp vượt quá 5MB hoặc không đúng định dạng cho phép sẽ bị chặn và cảnh báo tại chỗ.
+* **BR-01:** Tiêu đề bắt buộc từ 5–150 ký tự; Nội dung bắt buộc tối thiểu 10 ký tự.
+* **BR-02:** Quá 5 tệp, tệp vượt quá 5MB hoặc không đúng định dạng cho phép sẽ bị chặn và cảnh báo tại chỗ.
 * **BR-03:** Nếu chọn danh mục "Khác", Ticket được lưu trạng thái `New` với phòng ban chưa xác định và chuyển về hàng chờ Admin; Admin xác định phòng ban trước khi chuyển cho nhân viên xử lý.
 
 **Acceptance Criteria (Tiêu chí nghiệm thu - AC):**
 
 * **AC-01:** (FR-M05-02/AC-01) Nhập đủ thông tin hợp lệ và gửi thành công $\rightarrow$ Sinh đúng Mã Ticket, lưu trạng thái Chưa tiếp nhận (`New`) và chuyển vào hàng chờ phòng ban hoặc hàng chờ Admin nếu là mục "Khác" (`BR-03`).
-* **AC-02:** (FR-M05-02/AC-02) Bỏ trống/nhập quá ngắn Tiêu đề, Nội dung (`BR-01`, `E-02`) hoặc file đính kèm > 5MB / sai định dạng (`BR-02`, `E-01`) $\rightarrow$ Hệ thống hiển thị cảnh báo lỗi và không cho gửi.
+* **AC-02:** (FR-M05-02/AC-02) Bỏ trống/nhập quá ngắn Tiêu đề, Nội dung hoặc tiêu đề vượt 150 ký tự (`BR-01`, `E-02`) hoặc đính kèm quá 5 tệp, file > 5MB / sai định dạng (`BR-02`, `E-01`) $\rightarrow$ Hệ thống hiển thị cảnh báo lỗi và không cho gửi.
 
 ---
 
@@ -147,7 +147,7 @@
 **Acceptance Criteria (Tiêu chí nghiệm thu - AC):**
 
 * **AC-01:** (FR-M05-03/AC-01) Khi Ticket ở trạng thái `New`, sinh viên sửa Tiêu đề và Nội dung hợp lệ $\rightarrow$ Hệ thống lưu thành công và ghi lịch sử truy vết.
-* **AC-02:** (FR-M05-03/AC-02) Form chỉnh sửa khóa hoàn toàn trường Phòng ban và Danh mục, không cho phép thay đổi.
-* **AC-03:** (FR-M05-03/AC-03) Khi Ticket đã chuyển sang `In Progress` hoặc các trạng thái khác $\rightarrow$ Nút "Chỉnh sửa đơn" bị ẩn, gọi API trực tiếp trả về lỗi `400 Bad Request`.
-* **AC-04:** (FR-M05-03/AC-04) Khi Ticket còn `New`, sinh viên được thêm hoặc xóa tệp đính kèm hợp lệ; việc thay đổi được ghi lịch sử và không làm thay đổi mã Ticket, danh mục hoặc phòng ban.
+* **AC-02:** (FR-M05-03/AC-02) Form chỉnh sửa khóa hoàn toàn trường Phòng ban và Danh mục; Backend từ chối payload thay đổi hai trường với lỗi `400 Bad Request` (`BR-02`, `E-02`).
+* **AC-03:** (FR-M05-03/AC-03) Khi Ticket đã chuyển sang `In Progress` hoặc các trạng thái khác $\rightarrow$ Nút "Chỉnh sửa đơn" bị ẩn, gọi API trực tiếp trả về lỗi `400 Bad Request`. Nếu Ticket chuyển từ `New` sang `In Progress` trong lúc sinh viên đang sửa (`E-01`), khi lưu, hệ thống từ chối cập nhật, thông báo "Đơn đã được nhân viên tiếp nhận xử lý, không thể chỉnh sửa", giữ nguyên dữ liệu đã lưu và tải lại giao diện chi tiết Ticket mới nhất, ẩn nút chỉnh sửa.
+* **AC-04:** (FR-M05-03/AC-04) Khi Ticket còn `New`, sinh viên được thêm hoặc xóa tệp đính kèm hợp lệ; việc thay đổi được ghi lịch sử và không làm thay đổi mã Ticket, danh mục hoặc phòng ban. Từ chối quá 5 tệp, tệp vượt 5MB hoặc sai định dạng; giữ nguyên dữ liệu đã lưu (`BR-01`).
 

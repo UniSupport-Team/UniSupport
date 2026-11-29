@@ -5,7 +5,7 @@
 ## Thứ tự đọc khuyến nghị
 
 1. **Bối cảnh và bài toán khách hàng:** [Kế hoạch quản lý sản phẩm — Mục 1.2](08-project/QL-san-pham.md#12-vấn-đề-cần-giải-quyết), sau đó [Tổng quan sản phẩm](01-product/README.md).
-2. **Phạm vi và mục tiêu hiện hành:** [Bản điều chỉnh Proposal (baseline MS-00–MS-04)](08-project/Dieu-chinh-proposal.md), [Danh sách phân hệ](03-modules/README.md). [Proposal ban đầu](08-project/Proposal.md) chỉ là **tài liệu lịch sử**, không dùng thay baseline hiện hành.
+2. **Phạm vi và mục tiêu hiện hành:** [Bản điều chỉnh Proposal (baseline MS-00–MS-04)](08-project/Dieu-chinh-proposal.md), [Danh sách phân hệ](03-modules/README.md). [Proposal tổng hợp nội bộ](08-project/Proposal.md) không phải bản gốc; xem [hồ sơ phát hành](08-project/sent/README.md) để đối chiếu lịch sử và trạng thái phê duyệt.
 3. **Nghiệp vụ và yêu cầu:** [Domain](02-domain/README.md), [PRD từng module](03-modules/README.md), [NFR](05-non-functional-requirements/README.md).
 4. **Kế hoạch thực hiện:** [Master Schedule](08-project/Master-schedule.md), [Báo giá](08-project/Bao-gia-cho-khach.md), [Ngân sách nhân sự](08-project/Ngan-sach-nhan-su.md).
 5. **Kiểm chứng và truy vết:** [Kịch bản kiểm thử](06-acceptance/test-scenarios.md), [Ma trận truy vết](06-acceptance/traceability-matrix.md), [GitHub Issues](https://github.com/UniSupport-Team/UniSupport/issues).
@@ -61,7 +61,7 @@ docs/
 │   ├── co-so-du-lieu-erd.md
 │   └── dac-ta-api.md
 ├── 08-project/              # Quản lý dự án
-│   ├── Proposal.md          # Proposal ban đầu (lịch sử)
+│   ├── Proposal.md          # Proposal tổng hợp nội bộ hiện hành; bản gốc lưu tại sent/
 │   ├── Dieu-chinh-proposal.md # Baseline milestone hiện hành (MS-00..MS-04)
 │   ├── Bao-gia-cho-khach.md # Báo giá gửi khách (Q-01..Q-13)
 │   ├── Ngan-sach-nhan-su.md # Ngân sách, đơn giá và phân bổ 886h theo vai trò
@@ -109,7 +109,7 @@ docs/
 > **Quy ước đối soát dữ liệu dự án:**
 > 1. **Lương nội bộ ≠ Giá bán:** `Ngan-sach-nhan-su.md` là chi phí lương nội bộ 8 nhân sự (`126,5tr` Gross / `886h`); `Bao-gia-cho-khach.md` là giá bán thương mại trọn gói (`300tr` / `886h`). Chi phí nội bộ và giá bán phục vụ hai mục đích quản trị khác nhau.
 > 2. **Baseline 886h:** Gồm `450h` module (`398h WBS + 52h BA`) + `436h` việc chung (`314h WBS + 122h BA`). Báo giá phân bổ trọn gói `886h` vào 13 hạng mục `Q-01..Q-13` theo đơn giá `338.600,4515 VNĐ/h`.
-> 3. **14 Module / 13 Hạng mục giá (`Q-13`):** `M14` (Đa ngôn ngữ Việt/Anh, `8h` Dev 1) dùng chung hạng mục báo giá `Q-13` với `M13`, không phát sinh chi phí ngoài `300tr`.
+> 3. **14 Module / 13 Hạng mục giá (`Q-13`):** `M14` (Đa ngôn ngữ Việt/Anh, `8h` Dev 1) dùng chung hạng mục báo giá `Q-13` với `M13`, không phát sinh chi phí ngoài `300tr`. Giá riêng M13/M14 và công thức phân bổ xem [Báo giá](08-project/Bao-gia-cho-khach.md).
 > 4. **Hiệu lực Proposal:** Lộ trình mốc hiện hành theo `Dieu-chinh-proposal.md` (`MS-00..MS-04`); các mục Mục tiêu, Ngoài phạm vi, Nghiệm thu & Bảo hành 6 tháng tại `Proposal.md` vẫn giữ hiệu lực.
 > 5. **Mã AC:** PRD ghi `AC-xx (FR-Mxx-yy/AC-zz)`; RTM và Kịch bản Test trích dẫn mã đầy đủ `FR-Mxx-yy/AC-zz`.
 > 6. **Tính SLA:** Thứ 2–Thứ 6 (trừ T7, CN, ngày lễ `system_holidays`). Tính từ lúc tạo đơn (`New`), tạm dừng khi `Pending` (chờ bổ sung), chạy tiếp khi bổ sung xong. Cảnh báo đỏ khi đạt `100%` SLA hoặc đơn `New` > `4h` làm việc.
@@ -133,7 +133,7 @@ Giữ ba tài liệu Quality, Product và Governance trong `08-project/`. Repo c
 | Change log | Master Schedule.xlsx — Change Log |
 | Resources | Master Schedule.xlsx — Resources (tổng hợp từ WBS); [Ngan-sach-nhan-su.md](08-project/Ngan-sach-nhan-su.md) — baseline và chi phí theo vai trò |
 
-Workbook 6 sheet chính thức: [Master Schedule.xlsx](08-project/Master%20Schedule.xlsx). Ánh xạ workbook theo [Master-schedule.md](08-project/Master-schedule.md).
+Workbook 9 sheet chính thức: [Master Schedule.xlsx](08-project/Master%20Schedule.xlsx). Ánh xạ workbook theo [Master-schedule.md](08-project/Master-schedule.md).
 
 ## Danh mục tài liệu
 
@@ -169,3 +169,8 @@ SLA, đo lường sản phẩm, tiêu chuẩn nghiệm thu và lộ trình.
 
 ### 🔒 [Quản Trị Dự Án](08-project/Dieuphoi-Giamsat.md)
 Điều phối, giám sát, kiểm soát thay đổi và báo cáo.
+
+
+### Bản cập nhật Proposal hiện hành
+
+- [PDF điều chỉnh ngày 29/11/2026](08-project/sent/B%C3%A1o%20c%C3%A1o%20%C4%91i%E1%BB%81u%20ch%E1%BB%89nh%20Proposal.pdf): bản cập nhật mô phỏng, gồm cơ chế lấy phản hồi từ xa; chưa có bằng chứng gửi hoặc phê duyệt thực tế. Hồ sơ đã gửi trước đây giữ nguyên tại `sent/`.

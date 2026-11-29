@@ -19,29 +19,53 @@ Dự án gồm **14 module**, được báo giá theo **13 hạng mục** (`Q-01
 
 | STT | Mã báo giá | Mã module | Tên Module / Chức năng | Giờ WBS (h) | Giờ BA (h) | Tổng Effort (h) | Thành tiền (VNĐ) |
 | :---: | :---: | :---: | :--- | ---: | ---: | ---: | ---: |
-| 1 | Q-01 | M01 | Đăng nhập & xác thực | 40 | 10 | 50 | 16.930.023 |
-| 2 | Q-02 | M02 | Vai trò & Phân quyền | 38 | 9 | 47 | 15.914.221 |
-| 3 | Q-03 | M03 | Quản lý tài khoản | 40 | 10 | 50 | 16.930.023 |
-| 4 | Q-04 | M04 | Quản lý danh mục | 42 | 10 | 52 | 17.607.223 |
-| 5 | Q-05 | M05 | Khởi tạo Ticket | 82 | 19 | 101 | 34.198.646 |
-| 6 | Q-06 | M06 | Tiếp nhận Ticket | 75 | 17 | 92 | 31.151.242 |
-| 7 | Q-07 | M07 | Điều phối Ticket | 80 | 19 | 99 | 33.521.445 |
-| 8 | Q-08 | M08 | Xử lý & Trao đổi | 62 | 14 | 76 | 25.733.634 |
-| 9 | Q-09 | M09 | Trả kết quả | 50 | 12 | 62 | 20.993.228 |
-| 10 | Q-10 | M10 | Theo dõi & Bổ sung | 34 | 9 | 43 | 14.559.819 |
-| 11 | Q-11 | M11 | Kết quả & Đánh giá | 46 | 11 | 57 | 19.300.226 |
-| 12 | Q-12 | M12 | Giám sát tiến độ | 58 | 15 | 73 | 24.717.833 |
-| 13 | Q-13 | M13<br>M14 | Dashboard & Báo cáo<br>Quản lý đa ngôn ngữ | 65 | 19 | 84 | 28.442.437 |
+| 1 | Q-01 | M01 | Đăng nhập & xác thực | 71,56 | 13,38 | 84,94 | 28.761.536 |
+| 2 | Q-02 | M02 | Vai trò & Phân quyền | 71,56 | 13,38 | 84,94 | 28.761.536 |
+| 3 | Q-03 | M03 | Quản lý tài khoản | 64,40 | 13,38 | 77,79 | 26.338.586 |
+| 4 | Q-04 | M04 | Quản lý danh mục | 64,40 | 13,38 | 77,79 | 26.338.586 |
+| 5 | Q-05 | M05 | Khởi tạo Ticket | 64,40 | 13,38 | 77,79 | 26.338.586 |
+| 6 | Q-06 | M06 | Tiếp nhận Ticket | 64,40 | 13,38 | 77,79 | 26.338.586 |
+| 7 | Q-07 | M07 | Điều phối Ticket | 32,20 | 13,38 | 45,59 | 15.435.312 |
+| 8 | Q-08 | M08 | Xử lý & Trao đổi | 28,62 | 13,38 | 42,01 | 14.223.837 |
+| 9 | Q-09 | M09 | Trả kết quả | 42,93 | 13,38 | 56,32 | 19.069.737 |
+| 10 | Q-10 | M10 | Theo dõi & Bổ sung | 42,93 | 13,38 | 56,32 | 19.069.737 |
+| 11 | Q-11 | M11 | Kết quả & Đánh giá | 21,47 | 13,38 | 34,85 | 11.800.887 |
+| 12 | Q-12 | M12 | Giám sát tiến độ | 71,56 | 13,38 | 84,94 | 28.761.536 |
+| 13 | Q-13 | M13 | Dashboard & Báo cáo | 57,82 | 11,68 | 69,50 | 23.532.168 |
+| | | M14 | Quản lý đa ngôn ngữ | 13,74 | 1,71 | 15,44 | 5.229.370 |
 | | | | **TỔNG CỘNG (13 HẠNG MỤC / 14 MODULE)** | **712** | **174** | **886** | **300.000.000** |
 
 > **Ghi chú công thức:** Thành tiền = Giờ công × Đơn giá  
 > **Đơn giá** = Giá trị dự án / Tổng Effort = `300.000.000 / 886` = **`338.600,4515` VNĐ/h**
 
 **Ghi chú minh bạch về cơ cấu giờ công và đơn giá:**
-1. **Cơ sở phân bổ giờ công (`Master Schedule.xlsx`, sheet `BÁO GIÁ MODULES`):** Toàn bộ **886 giờ công** của dự án (bao gồm `450h` giờ phát triển trực tiếp 14 module `M01`–`M14` và `436h` giờ công việc chung cho khảo sát, thiết kế, hạ tầng, 4 đợt kiểm thử QA/QC, nghiệm thu và bàn giao) đã được phân bổ trực tiếp vào 13 hạng mục báo giá `Q-01` đến `Q-13` theo đúng 2 nhóm cấu phần của Master Schedule: **`712h` Giờ WBS** (`398h` kỹ thuật trực tiếp module + `314h` WBS công việc chung phân bổ) và **`174h` Giờ BA** (`52h` BA trực tiếp module + `122h` BA công việc chung phân bổ), tổng cộng = **`886h`**.
-2. **Quy tắc gộp hạng mục `Q-13` (`M13` + `M14`):** Trong tiến độ triển khai (`Master-schedule.md`), `M13: Dashboard & Báo cáo` (`36h` trực tiếp) và `M14: Quản lý đa ngôn ngữ` (`8h` trực tiếp) có yêu cầu chức năng và lịch thực hiện riêng nhưng được gộp chung trong hạng mục thương mại **`Q-13`** với tổng effort đã phân bổ công việc chung là **`84h`** (`65h WBS + 19h BA`), tương đương **`28.442.437 VNĐ`**.
+
+**Bảng đối chiếu phân bổ thương mại (giờ):** Giờ chung WBS của Q-i = 314 × WBS trực tiếp Q-i / 398; giờ chung BA = 122 × BA trực tiếp Q-i / 52. Các mẫu số lấy từ tổng giờ trực tiếp WBS; không sử dụng trọng số cố định theo giá cũ. Q-13 phân bổ tiếp hai quỹ chung theo tỷ trọng 36/44 và 8/44. Giá tính trên effort chưa làm tròn × 300.000.000/886, làm tròn đến đồng; sai số = 300.000.000 − tổng giá các module sau ROUND, cộng vào M13 (baseline hiện tại: +2 VNĐ). Đây là quy ước phân bổ theo effort, không phải đo lường chi phí chung thực tế từng module.
+
+| Hạng mục | WBS trực tiếp | BA trực tiếp | WBS chung | BA chung | Tổng |
+|---|---:|---:|---:|---:|---:|
+| Q-01 | 40 | 4 | 31,56 | 9,38 | 84,94 |
+| Q-02 | 40 | 4 | 31,56 | 9,38 | 84,94 |
+| Q-03 | 36 | 4 | 28,40 | 9,38 | 77,79 |
+| Q-04 | 36 | 4 | 28,40 | 9,38 | 77,79 |
+| Q-05 | 36 | 4 | 28,40 | 9,38 | 77,79 |
+| Q-06 | 36 | 4 | 28,40 | 9,38 | 77,79 |
+| Q-07 | 18 | 4 | 14,20 | 9,38 | 45,59 |
+| Q-08 | 16 | 4 | 12,62 | 9,38 | 42,01 |
+| Q-09 | 24 | 4 | 18,93 | 9,38 | 56,32 |
+| Q-10 | 24 | 4 | 18,93 | 9,38 | 56,32 |
+| Q-11 | 12 | 4 | 9,47 | 9,38 | 34,85 |
+| Q-12 | 40 | 4 | 31,56 | 9,38 | 84,94 |
+| Q-13 | 40 | 4 | 31,56 | 9,38 | 84,94 |
+| **Tổng** | **398** | **52** | **314** | **122** | **886** |
+
+1. **Cơ sở phân bổ giờ công (`Master Schedule.xlsx`, sheet `BÁO GIÁ MODULES`):** Toàn bộ **886 giờ công** của dự án (bao gồm `450h` giờ công trực tiếp 14 module `M01`–`M14` và `436h` giờ công việc chung cho khảo sát, thiết kế, hạ tầng, 4 đợt kiểm thử QA/QC, nghiệm thu và bàn giao) đã được phân bổ trực tiếp vào 13 hạng mục báo giá `Q-01` đến `Q-13` theo đúng 2 nhóm cấu phần của Master Schedule: **`712h` Giờ WBS** (`398h` kỹ thuật trực tiếp module + `314h` WBS công việc chung phân bổ) và **`174h` Giờ BA** (`52h` BA trực tiếp module + `122h` BA công việc chung phân bổ), tổng cộng = **`886h`**.
+2. **Quy tắc gộp hạng mục `Q-13` (`M13` + `M14`):** Trong tiến độ triển khai (`Master-schedule.md`), `M13: Dashboard & Báo cáo` (`36h` trực tiếp) và `M14: Quản lý đa ngôn ngữ` (`8h` trực tiếp) có yêu cầu chức năng và lịch thực hiện riêng nhưng được gộp chung trong hạng mục thương mại **`Q-13`** với tổng effort đã phân bổ công việc chung là **`84,94h`** (`71,56h WBS + 13,38h BA`), tương đương **`28.761.538 VNĐ`**.
 3. **Không phát sinh chi phí ngoài bảng giá:** Toàn bộ giờ công việc chung (quản lý dự án, phân tích nghiệp vụ, thiết kế, hạ tầng, kiểm thử QA/QC, nghiệm thu và bàn giao) **đã nằm trọn trong đơn giá và thành tiền từng hạng mục trên**, khách hàng không phải thanh toán thêm bất kỳ khoản thu riêng nào nếu không thay đổi phạm vi.
-4. **Quy tắc làm tròn hiển thị:** Q-01 đến Q-12 được tính bằng `ROUND(Tổng Effort (h) × (300.000.000 / 886), 0)`. Q-13 bằng giá trị hợp đồng trừ tổng Q-01 đến Q-12, hấp thụ chênh lệch làm tròn (-1 VNĐ), để tổng 13 hạng mục đúng **`300.000.000 VNĐ`**.
+4. **Quy tắc làm tròn hiển thị:** Giờ hiển thị hai chữ số thập phân; tổng và giá tính từ số liệu chưa làm tròn. Q-01 đến Q-12 tính bằng ROUND(Effort × đơn giá, 0). Q-13 là tổng giá M13 và M14 sau điều chỉnh sai số làm tròn toàn hợp đồng.
+
+
+Giá phân bổ không phải khoản hoàn trả mặc định khi cắt phạm vi; áp dụng quy trình CR tại [Dieuphoi-Giamsat.md](Dieuphoi-Giamsat.md).
 
 ---
 
@@ -101,3 +125,8 @@ Mức giá `300.000.000 VNĐ` đã bao gồm VAT. Các nghĩa vụ thuế và tr
 ## 6. Hiệu lực báo giá
 - Báo giá có hiệu lực trong vòng 30 ngày kể từ ngày phát hành.
 - Báo giá này được sử dụng cùng với Proposal và các tài liệu được hai bên xác nhận để làm cơ sở triển khai dự án.
+## Lịch sử phạm vi báo giá (mô phỏng)
+
+- 18/08/2026: ngày phát hành báo giá ban đầu theo hồ sơ lưu; không khẳng định bản PDF hiện có là bản gốc.
+- 24/08/2026 (v1.2.0, CR-01 #241): bổ sung M14, điều chuyển 8h từ M13, cập nhật cơ cấu Q-13; tổng hợp đồng 300.000.000 VNĐ và 886h không đổi.
+- Bảng hiện hành là bảng phân bổ sau CR-01; thời điểm cập nhật/phát hành PDF thực tế chưa xác minh. Xem [hồ sơ lưu](sent/README.md). Không tạo bằng chứng phê duyệt giả.

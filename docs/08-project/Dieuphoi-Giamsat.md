@@ -35,7 +35,7 @@ Họp nhanh hàng ngày nhằm trao đổi ngắn gọn tiến độ và giải 
 - **Nội dung trọng tâm (3 câu hỏi):**
   1. Đã làm gì hôm qua?
   2. Sẽ làm gì hôm nay?
-  3. Có khó khăn/tắc nghẽn (blocker) nào cần hỗ trợ không?
+  3. Có khó khăn/tắc nghẽn (blocker) nfào cần hỗ trợ không?
 
 ### 2.2. Báo cáo tuần (Weekly Report)
 Báo cáo tuần dùng để đối soát tiến độ thực tế với kế hoạch cơ sở, đánh giá khối lượng công việc hoàn thành và lập kế hoạch cho tuần kế tiếp.
@@ -62,6 +62,8 @@ Báo cáo cột mốc được lập khi dự án hoàn thành một giai đoạ
 - **Thời điểm thực hiện:** Ngay sau khi hoàn thành từng mốc tiến độ (Milestone).
 - **Mục đích:** Báo cáo kết quả nghiệm thu, demo sản phẩm cho Khách hàng và làm cơ sở xác nhận hoàn thành giai đoạn.
 - **Sản phẩm đi kèm:** Báo cáo hoàn thành nội bộ, tài liệu kỹ thuật và bản demo theo kế hoạch; biên bản nghiệm thu khách hàng chỉ ghi nhận khi có xác nhận. Áp dụng [quy tắc kiểm thử và đóng mốc](Master-schedule.md#quy-tắc-kiểm-thử-và-đóng-mốc).
+
+- **Khách hàng vắng mặt khi dùng thử:** PM phối hợp BA gửi bản demo, hướng dẫn dùng thử và biểu mẫu phản hồi theo [Điều chỉnh Proposal – mục 3.2.3](Dieu-chinh-proposal.md). BA tổng hợp phản hồi nhận được; PM tiếp tục theo dõi và hẹn lại nếu cần.
 
 ### 2.4. Báo cáo cảnh báo rủi ro & sự cố (Alert / Incident Report)
 Báo cáo cảnh báo được phát hành đột xuất khi phát sinh sự cố khẩn cấp hoặc rủi ro nghiêm trọng đe dọa đến tiến độ, chi phí hoặc chất lượng dự án.
@@ -102,7 +104,7 @@ Việc sử dụng công cụ chung giúp các thành viên và PM có thể the
 Để đảm bảo tính minh bạch và trách nhiệm trong quá trình phối hợp, dự án áp dụng các quy định sau:
 - Các yêu cầu công việc, thay đổi phạm vi và quyết định quan trọng phải được ghi nhận trên công cụ quản lý chung.
 - Thành viên cần cập nhật trạng thái công việc sau khi hoàn thành hoặc khi có thay đổi đáng kể.
-- Các thành viên có thể trao đổi trực tiếp qua Zalo hoặc Discord để giải quyết vấn đề nhanh chóng. Tuy nhiên, những nội dung ảnh hưởng đến công việc, quyết định hoặc yêu cầu chính thức phải được cập nhật lại trên công cụ quản lý dự án.
+- Các thành viên có thể trao đổi trực tiếp qua Slack hoặc Discord để giải quyết vấn đề nhanh chóng. Tuy nhiên, những nội dung ảnh hưởng đến công việc, quyết định hoặc yêu cầu chính thức phải được cập nhật lại trên công cụ quản lý dự án.
 - Không sử dụng tin nhắn riêng làm nơi lưu trữ duy nhất đối với các quyết định quan trọng của dự án.
 
 Quy định này giúp duy trì tính linh hoạt trong giao tiếp nhưng vẫn đảm bảo các thông tin quan trọng được lưu trữ và có thể kiểm tra khi cần thiết.
@@ -131,6 +133,8 @@ Quy định này giúp duy trì tính linh hoạt trong giao tiếp nhưng vẫn
 Việc thông báo trên kênh chung giúp các thành viên nắm bắt tình hình kịp thời và phối hợp xử lý thống nhất.
 
 ### 3.4. Quy trình Yêu cầu Thay đổi (Change Request - CR) và Phân cấp Phê duyệt
+
+**Đánh giá cắt giảm module trong Q-13:** PM/BA đối chiếu giá phân bổ riêng tại [Báo giá](Bao-gia-cho-khach.md), xác định giờ trực tiếp và giờ chung có thể loại bỏ, chi phí đã phát sinh và ảnh hưởng phạm vi/kiểm thử. Nếu chuyển 8h M14 về M13, có thể giữ giá khi CR được duyệt. Nếu cắt 8h và giữ nguyên giờ chung, mức giảm tham chiếu theo đơn giá baseline là 2.708.804 VNĐ, giá hợp đồng tham chiếu 297.291.196 VNĐ. Không mặc định hoàn trả toàn bộ giá phân bổ M14; chỉ cập nhật baseline sau phê duyệt CR.
 Mọi thay đổi về phạm vi, tiến độ, chi phí hoặc kỹ thuật đều phải tuân thủ quy trình chính thức để kiểm soát rủi ro.
 
 #### A. Các bước xử lý Yêu cầu Thay đổi:
@@ -152,6 +156,8 @@ Mọi thay đổi về phạm vi, tiến độ, chi phí hoặc kỹ thuật đ�
 | **Nhỏ (Minor)** | Thay đổi nhỏ về UI/kỹ thuật, không ảnh hưởng deadline và ngân sách. | Project Manager (PM) |
 | **Vừa (Medium)** | Thay đổi tính năng hoặc trễ deadline < 1 tuần, trong hạn mức chi phí dự phòng. | PM & Đại diện Khách hàng |
 | **Lớn (Major)** | Thay đổi phạm vi cốt lõi, trễ milestone chính hoặc vượt ngân sách. | Ban quản lý & Khách hàng |
+
+**Hồ sơ CR mô phỏng (truy vết lịch sử):** [`CR-01`](https://github.com/UniSupport-Team/UniSupport/issues/241) — bổ sung M14 (24/08/2026, trước khi khóa phạm vi MS-00 theo kịch bản mô phỏng v1.2.0); [`CR-02`](https://github.com/UniSupport-Team/UniSupport/issues/242) — điều chỉnh SLA bảo hành (14/10/2026). Đây là ngày mô phỏng đã ghi trong Proposal, không phải ngày tạo issue hay phê duyệt thực tế. Hồ sơ ghi đánh giá tác động sáu chiều, cấp phê duyệt giả định và liên kết tài liệu/task; không làm thay đổi baseline.
 
 #### C. Danh mục tài liệu bắt buộc cập nhật đồng bộ khi CR được duyệt:
 Khi một Yêu cầu Thay đổi được thông qua, nhóm chịu trách nhiệm cập nhật đồng bộ các tài liệu gốc sau:
@@ -185,6 +191,22 @@ Các phương án điều phối bao gồm:
 - **Bổ sung nhân sự:** Đề xuất tuyển thêm nhân sự nếu nguồn lực hiện tại không đáp ứng được yêu cầu dự án.
 
 Mọi đề xuất bổ sung hoặc điều chuyển nhân sự cần được trao đổi và thống nhất với Ban quản lý trước khi thực hiện.
+
+**Kịch bản điều phối nguồn lực khi phát sinh sự cố và yêu cầu thay đổi**
+
+| Tình huống giả định | Phương án điều phối | Nguồn lực và chi phí |
+|---|---|---|
+| Phát hiện lỗi P1 thuộc M12 trong UAT ngày 09/12/2026, cần 8h xử lý. | PM phân công Dev 2 sửa lỗi, QA kiểm thử lại; theo dõi SLA P1 (phản hồi 1h, khắc phục 8–12h). Không nghiệm thu khi còn P1 mở. | Sử dụng 2h dự kiến dành cho UAT thuộc M12 (trong 26h WBS của Dev 2); nếu thiếu, trình duyệt 6h bổ sung từ quỹ dự phòng, tương đương 656.100 VNĐ. Tải Dev 2 tuần UAT dự kiến tăng từ 2h lên 8h. |
+| Khách hàng gửi CR tương đương 16h kỹ thuật sau MS-02. | Dự kiến bố trí Senior 8h và Dev 1 8h trong tuần 16–20/11/2026, nếu CR được duyệt và phù hợp năng lực, lịch thực hiện. | Tải Senior tăng từ 0h lên 8h, Dev 1 từ 6h lên 14h; chi phí kỹ thuật dự kiến 3.207.600 VNĐ. Không sử dụng 80h bug-fix trong baseline. |
+
+PM kiểm tra tải tối đa 24h/tuần/người kỹ thuật, lịch thực hiện cụ thể để đáp ứng SLA, effort BA/QA bổ sung (nếu cần) và ngân sách dự phòng còn lại trước khi điều phối. Nếu không đủ nguồn lực hoặc không đáp ứng SLA, PM báo cáo và trình phương án điều chỉnh.
+
+**Căn cứ đối chiếu:**
+- [Master Schedule.xlsx](Master%20Schedule.xlsx) – sheet WBS: nguồn giờ công theo module; sheet Lịch bug-fix: phân bổ giờ kiểm thử/sửa lỗi và kịch bản phát sinh; sheet Tải nhân sự theo tuần: tải dự kiến và nguồn giờ theo module.
+- [Master-schedule.md](Master-schedule.md): kế hoạch triển khai, phân bổ 26h M12 của Dev 2 (21h phát triển + 3h TEST-04 + 2h UAT) và kịch bản năng lực CR.
+- [Ngan-sach-nhan-su.md](Ngan-sach-nhan-su.md): ngân sách và chi phí nhân sự.
+
+Các tình huống trên là kịch bản điều phối dự kiến, không phải sự cố hoặc CR thực tế; không làm thay đổi baseline 886h và giá trị hợp đồng 300.000.000 VNĐ khi chưa có phê duyệt điều chỉnh.
 
 ### 4.3. Duy trì động lực và gắn kết đội ngũ
 Bên cạnh việc điều phối công việc, PM cần quan tâm đến tinh thần làm việc và sự gắn kết giữa các thành viên.
@@ -227,6 +249,20 @@ Các nội dung giám sát chính bao gồm:
 | **Tình trạng rủi ro** | Theo dõi các rủi ro đang ảnh hưởng đến dự án | Cập nhật trạng thái và mức độ ảnh hưởng |
 
 
+**Cách lấy số liệu từ GitHub:**
+- Tiến độ chức năng = số issue con đã đóng và đạt DoD / tổng issue con trong phạm vi × 100%; lọc theo milestone và các label `M01-subtask` đến `M14-subtask` (chọn từng label, cộng các tập không trùng). Loại issue trùng hoặc hủy.
+- Tiến độ bàn giao module: theo dõi riêng task cha mang label `M01` đến `M14`, đối chiếu DoD và hạn kế hoạch; không cộng task cha vào mẫu số tiến độ chức năng. Theo dõi riêng INF-01 và Docs-01/02 theo đầu ra milestone.
+- Lỗi tồn đọng: lọc issue lỗi đang mở (`is:issue is:open`), đối chiếu mức P0–P3 theo Kế hoạch quản lý chất lượng; khi chưa có label mức lỗi, phân loại từ nội dung issue, không giả định số lỗi bằng 0.
+- Đối chiếu hạn và Owner theo nội dung issue với Master Schedule; Owner kế hoạch không đồng nghĩa GitHub assignee. Không dùng phần trăm milestone mặc định làm tỷ lệ hoàn thành FR.
+
+- Tiến độ theo kế hoạch: lọc `is:issue` theo milestone thực tế trên GitHub, kiểm tra hạn từng task trong nội dung issue và WBS; với task mở, số ngày trễ là số ngày làm việc sau hạn đến ngày báo cáo; với task hoàn thành, dùng ngày hoàn thành có bằng chứng. Task đường găng trễ từ 2 ngày làm việc hoặc có nguy cơ trễ milestone: PM báo ngay theo mục 2.2.
+- Chi phí thực tế: tổng hợp giờ thực tế có xác nhận trong cập nhật issue/báo cáo tuần theo nhân sự và đơn giá chi phí được duyệt; đối chiếu chứng từ và ngân sách hạng mục. Tỷ lệ vượt = (chi phí thực tế hoặc dự báo - ngân sách hạng mục) / ngân sách hạng mục × 100%; từ 5% báo vượt cấp. GitHub không tự cung cấp chi phí; thiếu dữ liệu ghi chưa có số liệu.
+- Rủi ro: đối chiếu sổ rủi ro với issue theo mã rủi ro, đếm các mã chưa xử lý theo trạng thái và mức ảnh hưởng; không đếm trùng các issue liên quan cùng mã. Ghi rõ rủi ro chưa có issue liên kết.
+- P0/P1: đếm riêng issue lỗi mở theo mức độ, đối chiếu thời điểm phát hiện, phản hồi, khắc phục và retest với SLA mục 3.3; báo ngay nếu quá SLA hoặc ảnh hưởng nghiệm thu. Không coi issue đóng nhưng chưa retest đạt là đã khắc phục.
+- Ví dụ MS-03: chọn milestone tương ứng trên GitHub, lọc từng label subtask thuộc mốc, hợp nhất theo số issue; tử số chỉ gồm issue đóng đạt DoD, mẫu số gồm toàn bộ issue con hợp lệ. Mẫu số bằng 0 ghi N/A. PM lưu ngày chốt số liệu, bộ lọc và liên kết issue trong báo cáo tuần; không tính issue feedback quản trị vào tiến độ FR.
+
+**Kiểm chứng bộ lọc và chất lượng dữ liệu:** PM sử dụng `repo:UniSupport-Team/UniSupport is:issue milestone:"<tên milestone thực tế>" label:M14-subtask` (thay label theo module), thêm `is:closed` hoặc `is:open` để đối chiếu trạng thái; kiểm tra DoD trước khi tính tử số. Đối chiếu milestone được gán trên GitHub với mã MS trong nội dung issue và WBS; nếu thiếu hoặc lệch metadata, ghi chưa xác minh và yêu cầu cập nhật, không tự tính hoàn thành. Với lỗi, kiểm tra cả issue chưa gắn label `bug` hoặc mức P0–P3; kết quả bộ lọc rỗng không chứng minh không có lỗi. Lưu danh sách số issue, thời điểm chốt, bộ lọc và các ngoại lệ trong báo cáo tuần.
+
 Các chỉ số được cập nhật trong quá trình thực hiện và sử dụng làm cơ sở cho báo cáo định kỳ. Những chỉ số chưa có dữ liệu thực tế sẽ được ghi nhận khi có thông tin, không sử dụng số liệu ước đoán thay cho kết quả thực tế.
 
 ### 5.3. Phân tích sai lệch và hành động khắc phục
@@ -261,3 +297,15 @@ Kế hoạch Điều phối và Giám sát Dự án UniSupport thiết lập ph�
 Thông qua quy trình báo cáo định kỳ, công cụ quản lý tập trung và các chỉ số giám sát, PM có thể nắm bắt tiến độ, phát hiện vấn đề và đề xuất biện pháp xử lý kịp thời. Đồng thời, việc theo dõi khối lượng công việc và duy trì hoạt động gắn kết giúp nhóm phối hợp hiệu quả hơn trong quá trình triển khai.
 
 Kế hoạch là cơ sở để đảm bảo thông tin dự án được cập nhật minh bạch, các nguồn lực được điều phối phù hợp và tình hình thực hiện được kiểm soát xuyên suốt vòng đời dự án.
+
+
+## Theo dõi các đợt QA/QC theo WBS
+
+| Mã WBS | Milestone | Thời gian | Giờ công | Owner điều phối |
+| --- | --- | --- | ---: | --- |
+| TEST-01 | MS-01 | 08–14/10/2026 | 64h | PM |
+| TEST-02 | MS-02 | 02–06/11/2026 | 56h | PM |
+| TEST-03 | MS-02 | 09–13/11/2026 | 56h | PM |
+| TEST-04 | MS-03 | 30/11–04/12/2026 | 68h | PM |
+
+PM theo dõi từng đợt theo mã WBS trong [Master Schedule](Master-schedule.md); QA 1, QA 2 và BA thực hiện theo phân bổ đã chốt. Mỗi đợt cần lưu kết quả test theo mã TC, liên kết issue lỗi, phản hồi khách hàng và xác nhận kết thúc đợt. Không suy diễn hoàn thành từ ngày kế hoạch hoặc trạng thái milestone. Tổng 244h đã nằm trong baseline 886h, không cộng thêm effort. Đây là quy tắc theo dõi; không phải bằng chứng đã thực hiện kiểm thử.
