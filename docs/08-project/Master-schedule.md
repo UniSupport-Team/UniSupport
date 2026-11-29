@@ -13,32 +13,32 @@ Tài liệu dưới đây tổng hợp chi tiết kế hoạch triển khai tổ
 
 ## II. BẢNG TIẾN ĐỘ CHI TIẾT THEO TỪNG TASK & MỐC (SHEET `WBS` & `FINAL`)
 
-| Mốc | Giai đoạn | Mã Task | Tên Task / Module | Bắt đầu | Kết thúc | Thời lượng | Phụ trách (Gantt) | Giờ WBS (h) | Giờ BA (h) | Tổng Effort (h) |
-| :--- | :--- | :--- | :--- | :---: | :---: | :---: | :--- | :---: | :---: | :---: |
-| **Mốc 0**<br>*(01/09 – 18/09)* | Khởi động | `INIT-01` | Khảo sát & Đặc tả | 01/09/2026 | 02/09/2026 | 2 ngày | PM, BA | 8h | 16h | **24h** |
-| | | `INIT-02` | Thiết kế & Tạm ứng | 03/09/2026 | 10/09/2026 | 6 ngày | PM, BA, Senior | 32h | 8h | **40h** |
-| | | `INF-01` | Database & Nền tảng | 11/09/2026 | 18/09/2026 | 6 ngày | Senior, Dev 1 | 48h | 8h | **56h** |
-| **Mốc 1**<br>*(21/09 – 14/10)* | Nền tảng | `M01` | M01: Đăng nhập & xác thực | 21/09/2026 | 25/09/2026 | 5 ngày | Senior, Dev 1, Dev 2 | 40h | 4h | **44h** |
-| | | `M02` | M02: Vai trò & Phân quyền | 28/09/2026 | 02/10/2026 | 5 ngày | Senior, Dev 1, Dev 3 | 40h | 4h | **44h** |
-| | | `M03` | M03: Quản lý tài khoản | 05/10/2026 | 07/10/2026 | 3 ngày | Senior, Dev 3, Dev 2 | 36h | 4h | **40h** |
-| | | `TEST-01` | Test QA/QC – Đợt 1 *(KH trực tiếp dùng thử và nghiệm thu sơ bộ)* | 08/10/2026 | 14/10/2026 | 5 ngày | PM, QA 1, QA 2 | 44h | 20h | **64h** |
-| **Mốc 2**<br>*(12/10 – 13/11)* | Ticket & Phân hệ sinh viên | `M04` | M04: Quản lý danh mục | 12/10/2026 | 14/10/2026 | 3 ngày | Senior, Dev 1, Dev 3 | 36h | 4h | **40h** |
-| | | `M05` | M05: Khởi tạo Ticket | 15/10/2026 | 19/10/2026 | 3 ngày | Senior, Dev 1, Dev 3 | 36h | 4h | **40h** |
-| | | `M06` | M06: Tiếp nhận Ticket | 20/10/2026 | 22/10/2026 | 3 ngày | Senior, Dev 2, Dev 3 | 36h | 4h | **40h** |
-| | | `M07` | M07: Điều phối Ticket | 23/10/2026 | 26/10/2026 | 2 ngày | Senior, Dev 1, Dev 3 | 18h | 4h | **22h** |
-| | | `M08` | M08: Xử lý & Trao đổi | 27/10/2026 | 28/10/2026 | 2 ngày | Senior, Dev 1, Dev 3 | 16h | 4h | **20h** |
-| | | `M09` | M09: Trả kết quả | 29/10/2026 | 30/10/2026 | 2 ngày | Dev 1, Dev 2, Dev 3 | 24h | 4h | **28h** |
-| | | `TEST-02` | Test QA/QC – Đợt 2 *(KH trực tiếp dùng thử; ghi nhận phản hồi)* | 02/11/2026 | 06/11/2026 | 5 ngày | PM, QA 1, QA 2 | 44h | 12h | **56h** |
-| | | `M10` | M10: Theo dõi & Bổ sung | 02/11/2026 | 03/11/2026 | 2 ngày | Dev 1, Dev 2, Dev 3 | 24h | 4h | **28h** |
-| | | `M11` | M11: Kết quả & Đánh giá | 04/11/2026 | 05/11/2026 | 2 ngày | Dev 1, Dev 2, Dev 3 | 12h | 4h | **16h** |
-| | | `TEST-03` | Test QA/QC – Đợt 3 *(KH trực tiếp dùng thử; ghi nhận phản hồi)* | 09/11/2026 | 13/11/2026 | 5 ngày | PM, QA 1, QA 2 | 44h | 12h | **56h** |
-| **Mốc 3**<br>*(16/11 – 04/12)* | Giám sát Dashboard | `M12` | M12: Giám sát tiến độ | 16/11/2026 | 20/11/2026 | 5 ngày | Dev 1, Dev 2, Dev 3 | 40h | 4h | **44h** |
-| | | `M13` | M13: Dashboard & Báo cáo | 23/11/2026 | 27/11/2026 | 5 ngày | Dev 2, Dev 3 | 32h | 4h | **36h** |
-| | | `M14` | M14: Quản lý đa ngôn ngữ | 26/11/2026 | 27/11/2026 | 2 ngày | Dev 1 | 8h | 0h | **8h** |
-| | | `TEST-04` | Test QA/QC – Đợt 4 *(KH trực tiếp dùng thử; ghi nhận phản hồi)* | 30/11/2026 | 04/12/2026 | 5 ngày | PM, QA 1, QA 2 | 44h | 24h | **68h** |
-| **Mốc 4**<br>*(07/12 – 18/12)* | Bàn giao dự án | `UAT` | Nghiệm thu | 07/12/2026 | 11/12/2026 | 5 ngày | PM, QA 1 | 25h | 12h | **37h** |
-| | | `HANDOVER` | Bàn giao chính thức | 14/12/2026 | 18/12/2026 | 5 ngày | PM, QA 2 | 25h | 10h | **35h** |
-| **TỔNG CỘNG** | **Toàn dự án** | **23 hạng mục** | **Toàn bộ phạm vi UniSupport** | **01/09/2026** | **18/12/2026** | **16 tuần** | **Đủ 8 vai trò** | **712h** | **174h** | **886h** |
+| Mốc | Giai đoạn | Mã Task | Tên Task / Module | Bắt đầu | Kết thúc | Thời lượng | Phụ trách (Gantt) | Giờ WBS (h) | Giờ BA (h) | Tổng Effort (h) | GitHub Issue |
+| :--- | :--- | :--- | :--- | :---: | :---: | :---: | :--- | :---: | :---: | :---: | :---: |
+| **Mốc 0**<br>*(01/09 – 18/09)* | Khởi động | `INIT-01` | Khảo sát & Đặc tả | 01/09/2026 | 02/09/2026 | 2 ngày | PM, BA | 8h | 16h | **24h** | [#156](https://github.com/UniSupport-Team/UniSupport/issues/156) |
+| | | `INIT-02` | Thiết kế & Tạm ứng | 03/09/2026 | 10/09/2026 | 6 ngày | PM, BA, Senior | 32h | 8h | **40h** | [#156](https://github.com/UniSupport-Team/UniSupport/issues/156) |
+| | | `INF-01` | Database & Nền tảng | 11/09/2026 | 18/09/2026 | 6 ngày | Senior, Dev 1 | 48h | 8h | **56h** | [#156](https://github.com/UniSupport-Team/UniSupport/issues/156) |
+| **Mốc 1**<br>*(21/09 – 14/10)* | Nền tảng | `M01` | M01: Đăng nhập & xác thực | 21/09/2026 | 25/09/2026 | 5 ngày | Senior, Dev 1, Dev 2 | 40h | 4h | **44h** | [#150](https://github.com/UniSupport-Team/UniSupport/issues/150) |
+| | | `M02` | M02: Vai trò & Phân quyền | 28/09/2026 | 02/10/2026 | 5 ngày | Senior, Dev 1, Dev 3 | 40h | 4h | **44h** | [#157](https://github.com/UniSupport-Team/UniSupport/issues/157) |
+| | | `M03` | M03: Quản lý tài khoản | 05/10/2026 | 07/10/2026 | 3 ngày | Senior, Dev 3, Dev 2 | 36h | 4h | **40h** | [#158](https://github.com/UniSupport-Team/UniSupport/issues/158) |
+| | | `TEST-01` | Test QA/QC – Đợt 1 *(KH trực tiếp dùng thử và nghiệm thu sơ bộ)* | 08/10/2026 | 14/10/2026 | 5 ngày | PM, QA 1, QA 2 | 44h | 20h | **64h** | [#237](https://github.com/UniSupport-Team/UniSupport/issues/237) |
+| **Mốc 2**<br>*(12/10 – 13/11)* | Ticket & Phân hệ sinh viên | `M04` | M04: Quản lý danh mục | 12/10/2026 | 14/10/2026 | 3 ngày | Senior, Dev 1, Dev 3 | 36h | 4h | **40h** | [#159](https://github.com/UniSupport-Team/UniSupport/issues/159) |
+| | | `M05` | M05: Khởi tạo Ticket | 15/10/2026 | 19/10/2026 | 3 ngày | Senior, Dev 1, Dev 3 | 36h | 4h | **40h** | [#160](https://github.com/UniSupport-Team/UniSupport/issues/160) |
+| | | `M06` | M06: Tiếp nhận Ticket | 20/10/2026 | 22/10/2026 | 3 ngày | Senior, Dev 2, Dev 3 | 36h | 4h | **40h** | [#161](https://github.com/UniSupport-Team/UniSupport/issues/161) |
+| | | `M07` | M07: Điều phối Ticket | 23/10/2026 | 26/10/2026 | 2 ngày | Senior, Dev 1, Dev 3 | 18h | 4h | **22h** | [#162](https://github.com/UniSupport-Team/UniSupport/issues/162) |
+| | | `M08` | M08: Xử lý & Trao đổi | 27/10/2026 | 28/10/2026 | 2 ngày | Senior, Dev 1, Dev 3 | 16h | 4h | **20h** | [#163](https://github.com/UniSupport-Team/UniSupport/issues/163) |
+| | | `M09` | M09: Trả kết quả | 29/10/2026 | 30/10/2026 | 2 ngày | Dev 1, Dev 2, Dev 3 | 24h | 4h | **28h** | [#164](https://github.com/UniSupport-Team/UniSupport/issues/164) |
+| | | `TEST-02` | Test QA/QC – Đợt 2 *(KH trực tiếp dùng thử; ghi nhận phản hồi)* | 02/11/2026 | 06/11/2026 | 5 ngày | PM, QA 1, QA 2 | 44h | 12h | **56h** | [#238](https://github.com/UniSupport-Team/UniSupport/issues/238) |
+| | | `M10` | M10: Theo dõi & Bổ sung | 02/11/2026 | 03/11/2026 | 2 ngày | Dev 1, Dev 2, Dev 3 | 24h | 4h | **28h** | [#165](https://github.com/UniSupport-Team/UniSupport/issues/165) |
+| | | `M11` | M11: Kết quả & Đánh giá | 04/11/2026 | 05/11/2026 | 2 ngày | Dev 1, Dev 2, Dev 3 | 12h | 4h | **16h** | [#166](https://github.com/UniSupport-Team/UniSupport/issues/166) |
+| | | `TEST-03` | Test QA/QC – Đợt 3 *(KH trực tiếp dùng thử; ghi nhận phản hồi)* | 09/11/2026 | 13/11/2026 | 5 ngày | PM, QA 1, QA 2 | 44h | 12h | **56h** | [#239](https://github.com/UniSupport-Team/UniSupport/issues/239) |
+| **Mốc 3**<br>*(16/11 – 04/12)* | Giám sát Dashboard | `M12` | M12: Giám sát tiến độ | 16/11/2026 | 20/11/2026 | 5 ngày | Dev 1, Dev 2, Dev 3 | 40h | 4h | **44h** | [#167](https://github.com/UniSupport-Team/UniSupport/issues/167) |
+| | | `M13` | M13: Dashboard & Báo cáo | 23/11/2026 | 27/11/2026 | 5 ngày | Dev 2, Dev 3 | 32h | 4h | **36h** | [#168](https://github.com/UniSupport-Team/UniSupport/issues/168) |
+| | | `M14` | M14: Quản lý đa ngôn ngữ | 26/11/2026 | 27/11/2026 | 2 ngày | Dev 1 | 8h | 0h | **8h** | [#211](https://github.com/UniSupport-Team/UniSupport/issues/211) |
+| | | `TEST-04` | Test QA/QC – Đợt 4 *(KH trực tiếp dùng thử; ghi nhận phản hồi)* | 30/11/2026 | 04/12/2026 | 5 ngày | PM, QA 1, QA 2 | 44h | 24h | **68h** | [#240](https://github.com/UniSupport-Team/UniSupport/issues/240) |
+| **Mốc 4**<br>*(07/12 – 18/12)* | Bàn giao dự án | `UAT` | Nghiệm thu | 07/12/2026 | 11/12/2026 | 5 ngày | PM, QA 1 | 25h | 12h | **37h** | [#169](https://github.com/UniSupport-Team/UniSupport/issues/169) |
+| | | `HANDOVER` | Bàn giao chính thức | 14/12/2026 | 18/12/2026 | 5 ngày | PM, QA 2 | 25h | 10h | **35h** | [#170](https://github.com/UniSupport-Team/UniSupport/issues/170) |
+| **TỔNG CỘNG** | **Toàn dự án** | **23 hạng mục** | **Toàn bộ phạm vi UniSupport** | **01/09/2026** | **18/12/2026** | **16 tuần** | **Đủ 8 vai trò** | **712h** | **174h** | **886h** | 21 issue / 23 WBS |
 
 ### Bảng tổng hợp phân bổ nhân sự theo từng Milestone (Sheet `Resources`)
 
