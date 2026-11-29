@@ -98,7 +98,7 @@ Tài liệu dưới đây tổng hợp chi tiết kế hoạch triển khai tổ
 * **Mục tiêu:** Hoàn thiện khảo sát đặc tả yêu cầu, thiết kế kiến trúc hệ thống, xây dựng cấu trúc cơ sở dữ liệu nền tảng và bàn giao bản mẫu giao diện tương tác (Interactive Prototype) cho 4 vai trò để khách hàng trực tiếp trải nghiệm, duyệt luồng màn hình và khóa baseline thiết kế *(Module `M01` bắt đầu phát triển thật từ Mốc 1)*.
 * **Các công việc chính:**
   * **Khảo sát & Đặc tả (`INIT-01`: `01/09` – `02/09`):** PM và BA thực hiện làm rõ phạm vi, tài liệu hóa luồng nghiệp vụ (`PM 8h, BA 16h = 24h`).
-  * **Thiết kế & Tạm ứng (`INIT-02`: `03/09` – `10/09`):** PM, BA và Senior thiết kế giao diện Interactive Prototype, luồng dữ liệu kiến trúc hệ thống và bàn giao bản mẫu UI Demo cho khách hàng trực tiếp trải nghiệm, bấm thử các màn hình chức năng của cả 4 vai trò (`Student`, `Staff`, `Manager`, `Admin`), có thể minh họa chuyển đổi ngôn ngữ Việt/Anh trong bản mẫu (không phải cam kết phạm vi M14; M14 được bổ sung theo CR-01 v2.2.0), làm cơ sở duyệt luồng màn hình và khóa phạm vi thiết kế *(khách hàng phản hồi tối đa trong **03 ngày làm việc** sau khi chốt cuối `MS-00` ngày `18/09/2026`; nếu chưa có xác nhận bằng văn bản/email, PM báo cáo và chưa khóa phạm vi)* (`PM 8h, Senior 24h, BA 8h = 40h`).
+  * **Thiết kế & Tạm ứng (`INIT-02`: `03/09` – `10/09`):** PM, BA và Senior thiết kế giao diện Interactive Prototype, luồng dữ liệu kiến trúc hệ thống và bàn giao bản mẫu UI Demo cho khách hàng trực tiếp trải nghiệm, bấm thử các màn hình chức năng của cả 4 vai trò (`Student`, `Staff`, `Manager`, `Admin`), minh họa chuyển đổi ngôn ngữ Việt/Anh trong bản mẫu (M14 đã được bổ sung theo CR-01 v1.2.0; không phải nghiệm thu chức năng M14), làm cơ sở duyệt luồng màn hình và khóa phạm vi thiết kế *(khách hàng phản hồi tối đa trong **03 ngày làm việc** sau khi chốt cuối `MS-00` ngày `18/09/2026`; nếu chưa có xác nhận bằng văn bản/email, PM báo cáo và chưa khóa phạm vi)* (`PM 8h, Senior 24h, BA 8h = 40h`).
   * **Database & Nền tảng (`INF-01`: `11/09` – `18/09`):** Senior và Dev 1 dựng cấu trúc database, thiết lập môi trường framework hạ tầng Staging (`INF-01`) với sự đồng hành của BA (`Senior 24h, Dev 1 24h, BA 8h = 56h`).
 
 **Quy tắc chuyển MS-00 → MS-01:** Ngày 18/09 là mốc bàn giao demo và hoàn tất công việc nội bộ MS-00; thời hạn phản hồi là 23/09/2026 (03 ngày làm việc, 21–23/09). Nếu chưa có xác nhận bằng văn bản/email, trạng thái MS-00 là chờ xác nhận, chưa khóa phạm vi. Từ 21/09, PM chỉ cho phép chuẩn bị kỹ thuật không phụ thuộc phạm vi đang chờ duyệt (môi trường, khung dự án, kiểm tra hạ tầng); chỉ triển khai chức năng phụ thuộc yêu cầu sau khi xác nhận. Nếu ảnh hưởng kế hoạch M01 hoặc hết hạn phản hồi, PM báo cáo sai lệch và trình phương án xử lý; không tự đổi baseline hoặc coi im lặng là đồng ý.
@@ -188,15 +188,15 @@ Dự án được tổ chức theo 5 cột mốc tuần tự (`MS-00` → `MS-04
 
 ### 4. Lịch sử thay đổi kế hoạch tiến độ (Sheet `Change Log`)
 
-Các ngày trong bảng là mốc quản lý mô phỏng, không phải ngày commit hoặc bằng chứng phê duyệt thực tế. Ngày 29/11/2026 là ngày rà soát tài liệu.
+Các ngày trong bảng là mốc quản lý mô phỏng, không phải ngày commit hoặc bằng chứng phê duyệt thực tế. Ngày 29/11/2026 là ngày rà soát tài liệu. v1.1.0 và v1.2.0 cùng ngày 24/08, theo thứ tự điều chỉnh kế hoạch rồi bổ sung M14; giữ mã v2.3.0/v2.4.0 đã tham chiếu, không sử dụng v2.2.0 trong lịch sử chuẩn hóa.
 
 | Phiên bản | Ngày cập nhật | Nội dung chính | Phụ trách / trạng thái |
 | :--- | :--- | :--- | :--- |
 | v2.4.0 | 13/11/2026 | Hoàn thiện cơ chế dùng thử, phản hồi và quản lý CR. | PM / mô phỏng |
 | v2.3.0 | 14/10/2026 | Chuẩn hóa kiểm thử, SLA P0–P3 và xử lý lỗi ([`CR-02`](https://github.com/UniSupport-Team/UniSupport/issues/242)). | PM, khách hàng / mô phỏng |
-| v2.2.0 | 24/09/2026 | Bổ sung M14 qua [`CR-01`](https://github.com/UniSupport-Team/UniSupport/issues/241); điều chuyển 8h từ M13, cập nhật Q-13. Giữ nguyên 886h, 300 triệu đồng và hạn bàn giao. | PM, khách hàng / phê duyệt giả định |
 | v2.1.0 | 18/09/2026 | Hoàn thiện phạm vi, prototype và điều kiện nghiệm thu. | PM, khách hàng / mô phỏng |
 | v2.0.0 | 01/09/2026 | Thiết lập Master Schedule 16 tuần, MS-00–MS-04. | PM / baseline mô phỏng |
+| v1.2.0 | 24/08/2026 | Bổ sung M14 qua [`CR-01`](https://github.com/UniSupport-Team/UniSupport/issues/241); điều chuyển 8h từ M13, cập nhật Q-13. Giữ nguyên 886h, 300 triệu đồng và hạn bàn giao. | PM, khách hàng / phê duyệt giả định |
 | v1.1.0 | 24/08/2026 | Tái cấu trúc 5 milestone, kiểm thử theo mốc và gối đầu M04. | PM, khách hàng / mô phỏng |
 | v1.0.0 | 17/08/2026 | Khởi tạo Proposal, phạm vi và ngân sách 300 triệu đồng. | Khách hàng / baseline mô phỏng |
 

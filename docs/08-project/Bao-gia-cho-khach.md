@@ -128,5 +128,5 @@ Mức giá `300.000.000 VNĐ` đã bao gồm VAT. Các nghĩa vụ thuế và tr
 ## Lịch sử phạm vi báo giá (mô phỏng)
 
 - 18/08/2026: ngày phát hành báo giá ban đầu theo hồ sơ lưu; không khẳng định bản PDF hiện có là bản gốc.
-- 24/09/2026 (v2.2.0, CR-01 #241): bổ sung M14, điều chuyển 8h từ M13, cập nhật cơ cấu Q-13; tổng hợp đồng 300.000.000 VNĐ và 886h không đổi.
+- 24/08/2026 (v1.2.0, CR-01 #241): bổ sung M14, điều chuyển 8h từ M13, cập nhật cơ cấu Q-13; tổng hợp đồng 300.000.000 VNĐ và 886h không đổi.
 - Bảng hiện hành là bảng phân bổ sau CR-01; thời điểm cập nhật/phát hành PDF thực tế chưa xác minh. Xem [hồ sơ lưu](sent/README.md). Không tạo bằng chứng phê duyệt giả.
