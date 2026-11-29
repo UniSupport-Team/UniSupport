@@ -54,3 +54,6 @@
 ### Bản cập nhật Proposal hiện hành
 
 - [PDF điều chỉnh ngày 29/11/2026](../updates/Proposal_dieu_chinh_29-11-2026.pdf): bản cập nhật mô phỏng, gồm cơ chế lấy phản hồi từ xa; chưa có bằng chứng gửi hoặc phê duyệt thực tế. Hồ sơ đã gửi trước đây giữ nguyên tại `sent/`.
+
+
+**Ghi nhận mô phỏng ngày 29/11/2026:** Giả định khách hàng đồng ý bổ sung M14 và điều chỉnh SLA bảo hành P0–P3, căn cứ [PDF điều chỉnh Proposal ngày 29/11/2026](../updates/Proposal_dieu_chinh_29-11-2026.pdf). Đây không phải biên bản hoặc bằng chứng phê duyệt thực tế; hồ sơ gốc đã phát hành giữ nguyên.
