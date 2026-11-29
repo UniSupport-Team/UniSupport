@@ -10,6 +10,10 @@
 
 * **Thời gian thực hiện dự kiến:** 16 Tuần
 
+> **Vai trò:** Bản tổng hợp nội bộ hiện hành, không phải bản sao nguyên trạng của Proposal đã gửi.
+>
+> **Ghi nhận mô phỏng ngày 29/11/2026:** Giả định khách hàng đồng ý bổ sung M14 và điều chỉnh SLA bảo hành P0–P3, căn cứ [PDF điều chỉnh Proposal ngày 29/11/2026](updates/Proposal_dieu_chinh_29-11-2026.pdf). Đây không phải biên bản hoặc bằng chứng phê duyệt thực tế; hồ sơ gốc đã phát hành giữ nguyên.
+>
 > **Hiệu lực:** Các điều khoản điều chỉnh là baseline quản lý nội bộ, chờ xác nhận của khách hàng; không thay thế điều khoản đã thỏa thuận khi chưa có phê duyệt.
 
 ## Bối cảnh vấn đề khách hàng (tham chiếu bản hiện hành)
