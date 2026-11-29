@@ -40,6 +40,7 @@ Lộ trình triển khai gồm 5 giai đoạn chính bằng cách tích hợp c�
 - **Giới hạn phạm vi (Lưu ý để tránh nhầm lẫn):**
   - **Chỉ mô phỏng bề mặt giao diện (UI):** Toàn bộ nút bấm, luồng chuyển trang hay chuyển đổi Việt/Anh ở bước này chỉ sử dụng dữ liệu tĩnh/dữ liệu mẫu được dựng sẵn để khách hàng duyệt thiết kế, bố cục và câu chữ.
   - **Chưa bao gồm tính năng chạy thật:** Bản mẫu chưa kết nối cơ sở dữ liệu/API, chưa xử lý logic nghiệp vụ và chưa lưu trữ dữ liệu (tải lại trang sẽ trở về trạng thái mặc định). Toàn bộ các chức năng lập trình thật sẽ được triển khai lần lượt ở các cột mốc sau (bắt đầu từ Module `M01` tại `MS-01`, và tính năng Quản lý đa ngôn ngữ [`M14`](../03-modules/M14-quan-ly-da-ngon-ngu/prd.md) sẽ được lập trình hoàn chỉnh tại `MS-03`).
+- **Đối chiếu đầu ra:** `MS-00` bàn giao prototype tương tác để khách tự duyệt luồng giao diện theo checklist. `MS-01` là mốc đầu tiên khách dùng thử chức năng nghiệp vụ đã triển khai. Điều kiện khóa phạm vi và cách xử lý khi còn chờ xác nhận quy định tại Mục 5.1.
 - **Mục đích chốt giai đoạn:** Việc khách hàng xác nhận đạt ở `MS-00` là duyệt luồng màn hình và khóa phạm vi thiết kế giao diện, làm cơ sở triển khai lập trình và không thay thế cho việc nghiệm thu chức năng phần mềm hoàn chỉnh ở các giai đoạn sau.
 
 #### 3.2.2. Lịch trình kiểm thử MS-01 và Kế hoạch gối đầu (Overlap) sang MS-02
