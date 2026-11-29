@@ -63,7 +63,7 @@ Báo cáo cột mốc được lập khi dự án hoàn thành một giai đoạ
 - **Mục đích:** Báo cáo kết quả nghiệm thu, demo sản phẩm cho Khách hàng và làm cơ sở xác nhận hoàn thành giai đoạn.
 - **Sản phẩm đi kèm:** Báo cáo hoàn thành nội bộ, tài liệu kỹ thuật và bản demo theo kế hoạch; biên bản nghiệm thu khách hàng chỉ ghi nhận khi có xác nhận. Áp dụng [quy tắc kiểm thử và đóng mốc](Master-schedule.md#quy-tắc-kiểm-thử-và-đóng-mốc).
 
-- **Khách hàng vắng mặt khi dùng thử:** PM lập biên bản, gửi bộ tài liệu dùng thử từ xa và thống nhất lịch hẹn lại; BA tổng hợp phản hồi, lưu email/biểu mẫu và liên kết bằng chứng trong báo cáo mốc. Với MS-02, ưu tiên thu phản hồi trước 16/11/2026; nếu chưa có, giữ Chờ xác nhận, báo cáo rủi ro và thống nhất phương án tiếp tục phần không bị ảnh hưởng. Không coi QA nội bộ là xác nhận khách hàng. Thực hiện theo [Điều chỉnh Proposal – mục 3.2.3](Dieu-chinh-proposal.md). PM kiểm tra tải PM/BA trong TEST-02/TEST-03 trước khi bố trí, không tự cộng effort.
+- **Khách hàng vắng mặt khi dùng thử:** PM phối hợp BA gửi bản demo, hướng dẫn dùng thử và biểu mẫu phản hồi theo [Điều chỉnh Proposal – mục 3.2.3](Dieu-chinh-proposal.md). BA tổng hợp phản hồi nhận được; PM tiếp tục theo dõi và hẹn lại nếu cần.
 
 ### 2.4. Báo cáo cảnh báo rủi ro & sự cố (Alert / Incident Report)
 Báo cáo cảnh báo được phát hành đột xuất khi phát sinh sự cố khẩn cấp hoặc rủi ro nghiêm trọng đe dọa đến tiến độ, chi phí hoặc chất lượng dự án.
