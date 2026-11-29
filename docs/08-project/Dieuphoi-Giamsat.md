@@ -131,6 +131,8 @@ Quy định này giúp duy trì tính linh hoạt trong giao tiếp nhưng vẫn
 Việc thông báo trên kênh chung giúp các thành viên nắm bắt tình hình kịp thời và phối hợp xử lý thống nhất.
 
 ### 3.4. Quy trình Yêu cầu Thay đổi (Change Request - CR) và Phân cấp Phê duyệt
+
+**Đánh giá cắt giảm module trong Q-13:** PM/BA đối chiếu giá phân bổ riêng tại [Báo giá](Bao-gia-cho-khach.md), xác định giờ trực tiếp và giờ chung có thể loại bỏ, chi phí đã phát sinh và ảnh hưởng phạm vi/kiểm thử. Nếu chuyển 8h M14 về M13, có thể giữ giá khi CR được duyệt. Nếu cắt 8h và giữ nguyên giờ chung, mức giảm tham chiếu theo đơn giá baseline là 2.708.804 VNĐ, giá hợp đồng tham chiếu 297.291.196 VNĐ. Không mặc định hoàn trả toàn bộ giá phân bổ M14; chỉ cập nhật baseline sau phê duyệt CR.
 Mọi thay đổi về phạm vi, tiến độ, chi phí hoặc kỹ thuật đều phải tuân thủ quy trình chính thức để kiểm soát rủi ro.
 
 #### A. Các bước xử lý Yêu cầu Thay đổi:
