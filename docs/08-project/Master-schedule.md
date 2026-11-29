@@ -13,32 +13,32 @@ Tài liệu dưới đây tổng hợp chi tiết kế hoạch triển khai tổ
 
 ## II. BẢNG TIẾN ĐỘ CHI TIẾT THEO TỪNG TASK & MỐC (SHEET `WBS` & `FINAL`)
 
-| Mốc | Giai đoạn | Mã Task | Tên Task / Module | Bắt đầu | Kết thúc | Thời lượng | Phụ trách (Gantt) | Giờ WBS (h) | Giờ BA (h) | Tổng Effort (h) |
-| :--- | :--- | :--- | :--- | :---: | :---: | :---: | :--- | :---: | :---: | :---: |
-| **Mốc 0**<br>*(01/09 – 18/09)* | Khởi động | `INIT-01` | Khảo sát & Đặc tả | 01/09/2026 | 02/09/2026 | 2 ngày | PM, BA | 8h | 16h | **24h** |
-| | | `INIT-02` | Thiết kế & Tạm ứng | 03/09/2026 | 10/09/2026 | 6 ngày | PM, BA, Senior | 32h | 8h | **40h** |
-| | | `INF-01` | Database & Nền tảng | 11/09/2026 | 18/09/2026 | 6 ngày | Senior, Dev 1 | 48h | 8h | **56h** |
-| **Mốc 1**<br>*(21/09 – 14/10)* | Nền tảng | `M01` | M01: Đăng nhập & xác thực | 21/09/2026 | 25/09/2026 | 5 ngày | Senior, Dev 1, Dev 2 | 40h | 4h | **44h** |
-| | | `M02` | M02: Vai trò & Phân quyền | 28/09/2026 | 02/10/2026 | 5 ngày | Senior, Dev 1, Dev 3 | 40h | 4h | **44h** |
-| | | `M03` | M03: Quản lý tài khoản | 05/10/2026 | 07/10/2026 | 3 ngày | Senior, Dev 3, Dev 2 | 36h | 4h | **40h** |
-| | | `TEST-01` | Test QA/QC – Đợt 1 *(KH trực tiếp dùng thử và nghiệm thu sơ bộ)* | 08/10/2026 | 14/10/2026 | 5 ngày | PM, QA 1, QA 2 | 44h | 20h | **64h** |
-| **Mốc 2**<br>*(12/10 – 13/11)* | Ticket & Phân hệ sinh viên | `M04` | M04: Quản lý danh mục | 12/10/2026 | 14/10/2026 | 3 ngày | Senior, Dev 1, Dev 3 | 36h | 4h | **40h** |
-| | | `M05` | M05: Khởi tạo Ticket | 15/10/2026 | 19/10/2026 | 3 ngày | Senior, Dev 1, Dev 3 | 36h | 4h | **40h** |
-| | | `M06` | M06: Tiếp nhận Ticket | 20/10/2026 | 22/10/2026 | 3 ngày | Senior, Dev 2, Dev 3 | 36h | 4h | **40h** |
-| | | `M07` | M07: Điều phối Ticket | 23/10/2026 | 26/10/2026 | 2 ngày | Senior, Dev 1, Dev 3 | 18h | 4h | **22h** |
-| | | `M08` | M08: Xử lý & Trao đổi | 27/10/2026 | 28/10/2026 | 2 ngày | Senior, Dev 1, Dev 3 | 16h | 4h | **20h** |
-| | | `M09` | M09: Trả kết quả | 29/10/2026 | 30/10/2026 | 2 ngày | Dev 1, Dev 2, Dev 3 | 24h | 4h | **28h** |
-| | | `TEST-02` | Test QA/QC – Đợt 2 *(KH trực tiếp dùng thử; ghi nhận phản hồi)* | 02/11/2026 | 06/11/2026 | 5 ngày | PM, QA 1, QA 2 | 44h | 12h | **56h** |
-| | | `M10` | M10: Theo dõi & Bổ sung | 02/11/2026 | 03/11/2026 | 2 ngày | Dev 1, Dev 2, Dev 3 | 24h | 4h | **28h** |
-| | | `M11` | M11: Kết quả & Đánh giá | 04/11/2026 | 05/11/2026 | 2 ngày | Dev 1, Dev 2, Dev 3 | 12h | 4h | **16h** |
-| | | `TEST-03` | Test QA/QC – Đợt 3 *(KH trực tiếp dùng thử; ghi nhận phản hồi)* | 09/11/2026 | 13/11/2026 | 5 ngày | PM, QA 1, QA 2 | 44h | 12h | **56h** |
-| **Mốc 3**<br>*(16/11 – 04/12)* | Giám sát Dashboard | `M12` | M12: Giám sát tiến độ | 16/11/2026 | 20/11/2026 | 5 ngày | Dev 1, Dev 2, Dev 3 | 40h | 4h | **44h** |
-| | | `M13` | M13: Dashboard & Báo cáo | 23/11/2026 | 27/11/2026 | 5 ngày | Dev 2, Dev 3 | 32h | 4h | **36h** |
-| | | `M14` | M14: Quản lý đa ngôn ngữ | 26/11/2026 | 27/11/2026 | 2 ngày | Dev 1 | 8h | 0h | **8h** |
-| | | `TEST-04` | Test QA/QC – Đợt 4 *(KH trực tiếp dùng thử; ghi nhận phản hồi)* | 30/11/2026 | 04/12/2026 | 5 ngày | PM, QA 1, QA 2 | 44h | 24h | **68h** |
-| **Mốc 4**<br>*(07/12 – 18/12)* | Bàn giao dự án | `UAT` | Nghiệm thu | 07/12/2026 | 11/12/2026 | 5 ngày | PM, QA 1 | 25h | 12h | **37h** |
-| | | `HANDOVER` | Bàn giao chính thức | 14/12/2026 | 18/12/2026 | 5 ngày | PM, QA 2 | 25h | 10h | **35h** |
-| **TỔNG CỘNG** | **Toàn dự án** | **23 hạng mục** | **Toàn bộ phạm vi UniSupport** | **01/09/2026** | **18/12/2026** | **16 tuần** | **Đủ 8 vai trò** | **712h** | **174h** | **886h** |
+| Mốc | Giai đoạn | Mã Task | Tên Task / Module | Bắt đầu | Kết thúc | Thời lượng | Phụ trách (Gantt) | Giờ WBS (h) | Giờ BA (h) | Tổng Effort (h) | GitHub Issue |
+| :--- | :--- | :--- | :--- | :---: | :---: | :---: | :--- | :---: | :---: | :---: | :---: |
+| **Mốc 0**<br>*(01/09 – 18/09)* | Khởi động | `INIT-01` | Khảo sát & Đặc tả | 01/09/2026 | 02/09/2026 | 2 ngày | PM, BA | 8h | 16h | **24h** | [#156](https://github.com/UniSupport-Team/UniSupport/issues/156) |
+| | | `INIT-02` | Thiết kế & Tạm ứng | 03/09/2026 | 10/09/2026 | 6 ngày | PM, BA, Senior | 32h | 8h | **40h** | [#156](https://github.com/UniSupport-Team/UniSupport/issues/156) |
+| | | `INF-01` | Database & Nền tảng | 11/09/2026 | 18/09/2026 | 6 ngày | Senior, Dev 1 | 48h | 8h | **56h** | [#156](https://github.com/UniSupport-Team/UniSupport/issues/156) |
+| **Mốc 1**<br>*(21/09 – 14/10)* | Nền tảng | `M01` | M01: Đăng nhập & xác thực | 21/09/2026 | 25/09/2026 | 5 ngày | Senior, Dev 1, Dev 2 | 40h | 4h | **44h** | [#150](https://github.com/UniSupport-Team/UniSupport/issues/150) |
+| | | `M02` | M02: Vai trò & Phân quyền | 28/09/2026 | 02/10/2026 | 5 ngày | Senior, Dev 1, Dev 3 | 40h | 4h | **44h** | [#157](https://github.com/UniSupport-Team/UniSupport/issues/157) |
+| | | `M03` | M03: Quản lý tài khoản | 05/10/2026 | 07/10/2026 | 3 ngày | Senior, Dev 3, Dev 2 | 36h | 4h | **40h** | [#158](https://github.com/UniSupport-Team/UniSupport/issues/158) |
+| | | `TEST-01` | Test QA/QC – Đợt 1 *(KH trực tiếp dùng thử và nghiệm thu sơ bộ)* | 08/10/2026 | 14/10/2026 | 5 ngày | PM, QA 1, QA 2 | 44h | 20h | **64h** | [#237](https://github.com/UniSupport-Team/UniSupport/issues/237) |
+| **Mốc 2**<br>*(12/10 – 13/11)* | Ticket & Phân hệ sinh viên | `M04` | M04: Quản lý danh mục | 12/10/2026 | 14/10/2026 | 3 ngày | Senior, Dev 1, Dev 3 | 36h | 4h | **40h** | [#159](https://github.com/UniSupport-Team/UniSupport/issues/159) |
+| | | `M05` | M05: Khởi tạo Ticket | 15/10/2026 | 19/10/2026 | 3 ngày | Senior, Dev 1, Dev 3 | 36h | 4h | **40h** | [#160](https://github.com/UniSupport-Team/UniSupport/issues/160) |
+| | | `M06` | M06: Tiếp nhận Ticket | 20/10/2026 | 22/10/2026 | 3 ngày | Senior, Dev 2, Dev 3 | 36h | 4h | **40h** | [#161](https://github.com/UniSupport-Team/UniSupport/issues/161) |
+| | | `M07` | M07: Điều phối Ticket | 23/10/2026 | 26/10/2026 | 2 ngày | Senior, Dev 1, Dev 3 | 18h | 4h | **22h** | [#162](https://github.com/UniSupport-Team/UniSupport/issues/162) |
+| | | `M08` | M08: Xử lý & Trao đổi | 27/10/2026 | 28/10/2026 | 2 ngày | Senior, Dev 1, Dev 3 | 16h | 4h | **20h** | [#163](https://github.com/UniSupport-Team/UniSupport/issues/163) |
+| | | `M09` | M09: Trả kết quả | 29/10/2026 | 30/10/2026 | 2 ngày | Dev 1, Dev 2, Dev 3 | 24h | 4h | **28h** | [#164](https://github.com/UniSupport-Team/UniSupport/issues/164) |
+| | | `TEST-02` | Test QA/QC – Đợt 2 *(KH trực tiếp dùng thử; ghi nhận phản hồi)* | 02/11/2026 | 06/11/2026 | 5 ngày | PM, QA 1, QA 2 | 44h | 12h | **56h** | [#238](https://github.com/UniSupport-Team/UniSupport/issues/238) |
+| | | `M10` | M10: Theo dõi & Bổ sung | 02/11/2026 | 03/11/2026 | 2 ngày | Dev 1, Dev 2, Dev 3 | 24h | 4h | **28h** | [#165](https://github.com/UniSupport-Team/UniSupport/issues/165) |
+| | | `M11` | M11: Kết quả & Đánh giá | 04/11/2026 | 05/11/2026 | 2 ngày | Dev 1, Dev 2, Dev 3 | 12h | 4h | **16h** | [#166](https://github.com/UniSupport-Team/UniSupport/issues/166) |
+| | | `TEST-03` | Test QA/QC – Đợt 3 *(KH trực tiếp dùng thử; ghi nhận phản hồi)* | 09/11/2026 | 13/11/2026 | 5 ngày | PM, QA 1, QA 2 | 44h | 12h | **56h** | [#239](https://github.com/UniSupport-Team/UniSupport/issues/239) |
+| **Mốc 3**<br>*(16/11 – 04/12)* | Giám sát Dashboard | `M12` | M12: Giám sát tiến độ | 16/11/2026 | 20/11/2026 | 5 ngày | Dev 1, Dev 2, Dev 3 | 40h | 4h | **44h** | [#167](https://github.com/UniSupport-Team/UniSupport/issues/167) |
+| | | `M13` | M13: Dashboard & Báo cáo | 23/11/2026 | 27/11/2026 | 5 ngày | Dev 2, Dev 3 | 32h | 4h | **36h** | [#168](https://github.com/UniSupport-Team/UniSupport/issues/168) |
+| | | `M14` | M14: Quản lý đa ngôn ngữ | 26/11/2026 | 27/11/2026 | 2 ngày | Dev 1 | 8h | 0h | **8h** | [#211](https://github.com/UniSupport-Team/UniSupport/issues/211) |
+| | | `TEST-04` | Test QA/QC – Đợt 4 *(KH trực tiếp dùng thử; ghi nhận phản hồi)* | 30/11/2026 | 04/12/2026 | 5 ngày | PM, QA 1, QA 2 | 44h | 24h | **68h** | [#240](https://github.com/UniSupport-Team/UniSupport/issues/240) |
+| **Mốc 4**<br>*(07/12 – 18/12)* | Bàn giao dự án | `UAT` | Nghiệm thu | 07/12/2026 | 11/12/2026 | 5 ngày | PM, QA 1 | 25h | 12h | **37h** | [#169](https://github.com/UniSupport-Team/UniSupport/issues/169) |
+| | | `HANDOVER` | Bàn giao chính thức | 14/12/2026 | 18/12/2026 | 5 ngày | PM, QA 2 | 25h | 10h | **35h** | [#170](https://github.com/UniSupport-Team/UniSupport/issues/170) |
+| **TỔNG CỘNG** | **Toàn dự án** | **23 hạng mục** | **Toàn bộ phạm vi UniSupport** | **01/09/2026** | **18/12/2026** | **16 tuần** | **Đủ 8 vai trò** | **712h** | **174h** | **886h** | 21 issue / 23 WBS |
 
 ### Bảng tổng hợp phân bổ nhân sự theo từng Milestone (Sheet `Resources`)
 
@@ -54,7 +54,7 @@ Tài liệu dưới đây tổng hợp chi tiết kế hoạch triển khai tổ
 | **QA 2** | 0 | 20 | 40 | 20 | 5 | **85** | 85 | 0 |
 | **TỔNG** | **120** | **192** | **346** | **156** | **72** | **886** | **886** | **0** |
 
-> **Ghi chú đối chiếu minh bạch với `Master Schedule.xlsx` (7 sheet chính thức: `Final`, `WBS`, `Resources`, `Milestones`, `BÁO GIÁ MODULES`, `Change Log`, `Chi tiết`):**
+> **Ghi chú đối chiếu minh bạch với `Master Schedule.xlsx` (9 sheet chính thức: `Final`, `WBS`, `Resources`, `Milestones`, `BÁO GIÁ MODULES`, `Change Log`, `Chi tiết`, `Lịch bug-fix`, `Tải nhân sự theo tuần`):**
 > Workbook chính thức: [Master Schedule.xlsx](Master%20Schedule.xlsx).
 >
 > 1. **Về cột "Phụ trách (Gantt)" vs. "Giờ công thực tế theo vai trò":**
@@ -64,7 +64,7 @@ Tài liệu dưới đây tổng hợp chi tiết kế hoạch triển khai tổ
 > 2. **Về cách quy đổi giữa Bảng tiến độ (`712h` WBS + `174h` BA = `886h`) và Bảng báo giá (`BÁO GIÁ MODULES` – `886h`):**
 >    * Trong **Bảng tiến độ (Mục II)**, `712h WBS` gồm `398h` giờ kỹ thuật trực tiếp của 14 module (`M01`–`M14`) và `314h` giờ WBS công việc chung (không gồm BA: khảo sát, thiết kế, hạ tầng, 4 đợt test QA/QC, nghiệm thu, bàn giao); cộng `174h BA` (`52h` BA trực tiếp trong module + `122h` BA công việc chung) = **`886h`**. Như vậy tổng giờ trực tiếp 14 module là `398h + 52h = 450h` và tổng giờ công việc chung là `314h + 122h = 436h` (`450h + 436h = 886h`).
 >    * Trong sheet **`BÁO GIÁ MODULES`**, toàn bộ `436h` công việc chung (cả WBS và BA) đã được phân bổ trực tiếp vào từng hạng mục `Q-01` đến `Q-13` theo tỷ trọng WBS/BA trực tiếp (314 × WBS trực tiếp / 398; 122 × BA trực tiếp / 52) tại [Bao-gia-cho-khach.md](Bao-gia-cho-khach.md) nhưng vẫn giữ nguyên 2 cột cộng dồn sao cho tổng cột `Giờ WBS (h)` = **`712h`** (`398h` module + `314h` WBS công việc chung phân bổ) và tổng cột `Giờ BA (h)` = **`174h`** (`52h` BA module + `122h` BA công việc chung phân bổ), tổng cộng = **`886h`**. Riêng Q-13, M13 có 36h trực tiếp và 69,50h thương mại; M14 có 8h trực tiếp và 15,44h thương mại. Phần chênh lệch 40,94h là công việc chung, không phải giờ triển khai bổ sung. Công thức chi tiết tại [Báo giá](Bao-gia-cho-khach.md). Hai cách trình bày đều cho cùng một tổng nguồn lực **`886h`** và tổng giá trị **`300.000.000 VNĐ`** (đơn giá bình quân `338.600,4515 VNĐ/h`, làm tròn hiển thị `338.600đ`, hạng mục `Q-13` hấp thụ sai số làm tròn).
-> 3. **Cấu trúc 7 sheet trong Workbook:** `Final` (biểu đồ Gantt 16 tuần theo WBS), `WBS` (bảng phân rã chi tiết giờ công 8 vai trò và ngày thực hiện), `Resources` (tổng hợp giờ công từng nhân sự theo milestone gốc của module từ WBS), `Milestones` (tổng hợp effort từng mốc và điều kiện hoàn thành), `BÁO GIÁ MODULES` (quy đổi chi phí 13 hạng mục `Q-01`–`Q-13`), `Change Log` (lịch sử phiên bản baseline) và `Chi tiết` (đối chiếu chức năng `FR-M01`–`FR-M14` với PRD và luồng nghiệp vụ). Bảng tổng hợp chi phí 8 vai trò xem tại [Ngan-sach-nhan-su.md](Ngan-sach-nhan-su.md).
+> 3. **Cấu trúc 9 sheet trong Workbook:** `Final` (biểu đồ Gantt 16 tuần theo WBS), `WBS` (bảng phân rã chi tiết giờ công 8 vai trò và ngày thực hiện), `Resources` (tổng hợp giờ công từng nhân sự theo milestone gốc của module từ WBS), `Milestones` (tổng hợp effort từng mốc và điều kiện hoàn thành), `BÁO GIÁ MODULES` (quy đổi chi phí 13 hạng mục `Q-01`–`Q-13`), `Change Log` (lịch sử phiên bản baseline), `Chi tiết` (đối chiếu chức năng `FR-M01`–`FR-M14` với PRD và luồng nghiệp vụ), `Lịch bug-fix` (kế hoạch sửa lỗi) và `Tải nhân sự theo tuần` (kiểm soát tải nguồn lực theo tuần). Bảng tổng hợp chi phí 8 vai trò xem tại [Ngan-sach-nhan-su.md](Ngan-sach-nhan-su.md).
 
 ### Phân tích chuỗi quan hệ phụ thuộc kỹ thuật & luồng nghiệp vụ (Work Dependency Matrix)
 
@@ -100,6 +100,8 @@ Tài liệu dưới đây tổng hợp chi tiết kế hoạch triển khai tổ
   * **Khảo sát & Đặc tả (`INIT-01`: `01/09` – `02/09`):** PM và BA thực hiện làm rõ phạm vi, tài liệu hóa luồng nghiệp vụ (`PM 8h, BA 16h = 24h`).
   * **Thiết kế & Tạm ứng (`INIT-02`: `03/09` – `10/09`):** PM, BA và Senior thiết kế giao diện Interactive Prototype, luồng dữ liệu kiến trúc hệ thống và bàn giao bản mẫu UI Demo cho khách hàng trực tiếp trải nghiệm, bấm thử các màn hình chức năng của cả 4 vai trò (`Student`, `Staff`, `Manager`, `Admin`), bao gồm giao diện minh họa chuyển đổi ngôn ngữ Việt/Anh, làm cơ sở duyệt luồng màn hình và khóa phạm vi thiết kế *(khách hàng phản hồi tối đa trong **03 ngày làm việc** sau khi chốt cuối `MS-00` ngày `18/09/2026`; nếu chưa có xác nhận bằng văn bản/email, PM báo cáo và chưa khóa phạm vi)* (`PM 8h, Senior 24h, BA 8h = 40h`).
   * **Database & Nền tảng (`INF-01`: `11/09` – `18/09`):** Senior và Dev 1 dựng cấu trúc database, thiết lập môi trường framework hạ tầng Staging (`INF-01`) với sự đồng hành của BA (`Senior 24h, Dev 1 24h, BA 8h = 56h`).
+
+**Quy tắc chuyển MS-00 → MS-01:** Ngày 18/09 là mốc bàn giao demo và hoàn tất công việc nội bộ MS-00; thời hạn phản hồi là 23/09/2026 (03 ngày làm việc, 21–23/09). Nếu chưa có xác nhận bằng văn bản/email, trạng thái MS-00 là chờ xác nhận, chưa khóa phạm vi. Từ 21/09, PM chỉ cho phép chuẩn bị kỹ thuật không phụ thuộc phạm vi đang chờ duyệt (môi trường, khung dự án, kiểm tra hạ tầng); chỉ triển khai chức năng phụ thuộc yêu cầu sau khi xác nhận. Nếu ảnh hưởng kế hoạch M01 hoặc hết hạn phản hồi, PM báo cáo sai lệch và trình phương án xử lý; không tự đổi baseline hoặc coi im lặng là đồng ý.
 
 ### 2. Mốc 1: Nền tảng (`21/09/2026` – `14/10/2026`)
 * **Mục tiêu:** Xây dựng khung bảo mật, định danh người dùng, cơ chế phân quyền cốt lõi và quản trị tài khoản.
@@ -152,8 +154,8 @@ Dự án được tổ chức theo 5 cột mốc tuần tự (`MS-00` → `MS-04
 
 | Mã Mốc | Giai đoạn | Thời gian | Giờ WBS | Giờ BA | Tổng Effort | Phụ thuộc | Điều kiện hoàn thành & Cách khách hàng tự kiểm tra (Nghiệm thu) |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| **`MS-00`** | Khởi động | Tuần 1–3<br>*(01/09 – 18/09)* | 88h | 32h | **120h** | — | **Điều kiện hoàn thành:** Demo UI tương tác 4 vai trò, khóa phạm vi (khách hàng phản hồi tối đa trong **03 ngày làm việc** sau `18/09/2026`, nếu chưa có xác nhận bằng văn bản/email thì chưa khóa phạm vi); không xử lý nghiệp vụ thật.<br>**Đầu ra & Nghiệm thu:** Bàn giao hồ sơ khảo sát & đặc tả yêu cầu, thiết kế kiến trúc/CSDL, hạ tầng Staging (`INF-01`) và **bản demo UI tương tác chạy được trên trình duyệt**. Khách hàng tự mở demo, chọn một trong 4 vai trò (`Student`, `Staff`, `Manager`, `Admin`), bấm các nút điều hướng/đăng nhập mô phỏng/tạo Ticket mô phỏng/xem chi tiết/quay lại và chuyển ngôn ngữ Việt–Anh; màn hình hiển thị phản hồi bằng **dữ liệu giả lập**. **Không kết nối API/CSDL, không xác thực hay xử lý Ticket thật, không lưu dữ liệu sau khi tải lại trang**. Nghiệm thu `MS-00` bằng checklist thao tác và biên bản phản hồi, **không coi đây là nghiệm thu chức năng `M01`–`M14`**. *(M01 bắt đầu phát triển thật từ MS-01.)* |
-| **`MS-01`** | Nền tảng | Tuần 4–6<br>*(21/09 – 14/10)* | 160h | 32h | **192h** | `MS-00` | **Điều kiện hoàn thành:** `M01`–`M03`; `TEST-01`; khách hàng dùng thử và nghiệm thu sơ bộ.<br>**Kịch bản khách hàng dùng thử (`08/10 – 14/10`):** Khách hàng dùng thử giai đoạn nền tảng: đăng nhập 4 tài khoản vai trò (`Student`, `Staff`, `Manager`, `Admin`), thử nghiệm bắt buộc đổi mật khẩu sau khi Admin đặt lại mật khẩu, khóa tài khoản khi nhập sai 5 lần, bật/tắt quyền động và import danh sách tài khoản bằng file Excel. |
+| **`MS-00`** | Khởi động | Tuần 1–3<br>*(01/09 – 18/09)* | 88h | 32h | **120h** | — | **Điều kiện hoàn thành:** Demo UI tương tác 4 vai trò, khóa phạm vi (khách hàng phản hồi tối đa trong **03 ngày làm việc** sau `18/09/2026`, nếu chưa có xác nhận bằng văn bản/email thì chưa khóa phạm vi); không xử lý nghiệp vụ thật.<br>**Đầu ra & Nghiệm thu:** Bàn giao hồ sơ khảo sát & đặc tả yêu cầu, thiết kế kiến trúc/CSDL, hạ tầng Staging (`INF-01`) và **bản demo UI tương tác chạy được trên trình duyệt**. Khách hàng tự mở demo, chọn một trong 4 vai trò (`Student`, `Staff`, `Manager`, `Admin`), bấm các nút điều hướng/đăng nhập mô phỏng/tạo Ticket mô phỏng/xem chi tiết/quay lại và chuyển ngôn ngữ Việt–Anh; màn hình hiển thị phản hồi bằng **dữ liệu giả lập**. **Không kết nối API/CSDL, không xác thực hay xử lý Ticket thật, không lưu dữ liệu sau khi tải lại trang**. Nghiệm thu `MS-00` bằng checklist thao tác và biên bản phản hồi, **không coi đây là nghiệm thu chức năng `M01`–`M14`**. *(M01 bắt đầu theo kế hoạch MS-01, tuân thủ quy tắc chuyển mốc tại Mục III, Mốc 0.)* |
+| **`MS-01`** | Nền tảng | Tuần 4–6<br>*(21/09 – 14/10)* | 160h | 32h | **192h** | `MS-00` | **Điều kiện hoàn thành:** `M01`–`M03`; `TEST-01`; khách hàng dùng thử và nghiệm thu sơ bộ. Áp dụng quy tắc chuyển MS-00 → MS-01 tại Mục III, Mốc 0.<br>**Kịch bản khách hàng dùng thử (`08/10 – 14/10`):** Khách hàng dùng thử giai đoạn nền tảng: đăng nhập 4 tài khoản vai trò (`Student`, `Staff`, `Manager`, `Admin`), thử nghiệm bắt buộc đổi mật khẩu sau khi Admin đặt lại mật khẩu, khóa tài khoản khi nhập sai 5 lần, bật/tắt quyền động và import danh sách tài khoản bằng file Excel. |
 | **`MS-02`** | Ticket và phân hệ sinh viên | Tuần 7–11<br>*(12/10 – 13/11)* | 290h | 56h | **346h** | `MS-01` | **Điều kiện hoàn thành:** `M04`–`M11`; `TEST-02`/`TEST-03`; khách hàng dùng thử, xác nhận phản hồi. Khởi động từ `12/10` với `M04`, gối đầu (overlap) có chủ đích 3 ngày (`12/10 – 14/10`) với giai đoạn test `MS-01` để tối ưu thời gian chờ.<br>**Kịch bản khách hàng dùng thử:** Khách hàng thực hiện luồng khép kín: Cấu hình danh mục (`M04`) → Sinh viên tạo đơn, sửa đơn trước khi tiếp nhận & đính kèm file (`M05`) → Nhân viên tiếp nhận chống trùng lặp (`M06`) / Admin & Trưởng phòng điều phối đơn mục "Khác" hoặc sai phòng ban (`M07`) → Nhân viên xử lý, yêu cầu bổ sung (đếm ngược 3 ngày làm việc) (`M08`) và trả kết quả (`M09`) → Sinh viên theo dõi, nộp bổ sung (`M10`) và đánh giá CSAT 1–5 sao hoặc tự động đóng sau 3 ngày làm việc (`M11`). |
 | **`MS-03`** | Giám sát Dashboard | Tuần 12–14<br>*(16/11 – 04/12)* | 124h | 32h | **156h** | `MS-02` | **Điều kiện hoàn thành:** `M12`–`M14`; `TEST-04`; khách hàng dùng thử, xác nhận phản hồi.<br>**Kịch bản khách hàng dùng thử:** Khách hàng dùng tài khoản Admin và Trưởng phòng để xem Dashboard (tự làm mới mỗi 60 giây hoặc khi tải lại trang), kiểm tra cảnh báo SLA, chuyển đổi ngôn ngữ Việt/Anh (`M14`) và xuất báo cáo Excel/PDF theo phạm vi phân quyền. Admin tra cứu Ticket toàn trường; Trưởng phòng chỉ xem dữ liệu phòng ban mình. |
 | **`MS-04`** | Bàn giao | Tuần 15–16<br>*(07/12 – 18/12)* | 50h | 22h | **72h** | `MS-03` | **Điều kiện hoàn thành:** `UAT`, bàn giao, không còn `P0`/`P1` mở.<br>**Cách khách hàng tự dùng thử:** Khách hàng thực hiện kiểm thử nghiệm thu người dùng (UAT) toàn trình trên bản phát hành hoàn chỉnh (Release Candidate / Production) tích hợp toàn bộ 14 phân hệ (`M01`–`M14`) kèm dữ liệu mẫu nghiệm thu và bộ tài liệu hướng dẫn theo tiêu chuẩn tại [Proposal.md — Mục 8.2](Proposal.md#82-nghiệm-thu), sau đó ký biên bản bàn giao chính thức. |
@@ -190,10 +192,10 @@ Các ngày trong bảng là mốc quản lý mô phỏng, không phải ngày co
 | Phiên bản | Ngày cập nhật | Nội dung chính | Phụ trách / trạng thái |
 | :--- | :--- | :--- | :--- |
 | v2.4.0 | 13/11/2026 | Hoàn thiện cơ chế dùng thử, phản hồi và quản lý CR. | PM / mô phỏng |
-| v2.3.0 | 14/10/2026 | Chuẩn hóa kiểm thử, SLA P0–P3 và xử lý lỗi. | PM, khách hàng / mô phỏng |
+| v2.3.0 | 14/10/2026 | Chuẩn hóa kiểm thử, SLA P0–P3 và xử lý lỗi ([`CR-02`](https://github.com/UniSupport-Team/UniSupport/issues/242)). | PM, khách hàng / mô phỏng |
 | v2.1.0 | 18/09/2026 | Hoàn thiện phạm vi, prototype và điều kiện nghiệm thu. | PM, khách hàng / mô phỏng |
 | v2.0.0 | 01/09/2026 | Thiết lập Master Schedule 16 tuần, MS-00–MS-04. | PM / baseline mô phỏng |
-| v1.1.0 | 24/08/2026 | Tái cấu trúc 5 milestone, kiểm thử theo mốc và gối đầu M04. Bổ sung M14 qua CR; điều chuyển 8h từ M13, cập nhật Q-13. Giữ nguyên 886h, 300 triệu đồng và hạn bàn giao. | Khách hàng / phê duyệt giả định |
+| v1.1.0 | 24/08/2026 | Tái cấu trúc 5 milestone, kiểm thử theo mốc và gối đầu M04. Bổ sung M14 qua [`CR-01`](https://github.com/UniSupport-Team/UniSupport/issues/241); điều chuyển 8h từ M13, cập nhật Q-13. Giữ nguyên 886h, 300 triệu đồng và hạn bàn giao. | Khách hàng / phê duyệt giả định |
 | v1.0.0 | 17/08/2026 | Khởi tạo Proposal, phạm vi và ngân sách 300 triệu đồng. | Khách hàng / baseline mô phỏng |
 
 Nguồn đối chiếu: [Điều chỉnh Proposal](Dieu-chinh-proposal.md), [hồ sơ phát hành](sent/README.md) và [bản cập nhật 29/11](sent/B%C3%A1o%20c%C3%A1o%20%C4%91i%E1%BB%81u%20ch%E1%BB%89nh%20Proposal.pdf).

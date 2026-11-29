@@ -36,6 +36,17 @@
 | **QA/QC 1** | 1 | Xây dựng và thực hiện test case, kiểm tra chức năng và ghi nhận lỗi. |
 | **QA/QC 2** | 1 | Thực hiện kiểm thử, xác nhận kết quả sửa lỗi và hỗ trợ kiểm tra chất lượng trước khi hoàn thành task. |
 
+### 2.1.1. Trách nhiệm quản lý tài liệu Word và Excel
+
+Bảng dưới đây quy định **một đầu mối chính cho mỗi file theo vai trò của đội thực thi mô phỏng**, không phải bảng phân công bốn thành viên Group 4. Tên người thực tế chịu trách nhiệm nộp bài do nhóm xác nhận riêng; không suy diễn từ vai trò hoặc GitHub assignee.
+
+| File | Owner chính theo vai trò | Phối hợp / kiểm tra |
+| :--- | :--- | :--- |
+| [Proposal.docx](sent/Proposal.docx) | BA | PM kiểm tra phạm vi, điều khoản và quyết định phát hành |
+| [Master Schedule.xlsx](Master%20Schedule.xlsx) | PM | BA đối chiếu yêu cầu, Senior/QA đối chiếu effort và kiểm thử |
+
+Owner quản lý tên file cố định, lịch sử phiên bản, kiểm tra nhất quán với nguồn gốc và mô tả thay đổi trong PR. Bản đã gửi trong `sent/` giữ nguyên lịch sử; thay đổi baseline chỉ cập nhật sau quyết định CR theo quy trình. Owner theo vai trò không thay thế người chịu trách nhiệm thực tế nếu giảng viên yêu cầu nêu tên.
+
 ### 2.2. Luồng liên hệ & hỗ trợ
 | Vấn đề | Liên hệ đầu tiên | Người xử lý tiếp theo |
 | :--- | :--- | :--- |
