@@ -12,7 +12,7 @@
 
 > **Vai trò:** Bản tổng hợp nội bộ hiện hành, không phải bản sao nguyên trạng của Proposal đã gửi.
 >
-> **Ghi nhận kịch bản mô phỏng (rà soát 24/08/2026):** Giả định khách hàng đồng ý bổ sung M14 qua [`CR-01`](https://github.com/UniSupport-Team/UniSupport/issues/241) ngày 24/08/2026 và điều chỉnh SLA bảo hành P0–P3 qua [`CR-02`](https://github.com/UniSupport-Team/UniSupport/issues/242) ngày 14/10/2026. Ngày CR-01 đã được chuẩn hóa trong kịch bản quản lý tại Change Log v1.2.0; [PDF điều chỉnh Proposal ngày 24/08/2026](sent/B%C3%A1o%20c%C3%A1o%20%C4%91i%E1%BB%81u%20ch%E1%BB%89nh%20Proposal.pdf) là bản lưu trước lần chuẩn hóa này, cần đối chiếu và cập nhật. Đây không phải biên bản hoặc bằng chứng phê duyệt thực tế; hồ sơ gốc đã phát hành giữ nguyên.
+**Hồ sơ đối chiếu ngày 29/11/2026.** Baseline mô phỏng hiện hành v2.4.0 (13/11/2026). SHA Git blob của PDF điều chỉnh là `4ff8df7a3c75d64bf96e81c4542adfd2e1735a8c`; SHA Git blob của Master Schedule.xlsx sau khi dọn dữ liệu là `a69618a648a64b365d07535dd4f90f8dd1974715`. CR-01 thuộc v1.2.0 (24/08/2026), CR-02 thuộc v2.3.0 (14/10/2026). Hai mốc CR là dữ liệu mô phỏng.
 >
 > **Hiệu lực:** Các điều khoản điều chỉnh là baseline quản lý nội bộ, chờ xác nhận của khách hàng; không thay thế điều khoản đã thỏa thuận khi chưa có phê duyệt.
 

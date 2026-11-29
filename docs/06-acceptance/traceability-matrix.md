@@ -94,7 +94,7 @@
 | Mã AC | Mô tả tóm tắt (từ PRD) | Kịch bản Test (`test-scenarios.md`) | Parent Task (GitHub Issue) | Milestone | Hạng mục Báo giá |
 | :--- | :--- | :--- | :---: | :---: | :---: |
 | `FR-M12-01/AC-01` | Hiển thị khối lượng công việc nhân viên trong phòng ban; chặn phòng khác | `TC-M12-M01`, `TC-M12-N02` | [#167](https://github.com/UniSupport-Team/UniSupport/issues/167) ([#200](https://github.com/UniSupport-Team/UniSupport/issues/200)) | `MS-03` | Q-12 (M12) |
-| `FR-M12-02/AC-01` | Vàng 80% đến dưới 100%, đỏ từ 100% hoặc New tồn đọng trên 4h; gỡ cảnh báo khi kết thúc | `TC-M12-N01`, `TC-M12-E01` | [#167](https://github.com/UniSupport-Team/UniSupport/issues/167) ([#201](https://github.com/UniSupport-Team/UniSupport/issues/201)) | `MS-03` | Q-12 (M12) |
+| `FR-M12-02/AC-01` | Vàng 80% đến dưới 100%, đỏ từ 100% hoặc New tồn đọng trên 4 giờ làm việc, phát In-app cho Trưởng phòng của Ticket; gỡ cảnh báo khi kết thúc | `TC-M12-N01`, `TC-M12-E01` | [#167](https://github.com/UniSupport-Team/UniSupport/issues/167) ([#201](https://github.com/UniSupport-Team/UniSupport/issues/201)) | `MS-03` | Q-12 (M12) |
 | `FR-M12-02/AC-02` | Tính SLA từ tạo đơn, loại trừ Pending, cuối tuần, ngày lễ; tiếp tục không reset | `TC-M12-N01` | [#167](https://github.com/UniSupport-Team/UniSupport/issues/167) ([#201](https://github.com/UniSupport-Team/UniSupport/issues/201)) | `MS-03` | Q-12 (M12) |
 | `FR-M12-03/AC-01` | Admin xem danh sách phòng ban tồn đọng nhiều đơn nhất | `TC-M12-M02` | [#167](https://github.com/UniSupport-Team/UniSupport/issues/167) ([#202](https://github.com/UniSupport-Team/UniSupport/issues/202)) | `MS-03` | Q-12 (M12) |
 | `FR-M12-04/AC-01` | Admin tra cứu chi tiết mọi đơn trên toàn trường theo Mã Ticket | `TC-M12-M03`, `TC-M12-E04`, `TC-M12-E05` | [#167](https://github.com/UniSupport-Team/UniSupport/issues/167) ([#203](https://github.com/UniSupport-Team/UniSupport/issues/203)) | `MS-03` | Q-12 (M12) |
@@ -195,7 +195,7 @@ Mã E-xx có phạm vi trong từng FR. Bảng đối chiếu các ngoại lệ 
 
 | Mã NFR | Kịch bản kiểm chứng | Đợt / Issue |
 |---|---|---|
-| `NFR-PERF-01` | `TC-NFR-PERF-01`, `TC-M01-M04`, `TC-M05-M03` | TEST-01/02/03, hồi quy TEST-04 — #237–#240 |
+| `NFR-PERF-01` (tải kế hoạch 20 người đồng thời) | `TC-NFR-PERF-01`, `TC-M01-M04`, `TC-M05-M03` | TEST-01/02/03, hồi quy TEST-04 — #237–#240 |
 | `NFR-PERF-02` | `TC-NFR-PERF-02`, `TC-M13-E02`, `TC-M13-M03` | TEST-04 — #240 |
 | `NFR-AVAIL-01` | `TC-NFR-AVAIL-01` | TEST-04 — #240; UAT và theo dõi kỳ vận hành |
 
