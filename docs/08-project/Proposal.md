@@ -12,7 +12,7 @@
 
 > **Vai trò:** Bản tổng hợp nội bộ hiện hành, không phải bản sao nguyên trạng của Proposal đã gửi.
 >
-**Hồ sơ đối chiếu ngày 29/11/2026.** Baseline mô phỏng hiện hành v2.4.0 (13/11/2026). SHA Git blob của PDF điều chỉnh là `4ff8df7a3c75d64bf96e81c4542adfd2e1735a8c`; SHA Git blob của Master Schedule.xlsx sau khi dọn dữ liệu là `a69618a648a64b365d07535dd4f90f8dd1974715`. CR-01 thuộc v1.2.0 (24/08/2026), CR-02 thuộc v2.3.0 (14/10/2026). Hai mốc CR là dữ liệu mô phỏng.
+**Hồ sơ đối chiếu ngày 28/08/2026.** Baseline mô phỏng hiện hành v2.4.0 (13/11/2026). SHA Git blob của PDF điều chỉnh là `4ff8df7a3c75d64bf96e81c4542adfd2e1735a8c`; SHA Git blob của Master Schedule.xlsx sau khi dọn dữ liệu là `a69618a648a64b365d07535dd4f90f8dd1974715`. CR-01 thuộc v1.2.0 (24/08/2026), CR-02 thuộc v2.3.0 (14/10/2026). Hai mốc CR là dữ liệu mô phỏng.
 >
 > **Hiệu lực:** Các điều khoản điều chỉnh là baseline quản lý nội bộ, chờ xác nhận của khách hàng; không thay thế điều khoản đã thỏa thuận khi chưa có phê duyệt.
 

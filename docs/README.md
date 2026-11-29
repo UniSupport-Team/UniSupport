@@ -173,4 +173,4 @@ SLA, đo lường sản phẩm, tiêu chuẩn nghiệm thu và lộ trình.
 
 ### Bản cập nhật Proposal hiện hành
 
-- [PDF điều chỉnh ngày 29/11/2026](08-project/sent/B%C3%A1o%20c%C3%A1o%20%C4%91i%E1%BB%81u%20ch%E1%BB%89nh%20Proposal.pdf): bản cập nhật mô phỏng, gồm cơ chế lấy phản hồi từ xa; chưa có bằng chứng gửi hoặc phê duyệt thực tế. Hồ sơ đã gửi trước đây giữ nguyên tại `sent/`.
+- [PDF điều chỉnh ngày 24/08/2026](08-project/sent/B%C3%A1o%20c%C3%A1o%20%C4%91i%E1%BB%81u%20ch%E1%BB%89nh%20Proposal.pdf): bản cập nhật mô phỏng, gồm cơ chế lấy phản hồi từ xa; chưa có bằng chứng gửi hoặc phê duyệt thực tế. Hồ sơ đã gửi trước đây giữ nguyên tại `sent/`.
