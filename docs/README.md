@@ -61,7 +61,7 @@ docs/
 │   ├── co-so-du-lieu-erd.md
 │   └── dac-ta-api.md
 ├── 08-project/              # Quản lý dự án
-│   ├── Proposal.md          # Proposal ban đầu (lịch sử)
+│   ├── Proposal.md          # Proposal tổng hợp nội bộ hiện hành; bản gốc lưu tại sent/
 │   ├── Dieu-chinh-proposal.md # Baseline milestone hiện hành (MS-00..MS-04)
 │   ├── Bao-gia-cho-khach.md # Báo giá gửi khách (Q-01..Q-13)
 │   ├── Ngan-sach-nhan-su.md # Ngân sách, đơn giá và phân bổ 886h theo vai trò
