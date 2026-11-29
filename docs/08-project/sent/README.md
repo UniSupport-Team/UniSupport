@@ -8,7 +8,7 @@
 | ----- | ----- | ----- | ----- | 
 | 1 | [Proposal.pdf](Proposal.pdf) / [Proposal.docx](Proposal.docx) | 17/08/2026 | Bản Đề xuất giải pháp ban đầu — **Lưu lịch sử** (bản gốc; các điều khoản làm rõ/điều chỉnh nội bộ đối chiếu tại [Proposal.md](../Proposal.md) và [Dieu-chinh-proposal.md](../Dieu-chinh-proposal.md), bao gồm khóa phạm vi tại cuối `MS-00`, điều kiện nghiệm thu không còn lỗi P0/P1 mở và SLA hỗ trợ kỹ thuật `P0`–`P3`). | 
 | 2 | [Báo giá và Điều kiện triển khai Dự án UniSupport.pdf](B%C3%A1o%20gi%C3%A1%20v%C3%A0%20%C4%90i%E1%BB%81u%20ki%E1%BB%87n%20tri%E1%BB%83n%20khai%20D%E1%BB%B1%20%C3%A1n%20UniSupport.pdf) | 18/08/2026 | Bản Báo giá thương mại dự án (`300.000.000 VNĐ` trọn gói, `886` giờ công, 13 hạng mục báo giá `Q-01`–`Q-13` cho 14 phân hệ `M01`–`M14`, thanh toán `70%`–`30%`) — **Bản lưu hiện đã bao gồm `M14`; ngày cập nhật và bằng chứng phê duyệt bản này chưa được xác minh**, đối chiếu với [Bao-gia-cho-khach.md](../Bao-gia-cho-khach.md). | 
-| 3 | [Báo cáo điều chỉnh Proposal.pdf](B%C3%A1o%20c%C3%A1o%20%C4%91i%E1%BB%81u%20ch%E1%BB%89nh%20Proposal.pdf) | 24/08/2026 | Bản Báo cáo điều chỉnh kế hoạch triển khai sang baseline 5 cột mốc tích hợp (`MS-00`–`MS-04`) trước khi dự án khởi động ngày 01/09/2026 — **Phát hành ban đầu 24/08/2026; bản lưu trước đó cập nhật 27/11/2026; bản dự thảo mới ngày 28/11/2026 do nhóm cung cấp đang chờ xác nhận khách hàng và cập nhật tệp lưu**; toàn bộ nội dung làm rõ bổ sung xem tại [Dieu-chinh-proposal.md](../Dieu-chinh-proposal.md). | 
+| 3 | [Báo cáo điều chỉnh Proposal.pdf](B%C3%A1o%20c%C3%A1o%20%C4%91i%E1%BB%81u%20ch%E1%BB%89nh%20Proposal.pdf) | 24/08/2026 | Bản Báo cáo điều chỉnh kế hoạch triển khai sang baseline 5 cột mốc tích hợp (`MS-00`–`MS-04`) trước khi dự án khởi động ngày 01/09/2026 — **Phát hành ban đầu 24/08/2026; bản lưu trước đó cập nhật 27/11/2026; bản dự thảo ngày 28/11/2026 được tiếp nối bởi bản cập nhật mô phỏng v2.1.0 ngày 29/11/2026; không có bằng chứng phê duyệt thực tế**; toàn bộ nội dung làm rõ bổ sung xem tại [Dieu-chinh-proposal.md](../Dieu-chinh-proposal.md). | 
 
 ## Nguồn dữ liệu đối chiếu trực tiếp trong Repository
 
@@ -34,16 +34,7 @@
 
   * Các điều khoản làm rõ tại Mục 5: khóa phạm vi cuối `MS-00` (`18/09/2026`, phản hồi tối đa 03 ngày làm việc; chỉ khóa khi có xác nhận bằng văn bản/email), bảo mật theo `M01`–`M03` và `NFR`, bảo hành 06 tháng kèm bảng SLA `P0`–`P3`, và điều kiện nghiệm thu không còn lỗi `P0`/`P1` mở.
 
-* **Lịch sử đối chiếu phiên bản:**
-
-  * **28/11/2026:** Bản dự thảo điều chỉnh mới được dùng làm nguồn đối chiếu nội bộ; chưa có bằng chứng khách hàng phê duyệt hoặc tệp PDF lưu trữ đã được thay thế.
-
-  * **Bản cập nhật ngày 24/08/2026:** Đã đối chiếu nội dung bản PDF cập nhật ngày 24/08/2026 do nhóm cung cấp với phiên bản Markdown tại thời điểm 27/11; khớp toàn bộ nội dung nghiệp vụ, số liệu và điều khoản tại thời điểm đó. Tệp PDF lưu trên GitHub chính là bản PDF này; hiệu lực các điều khoản bổ sung phụ thuộc phê duyệt của khách hàng.
-
-  * **Bản rà soát đồng bộ trước khởi động (`25/08 – 28/08/2026`)**
-
-    * **Nội dung thực hiện:** Hoàn thiện phân cấp chi tiết cơ chế dùng thử giai đoạn **MS-01 – MS-03**, cơ chế xử lý vắng mặt / Yêu cầu thay đổi (**CR**) và đồng bộ lại toàn bộ liên kết giữa `Proposal.md` và `Dieu-chinh-proposal.md` trước ngày khởi động dự án (**01/09/2026**).
-    * **Quy định lưu hành tài liệu:** Các bản PDF dự thảo rà soát chỉ sử dụng nội bộ; **không** thay thế bản PDF gốc đã phát hành trong thư mục `sent/` cho tới khi có biên bản phê duyệt chính thức.
+* **Lịch sử phiên bản:** Xem [Change Log chính tại Master Schedule](../Master-schedule.md) và [Điều chỉnh Proposal](../Dieu-chinh-proposal.md). Bản dự thảo 28/11 là tài liệu đối chiếu nội bộ, không phải một baseline riêng.
 
 * **Nguyên tắc lưu trữ:**
 
