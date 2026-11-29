@@ -47,4 +47,4 @@
 - [PDF điều chỉnh ngày 29/11/2026](B%C3%A1o%20c%C3%A1o%20%C4%91i%E1%BB%81u%20ch%E1%BB%89nh%20Proposal.pdf): bản cập nhật mô phỏng, gồm cơ chế lấy phản hồi từ xa; chưa có bằng chứng gửi hoặc phê duyệt thực tế. Bản điều chỉnh cũ được lưu trong lịch sử Git; Proposal gốc giữ nguyên tại `sent/`.
 
 
-**Ghi nhận kịch bản mô phỏng (rà soát 29/11/2026):** Giả định khách hàng đồng ý bổ sung M14 qua CR ngày 21/09/2026 và điều chỉnh SLA bảo hành P0–P3 ngày 14/10/2026, căn cứ [PDF điều chỉnh Proposal ngày 29/11/2026](B%C3%A1o%20c%C3%A1o%20%C4%91i%E1%BB%81u%20ch%E1%BB%89nh%20Proposal.pdf). Đây không phải biên bản hoặc bằng chứng phê duyệt thực tế; hồ sơ gốc đã phát hành giữ nguyên.
+**Ghi nhận kịch bản mô phỏng (rà soát 29/11/2026):** Giả định khách hàng đồng ý bổ sung M14 qua CR ngày 24/08/2026 và điều chỉnh SLA bảo hành P0–P3 ngày 14/10/2026, căn cứ [PDF điều chỉnh Proposal ngày 29/11/2026](B%C3%A1o%20c%C3%A1o%20%C4%91i%E1%BB%81u%20ch%E1%BB%89nh%20Proposal.pdf). Đây không phải biên bản hoặc bằng chứng phê duyệt thực tế; hồ sơ gốc đã phát hành giữ nguyên.

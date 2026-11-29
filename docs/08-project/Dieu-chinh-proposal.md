@@ -74,7 +74,7 @@ Lộ trình triển khai gồm 5 giai đoạn chính bằng cách tích hợp c�
 
 ## 6. KẾT LUẬN VÀ ĐỀ XUẤT PHÊ DUYỆT
 
-**Ghi nhận kịch bản mô phỏng (rà soát 29/11/2026):** Giả định khách hàng đồng ý bổ sung M14 qua CR ngày 21/09/2026 và điều chỉnh SLA bảo hành P0–P3 ngày 14/10/2026, căn cứ [PDF điều chỉnh Proposal ngày 29/11/2026](sent/B%C3%A1o%20c%C3%A1o%20%C4%91i%E1%BB%81u%20ch%E1%BB%89nh%20Proposal.pdf). Đây không phải biên bản hoặc bằng chứng phê duyệt thực tế; hồ sơ gốc đã phát hành giữ nguyên.
+**Ghi nhận kịch bản mô phỏng (rà soát 29/11/2026):** Giả định khách hàng đồng ý bổ sung M14 qua CR ngày 24/08/2026 và điều chỉnh SLA bảo hành P0–P3 ngày 14/10/2026, căn cứ [PDF điều chỉnh Proposal ngày 29/11/2026](sent/B%C3%A1o%20c%C3%A1o%20%C4%91i%E1%BB%81u%20ch%E1%BB%89nh%20Proposal.pdf). Đây không phải biên bản hoặc bằng chứng phê duyệt thực tế; hồ sơ gốc đã phát hành giữ nguyên.
 
 Bản cập nhật Proposal này được xây dựng nhằm tối ưu hóa chất lượng hệ thống **UniSupport** khi đưa vào vận hành thực tế, đồng thời minh bạch hóa quy trình phối hợp để giảm thiểu rủi ro cho cả hai bên. Việc cấu trúc lại lộ trình theo các cột mốc trọng tâm không chỉ giúp kiểm soát chất lượng chặt chẽ từng phân hệ mà còn đảm bảo dự án về đích đúng tiến độ cam kết.
 
@@ -90,8 +90,7 @@ Trân trọng cảm ơn!
 | :--- | :--- | :--- | :--- |
 | v2.4.0 | 13/11/2026 | Hoàn thiện cơ chế dùng thử, phản hồi và quản lý CR. | PM / mô phỏng |
 | v2.3.0 | 14/10/2026 | Chuẩn hóa kiểm thử, SLA P0–P3 và xử lý lỗi. | PM, khách hàng / mô phỏng |
-| v2.2.0 | 21/09/2026 | Bổ sung M14 qua CR; điều chuyển 8h từ M13, cập nhật Q-13. Giữ nguyên 886h, 300 triệu đồng và hạn bàn giao. | Khách hàng / phê duyệt giả định |
 | v2.1.0 | 18/09/2026 | Hoàn thiện phạm vi, prototype và điều kiện nghiệm thu. | PM, khách hàng / mô phỏng |
 | v2.0.0 | 01/09/2026 | Thiết lập Master Schedule 16 tuần, MS-00–MS-04. | PM / baseline mô phỏng |
-| v1.1.0 | 24/08/2026 | Tái cấu trúc 5 milestone, kiểm thử theo mốc và gối đầu M04. | Khách hàng / baseline mô phỏng |
+| v1.1.0 | 24/08/2026 | Tái cấu trúc 5 milestone, kiểm thử theo mốc và gối đầu M04. Bổ sung M14 qua CR; điều chuyển 8h từ M13, cập nhật Q-13. Giữ nguyên 886h, 300 triệu đồng và hạn bàn giao. | Khách hàng / phê duyệt giả định |
 | v1.0.0 | 17/08/2026 | Khởi tạo Proposal, phạm vi và ngân sách 300 triệu đồng. | Khách hàng / baseline mô phỏng |
