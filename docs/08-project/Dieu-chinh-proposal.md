@@ -8,7 +8,7 @@
 - **1. Tên dự án:** Hệ thống quản lý hỗ trợ sinh viên UniSupport.
 - **2. Khách hàng:** Ban Giám hiệu – Aurora University.
 - **3. Đơn vị triển khai:** Nhóm 4.
-- **4. Ngày cập nhật:** 24/08/2026.
+- **4. Ngày khởi tạo:** 24/08/2026; **ngày cập nhật:** 29/11/2026 (v2.1.0).
 
 ## 2. LÝ DO VÀ MỤC ĐÍCH ĐIỀU CHỈNH
 Việc điều chỉnh cấu trúc Timeline và các cột mốc (Milestone) trong Proposal nhằm chuẩn hóa quy trình triển khai, nâng cao tính chủ động trong phối hợp và kiểm soát chặt chẽ chất lượng đầu ra của hệ thống **UniSupport**. Việc gom nhóm các đầu việc rời rạc thành những phân kỳ chức năng liền mạch giúp đội ngũ kỹ thuật kiểm thử xuyên suốt tại từng cột mốc, đồng thời giúp **Ban Giám hiệu** dễ dàng theo dõi tiến độ, trực tiếp dùng thử và đánh giá sản phẩm một cách trực quan nhất.
@@ -78,6 +78,17 @@ Lộ trình triển khai gồm 5 giai đoạn chính bằng cách tích hợp c�
 
 Bản cập nhật Proposal này được xây dựng nhằm tối ưu hóa chất lượng hệ thống **UniSupport** khi đưa vào vận hành thực tế, đồng thời minh bạch hóa quy trình phối hợp để giảm thiểu rủi ro cho cả hai bên. Việc cấu trúc lại lộ trình theo các cột mốc trọng tâm không chỉ giúp kiểm soát chất lượng chặt chẽ từng phân hệ mà còn đảm bảo dự án về đích đúng tiến độ cam kết.
 
-Kính mong **Ban Giám hiệu** xem xét và phê duyệt các nội dung điều chỉnh trên trước ngày **[28/08/2026]** để đội ngũ dự án có cơ sở triển khai các bước tiếp theo một cách đồng bộ, an toàn và hiệu quả nhất.
+Kính mong **Ban Giám hiệu** xem xét và phê duyệt các nội dung điều chỉnh trên theo quy trình phê duyệt thay đổi hiện hành để đội ngũ dự án có cơ sở triển khai các bước tiếp theo một cách đồng bộ, an toàn và hiệu quả nhất.
 
 Trân trọng cảm ơn!
+
+## 7. LỊCH SỬ THAY ĐỔI
+
+Đồng bộ với [Master Schedule – Change Log](Master-schedule.md). Ngày cập nhật tài liệu không phải ngày triển khai; trạng thái phê duyệt là mô phỏng.
+
+| Phiên bản | Ngày cập nhật | Nội dung chính | Phụ trách / trạng thái |
+| :--- | :--- | :--- | :--- |
+| v2.1.0 | 29/11/2026 | Bổ sung M14 (8h điều chuyển từ M13); cập nhật Q-13, SLA bảo hành P0–P3, khóa phạm vi, điều kiện nghiệm thu và cơ chế khách hàng dùng thử. Giữ nguyên 886h, 300 triệu đồng và hạn bàn giao. | Khách hàng / phê duyệt giả định đối với M14 và SLA; không có bằng chứng phê duyệt thực tế |
+| v2.0.0 | 01/09/2026 | Thiết lập Master Schedule 16 tuần, MS-00–MS-04. | PM / baseline mô phỏng |
+| v1.1.0 | 24/08/2026 | Tái cấu trúc 5 milestone, kiểm thử theo mốc và gối đầu M04. | Khách hàng / baseline mô phỏng |
+| v1.0.0 | 17/08/2026 | Khởi tạo Proposal, phạm vi và ngân sách 300 triệu đồng. | Khách hàng / baseline mô phỏng |
